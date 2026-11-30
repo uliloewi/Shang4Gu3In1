@@ -37,7 +37,7 @@ class Program
               { "侯", "ɔ"}, { "幽", "o"}, { "宵", "ø"},
         };
 
-    static async System.Threading.Tasks.Task Main(string[] args)
+    static async System.Threading.Tasks.Task Main2(string[] args)
     {
         Console.OutputEncoding = Encoding.UTF8;
         List<string> strings = new List<string>();
@@ -90,7 +90,7 @@ class Program
                 }
             }
             
-             await File.WriteAllLinesAsync(uen2jän4ja5 + "800" + filePath, strings);
+             await File.WriteAllLinesAsync(uen2jän4ja5 + "780" + filePath, strings);
             Console.WriteLine("Die Daten wurden erfolgreich in das Word-Dokument übertragen!");
         }
 

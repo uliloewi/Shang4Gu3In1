@@ -31,8 +31,8 @@ namespace Shang4Gu3In1
              { "鐸", [lu5vwn2in1[0]+"k"]}, { "錫", [lu5vwn2in1[1]+"k"]}, { "屋", [lu5vwn2in1[2]+"k"]}, { "職", [lu5vwn2in1[3]+"k"]}, { "藥", [lu5vwn2in1[4]+"k"]}, { "覺", [lu5vwn2in1[5]+"k"]},
              { "陽", [lu5vwn2in1[0]+"ŋ"]}, { "耕", [lu5vwn2in1[1]+"ŋ"]}, { "東", [lu5vwn2in1[2]+"ŋ"]}, { "蒸", [lu5vwn2in1[3]+"ŋ"]}, { "冬", [lu5vwn2in1[5]+"ŋ"]},
              { "歌", [lu5vwn2in1[0]+"l", lu5vwn2in1[1]+"l"]},  { "微", [lu5vwn2in1[3]+"l"]}, { "脂", [lu5vwn2in1[4]+"l"]},
-             { "月", [lu5vwn2in1[1]+"t", lu5vwn2in1[0]+"t"]}, { "物", [lu5vwn2in1[3]+"t"]}, { "質", [lu5vwn2in1[4]+"t"]},
-             { "元", [lu5vwn2in1[1]+"n", lu5vwn2in1[0]+"n"]}, { "文", [lu5vwn2in1[3]+"n"]},
+             { "月", [lu5vwn2in1[0]+"t", lu5vwn2in1[1]+"t"]}, { "物", [lu5vwn2in1[3]+"t"]}, { "質", [lu5vwn2in1[4]+"t"]},
+             { "元", [lu5vwn2in1[0]+"n", lu5vwn2in1[1]+"n"]}, { "文", [lu5vwn2in1[3]+"n"]},
              { "真", [lu5vwn2in1[4]+"n", lu5vwn2in1[4]+"ŋ"]},
              { "葉", [lu5vwn2in1[0]+"p", lu5vwn2in1[1]+"p"]}, { "緝", [lu5vwn2in1[3]+"p"]},
              { "談", [lu5vwn2in1[0]+"m", lu5vwn2in1[1]+"m"]}, { "侵", [lu5vwn2in1[3]+"m"]},
@@ -79,7 +79,7 @@ namespace Shang4Gu3In1
         };
 
         static List<string> tong1ia5 = new List<string>() { "魚鐸", "魚陽", "魚之", "魚支", "魚侯", "魚屋", "魚東", "魚幽", "魚宵", "魚歌", "魚元", "魚微",
-            "鐸之", "鐸職", "鐸錫", "鐸侯", "鐸屋", "鐸幽", "鐸藥", "鐸歌", "鐸質", "鐸葉", "陽蒸", "陽錫", "陽耕", "陽東", "陽冬", "陽真",
+            "鐸之", "鐸職", "鐸錫", "鐸侯", "鐸屋", "鐸幽", "鐸藥", "鐸歌", "鐸質", "鐸葉", "陽蒸", "陽錫", "陽耕", "陽東", "陽冬", "陽真", "陽談",
             "之職", "之蒸", "之侯", "之幽", "之覺", "之宵", "之元", "之緝", "職蒸", "職侯", "職屋", "職幽", "職覺", "職藥", "職葉", "職緝",
             "蒸侯", "蒸東", "蒸冬", "蒸文", "蒸侵", "支錫", "支歌", "支月", "支元", "支微", "支物", "支文", "支脂", "支質",
             "錫屋", "錫歌", "錫月", "錫物", "錫質", "耕東", "耕元", "耕文", "耕真", "侯屋", "侯東", "侯幽", "侯冬", "侯宵",
@@ -162,7 +162,7 @@ namespace Shang4Gu3In1
             //string vin4bu4zy4 = string.Concat(shang4gu3vin4bu4.Keys.AsEnumerable());
 
             Workbook wbForSave = new Workbook();
-            foreach (var k in shang4gu3vin4bu4.Keys)//.Where(x => new[] { "藥", "覺", "幽", "宵" }.Contains(x)))
+            foreach (var k in shang4gu3vin4bu4.Keys)//.Where(x => new[] { "月", "元" }.Contains(x)))
             {
                 string vin11 = k;
                 string vin12 = k;
@@ -174,7 +174,7 @@ namespace Shang4Gu3In1
                 //ProcessTable("<table><tr><th><b style=\"戾<b style=\"戾", ws, wbForSave, sheetNr, length, vin11, vin12); 
             }
 
-            foreach (var tong1vin4 in tong1ia5)//.Where(x => new[] { "幽覺", "幽宵", "覺宵", "宵藥" }.Contains(x)))
+            foreach (var tong1vin4 in tong1ia5)//.Where(x => new[] { "陽談" }.Contains(x)))
             {
                 Thread.Sleep(5000);
                 var httpResponseMessage = await DataService.Client.GetAsync("http://www.kaom.net/yayuns_bu88.php?book=all&x=" + tong1vin4[0] + "&y=" + tong1vin4[1] + "&mode=yunbu");
