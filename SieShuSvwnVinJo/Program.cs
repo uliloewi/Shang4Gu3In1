@@ -37,7 +37,7 @@ class Program
               { "侯", "ɔ"}, { "幽", "o"}, { "宵", "ø"},
         };
 
-    static async System.Threading.Tasks.Task Main2(string[] args)
+    static async System.Threading.Tasks.Task Main(string[] args)
     {
         Console.OutputEncoding = Encoding.UTF8;
         List<string> strings = new List<string>();
@@ -90,7 +90,7 @@ class Program
                 }
             }
             
-             await File.WriteAllLinesAsync(uen2jän4ja5 + "780" + filePath, strings);
+             await File.WriteAllLinesAsync(uen2jän4ja5 + "782" + filePath, strings);
             Console.WriteLine("Die Daten wurden erfolgreich in das Word-Dokument übertragen!");
         }
 
@@ -141,6 +141,7 @@ class Program
             Dictionary<int, List<string>> zy4ho2in1 = new Dictionary<int, List<string>>();//字和音
             int col = 1;
             int key = 0;
+            bool iän2uei3 = true;//嚴尾
             while (!(worksheet.Cells[hang2, col].StringValue == "" && worksheet.Cells[hang2, col + 1].StringValue == "" && worksheet.Cells[hang2, col + 2].StringValue == ""))
             {
                 var stringA = worksheet.Cells[hang2, 0].StringValue;
@@ -168,7 +169,11 @@ class Program
                         }
                         else//是注
                         {
-                           strings.Add( stringA + "   注！！！  " );
+                            strings.Add( stringA + "   注！！！  " );
+                            if (stringA.Contains("跨調"))
+                            {
+                                iän2uei3 = false;
+                            }                            
                             break;
                         }
                     }
@@ -186,9 +191,16 @@ class Program
                     }
                 }
             }
-            An4Diao4Süän3In1(üin4jo5zy4, do1go4in1, üin4bu4, "h");
-            An4Diao4Süän3In1(üin4jo5zy4, do1go4in1, üin4bu4, "ɣ");
-            An4Diao4Süän3In1(üin4jo5zy4, do1go4in1, üin4bu4, "");
+            if (iän2uei3)
+            {
+                An4Diao4Süän3In1(üin4jo5zy4, do1go4in1, üin4bu4, "h");
+                An4Diao4Süän3In1(üin4jo5zy4, do1go4in1, üin4bu4, "ɣ");
+                An4Diao4Süän3In1(üin4jo5zy4, do1go4in1, üin4bu4, "");
+            }
+            else
+            {
+                An4Diao4Süän3In1(üin4jo5zy4, do1go4in1, üin4bu4, "", iän2uei3);
+            }
             for (int i = 1;i<=üin4jo5zy4.Count;i++)
             {
                 shr1hang2+= üin4jo5zy4[i];
@@ -203,10 +215,34 @@ class Program
     }
 
 
-    private static void An4Diao4Süän3In1(Dictionary<int, string> üin4jo5zy4, Dictionary<int, List<string>> do1go4in1, string üin4bu4, string shen1diao4uei3)//按調選音
+    private static void An4Diao4Süän3In1(Dictionary<int, string> üin4jo5zy4, Dictionary<int, List<string>> do1go4in1, string üin4bu4, string shen1diao4uei3, bool iiän2uei3=true)//按調選音
     {
-        try { 
-            if (do1go4in1.All(x => x.Value.Any(y => y.EndsWith(üin4bu4 + shen1diao4uei3))))
+        try {
+            if (iiän2uei3)
+            {
+                if (do1go4in1.All(x => x.Value.Any(y => y.EndsWith(üin4bu4 + shen1diao4uei3))))
+                {
+                    for (int i = 1; i <= do1go4in1.Count; i++)
+                    {
+                        string zy4in1 = "";
+                        if (do1go4in1[i].Count > 1)
+                        {
+                            foreach (var x in do1go4in1[i])
+                            {
+                                if (x.EndsWith(üin4bu4 + shen1diao4uei3))
+                                    zy4in1 += x + "，";
+                            }
+                        }
+                        else
+                        {
+                            zy4in1 += do1go4in1[i][0] + "，";
+                        }
+
+                        üin4jo5zy4[i] += zy4in1;
+                    }
+                }
+            }
+            else
             {
                 for (int i = 1; i <= do1go4in1.Count; i++)
                 {
@@ -214,19 +250,19 @@ class Program
                     if (do1go4in1[i].Count > 1)
                     {
                         foreach (var x in do1go4in1[i])
-                        {
-                            if (x.EndsWith(üin4bu4 + shen1diao4uei3))
-                                zy4in1 += x + "，";
+                        {                           
+                            zy4in1 += x + "，";
                         }
                     }
                     else
                     {
                         zy4in1 += do1go4in1[i][0] + "，";
                     }
-
-                    üin4jo5zy4[i]+=zy4in1;
+                    üin4jo5zy4[i] += zy4in1;
                 }
             }
+
+
         }
         catch (Exception ex)
         {
@@ -243,6 +279,7 @@ class Program
             Dictionary<int, List<string>> zy4ho2in1 = new Dictionary<int, List<string>>();//字和音
             int col = 1;
             int key = 0;
+            bool iän2uei3 = true;//嚴尾
             while (!(worksheet.Cells[hang2, col].StringValue == "" && worksheet.Cells[hang2, col + 1].StringValue == "" && worksheet.Cells[hang2, col + 2].StringValue == ""))
             {
                 var stringA = worksheet.Cells[hang2, 0].StringValue;
@@ -268,7 +305,15 @@ class Program
                         }
                         else//是注
                         {
-                            strings.Add(stringA + "   注！！！  ");
+                            strings.Add(stringA + "   注！！！  "); 
+                            if (stringA.Contains("跨調"))
+                            {
+                                iän2uei3 = false;
+                            }
+                            else if (stringA.Contains("部通押"))
+                            {
+                                //todo: 多部通押的處理
+                            }
                             break;
                         }
                     }
@@ -286,9 +331,16 @@ class Program
                     }
                 }
             }
-            Tong1Üin4An4Diao4Süän3In1(üin4jo5zy4, do1go4in1, üin4bu4, "h");
-            Tong1Üin4An4Diao4Süän3In1(üin4jo5zy4, do1go4in1, üin4bu4, "ɣ");
-            Tong1Üin4An4Diao4Süän3In1(üin4jo5zy4, do1go4in1, üin4bu4, "");
+            if (iän2uei3)
+            {
+                Tong1Üin4An4Diao4Süän3In1(üin4jo5zy4, do1go4in1, üin4bu4, "h");
+                Tong1Üin4An4Diao4Süän3In1(üin4jo5zy4, do1go4in1, üin4bu4, "ɣ");
+                Tong1Üin4An4Diao4Süän3In1(üin4jo5zy4, do1go4in1, üin4bu4, "");
+            }
+            else
+            {
+                Tong1Üin4An4Diao4Süän3In1(üin4jo5zy4, do1go4in1, üin4bu4, "", iän2uei3);
+            }
             for (int i = 1; i <= üin4jo5zy4.Count; i++)
             {
                 shr1hang2 += üin4jo5zy4[i];
@@ -302,11 +354,34 @@ class Program
         }
     }
 
-    private static void Tong1Üin4An4Diao4Süän3In1(Dictionary<int, string> üin4jo5zy4, Dictionary<int, List<string>> do1go4in1, string[] üin4bu4, string shen1diao4uei3)//通韻按調選音
+    private static void Tong1Üin4An4Diao4Süän3In1(Dictionary<int, string> üin4jo5zy4, Dictionary<int, List<string>> do1go4in1, string[] üin4bu4, string shen1diao4uei3, bool iän2uei3=true)//通韻按調選音
     {
         try
         {
-            if (do1go4in1.All(x => x.Value.Any(y => y.EndsWith(liou3mang4vin4bu4[üin4bu4[0]] + shen1diao4uei3) || y.EndsWith(liou3mang4vin4bu4[üin4bu4[1]] + shen1diao4uei3))))
+            if (iän2uei3)
+            {
+                if (do1go4in1.All(x => x.Value.Any(y => y.EndsWith(liou3mang4vin4bu4[üin4bu4[0]] + shen1diao4uei3) || y.EndsWith(liou3mang4vin4bu4[üin4bu4[1]] + shen1diao4uei3))))
+                {
+                    for (int i = 1; i <= do1go4in1.Count; i++)
+                    {
+                        string zy4in1 = "";
+                        if (do1go4in1[i].Count > 1)
+                        {
+                            foreach (var x in do1go4in1[i])
+                            {
+                                if (üin4bu4.Any(y => x.EndsWith(liou3mang4vin4bu4[y] + shen1diao4uei3)))
+                                    zy4in1 += x + "，";
+                            }
+                        }
+                        else
+                        {
+                            zy4in1 += do1go4in1[i][0] + "，";
+                        }
+                        üin4jo5zy4[i] += zy4in1;
+                    }
+                }
+            }
+            else
             {
                 for (int i = 1; i <= do1go4in1.Count; i++)
                 {
@@ -315,18 +390,16 @@ class Program
                     {
                         foreach (var x in do1go4in1[i])
                         {
-                            if (üin4bu4.Any(y => x.EndsWith(liou3mang4vin4bu4[y] + shen1diao4uei3)))
-                                zy4in1 += x + "，";
+                            zy4in1 += x + "，";
                         }
                     }
                     else
                     {
                         zy4in1 += do1go4in1[i][0] + "，";
                     }
-
                     üin4jo5zy4[i] += zy4in1;
                 }
-            }
+            }            
         }
         catch (Exception ex)
         {
