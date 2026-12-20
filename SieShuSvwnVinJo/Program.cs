@@ -11,7 +11,6 @@ class Program
 
     const string uen2jän4ja5 = @"D:\MyDocument\音韻學\st sk\探索圓脣無介音W\liänmiän\";
     const string excelFile = "上古韻腳2610121046.xlsx";
-    const string wordFile= "Sie3Shu5.docx";
     const string filePath = "Sie3Shu5.yaml";
     const string di4i5IPA = "bdɣghklmnŋpʀstx";//所有上古音節中允許的第一個IPA
     static readonly Dictionary<string, string> fen1üin4bu4 = new() //分韻部
@@ -65,28 +64,28 @@ class Program
 
                 if (worksheet.Name[0] == worksheet.Name[1])
                 {
-                   strings.Add($"{worksheet.Name[0]}部韻腳：");
-                    Chao1Ie5Biao3(worksheet,  1, worksheet.Name[0].ToString(),  strings);                   
+                    strings.Add($"{worksheet.Name[0]}部韻腳：");
+                    Chao1Ie5Biao3(worksheet, 1, worksheet.Name[0].ToString(), strings);
                 }
                 else if (worksheet.Name[1] == '0')
                 {
-                   strings.Add($"{fen1üin4bu4[worksheet.Name]}部（{worksheet.Name[0]}甲）韻腳：");
-                    Chao1Ie5Biao3(worksheet,  1, worksheet.Name[0].ToString(), strings);
+                    strings.Add($"{fen1üin4bu4[worksheet.Name]}部（{worksheet.Name[0]}甲）韻腳：");
+                    Chao1Ie5Biao3(worksheet, 1, worksheet.Name[0].ToString(), strings);
                 }
                 else if (worksheet.Name[1] == '1')
                 {
-                   strings.Add($"{fen1üin4bu4[worksheet.Name]}部（{worksheet.Name[0]}乙）韻腳：");
-                    Chao1Ie5Biao3(worksheet,  1, fen1üin4bu4[worksheet.Name], strings);
+                    strings.Add($"{fen1üin4bu4[worksheet.Name]}部（{worksheet.Name[0]}乙）韻腳：");
+                    Chao1Ie5Biao3(worksheet, 1, fen1üin4bu4[worksheet.Name], strings);
                 }
                 else if (worksheet.Name[1] == '混')
                 {
-                   strings.Add( $"{worksheet.Name[0]}之甲乙部通韻：" );
-                    Chao1Ie5Biao3(worksheet, 2, fen1üin4bu4[worksheet.Name[0]+"0"] + fen1üin4bu4[worksheet.Name[0] + "1"], strings);
+                    strings.Add($"{worksheet.Name[0]}之甲乙部通韻：");
+                    Chao1Ie5Biao3(worksheet, 2, fen1üin4bu4[worksheet.Name[0] + "0"] + fen1üin4bu4[worksheet.Name[0] + "1"], strings);
                 }
                 else
                 {
-                   strings.Add( $"{worksheet.Name}二部通韻：" );
-                   Chao1Ie5Biao3(worksheet, 2, worksheet.Name, strings);                   
+                    strings.Add($"{worksheet.Name}二部通韻：");
+                    Chao1Ie5Biao3(worksheet, 2, worksheet.Name, strings);
                 }
             }
             
@@ -112,7 +111,7 @@ class Program
                 string shr1hang2 = "《" + piän1min2 + "》： ";//詩行
                 
                 Console.WriteLine(piän1min2);
-                if (piän1min2.Contains("外儲右上") && worksheet.Name=="之之" )
+                if (piän1min2.Contains("桑柔") && worksheet.Name== "陽陽")
                 {
 
                 }
@@ -120,9 +119,23 @@ class Program
                 {
                     case 1://單韻 如：魚魚、月0
                         Süän3In1(worksheet, liou3mang4vin4bu4[üin4bu4], hang2, strings, shr1hang2);   
-                        break;
-                    case 2://通韻 如：月混、魚鐸
-                        Tong1Üin4Süän3In1(worksheet, new string[] { üin4bu4[0].ToString(), üin4bu4[1].ToString()}, hang2, strings, shr1hang2);   
+                        break;                   
+                    case 2://通韻 如：月混、魚歌
+                        List<string> do1üin4bu4 = new List<string>();
+                        foreach (var üin in  üin4bu4)
+                        {
+                            if (fen1üin4bu4.Keys.Any(x => x.Contains(üin)))
+                            {
+                                do1üin4bu4.Add(fen1üin4bu4[üin + "0"]);
+                                do1üin4bu4.Add(fen1üin4bu4[üin + "1"]);
+                            }
+                            else
+                            {
+                                do1üin4bu4.Add(üin.ToString());
+                            }
+                        }
+
+                        Tong1Üin4Süän3In1(worksheet, do1üin4bu4.ToArray(), hang2, strings, shr1hang2);
                         break;
                     default:
                         break;
@@ -200,6 +213,10 @@ class Program
             else
             {
                 An4Diao4Süän3In1(üin4jo5zy4, do1go4in1, üin4bu4, "", iän2uei3);
+            }
+            if (üin4jo5zy4.Any(x=>x.Value.Length<3))
+            {
+                shr1hang2 += "無音！";
             }
             for (int i = 1;i<=üin4jo5zy4.Count;i++)
             {
@@ -311,8 +328,8 @@ class Program
                                 iän2uei3 = false;
                             }
                             else if (stringA.Contains("部通押"))
-                            {
-                                //todo: 多部通押的處理
+                            {//多部通押的處理
+                                iän2uei3 = false;
                             }
                             break;
                         }
@@ -360,7 +377,30 @@ class Program
         {
             if (iän2uei3)
             {
-                if (do1go4in1.All(x => x.Value.Any(y => y.EndsWith(liou3mang4vin4bu4[üin4bu4[0]] + shen1diao4uei3) || y.EndsWith(liou3mang4vin4bu4[üin4bu4[1]] + shen1diao4uei3))))
+                bool checkmathch;
+                switch (üin4bu4.Length)
+                {
+                    case 2:
+                        checkmathch = do1go4in1.All(x => x.Value.Any(y => y.EndsWith(liou3mang4vin4bu4[üin4bu4[0]] + shen1diao4uei3) ||
+                        y.EndsWith(liou3mang4vin4bu4[üin4bu4[1]] + shen1diao4uei3)));
+                        break;
+                    case 3:
+                        checkmathch = do1go4in1.All(x => x.Value.Any(y => y.EndsWith(liou3mang4vin4bu4[üin4bu4[0]] + shen1diao4uei3) ||
+                        y.EndsWith(liou3mang4vin4bu4[üin4bu4[1]] + shen1diao4uei3) ||
+                        y.EndsWith(liou3mang4vin4bu4[üin4bu4[2]] + shen1diao4uei3)));
+                        break;
+                    case 4:
+                        checkmathch = do1go4in1.All(x => x.Value.Any(y => y.EndsWith(liou3mang4vin4bu4[üin4bu4[0]] + shen1diao4uei3) ||
+                        y.EndsWith(liou3mang4vin4bu4[üin4bu4[1]] + shen1diao4uei3) ||
+                        y.EndsWith(liou3mang4vin4bu4[üin4bu4[2]] + shen1diao4uei3) ||
+                        y.EndsWith(liou3mang4vin4bu4[üin4bu4[3]] + shen1diao4uei3)));
+                        break;
+                    default:
+                        checkmathch = false;
+                        break;
+                }
+
+                if (checkmathch)
                 {
                     for (int i = 1; i <= do1go4in1.Count; i++)
                     {
