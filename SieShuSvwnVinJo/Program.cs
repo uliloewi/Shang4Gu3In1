@@ -36,7 +36,7 @@ class Program
               { "侯", "ɔ"}, { "幽", "o"}, { "宵", "ø"},
         };
 
-    static async System.Threading.Tasks.Task Main(string[] args)
+    static async System.Threading.Tasks.Task MainX(string[] args)
     {
         Console.OutputEncoding = Encoding.UTF8;
         List<string> strings = new List<string>();

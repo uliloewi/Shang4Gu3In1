@@ -46,6 +46,7 @@ namespace Shang4Gu3In1
 
             
             string tong2jia3 = "";
+            int sin1hang2 = 0;//新行
             foreach (string line in File.ReadLines(uen2jän4ja5 + "dazydiän.txt"))
             {
                 bool tong2üän2 = false;
@@ -62,13 +63,20 @@ namespace Shang4Gu3In1
                     zy += GetTongJia(line, "，通“", ref tong2üän2);
                     zy += GetTongJia(line, "本字是“", ref tong2üän2);
                     zy += GetTongJia(line, "寫做“", ref tong2üän2);
+                    bool bei4süän3 = false;
                     if (tong2üän2)
                     {
-                        NeedNotice(zy, ws, ref tong2jia3);
+                        Chu4Li3I4Ti3(zy, ws, ref tong2jia3, ref bei4süän3, sin1hang2);
+                        if (bei4süän3)
+                            sin1hang2++;
                     }
                 }
+                if (sin1hang2  == 5)
+                {
+                    sin1hang2=0;
+                }
             }
-            File.WriteAllText(uen2jän4ja5 + DateTime.Now.ToString("yyMMdd") + "通假異體字.txt", tong2jia3);
+            File.WriteAllText(uen2jän4ja5 + DateTime.Now.ToString("yyMMddHHmm") + "通假異體字.txt", tong2jia3);
             
             Console.WriteLine("異體結束");
 
@@ -126,6 +134,104 @@ namespace Shang4Gu3In1
                 }
             }
             return res;
+        }
+
+        static void Chu4Li3I4Ti3(string zy, Worksheet ws, ref string luei4iong2, ref bool bei4süän, int i3iou3su3 = 6 )
+        {
+            if (zy[0].ToString() == zy[1].ToString()) return;
+            bool res = false;
+            List<string> listZy = new List<string>();
+            for (int j = 0; j < zy.Length; j++)
+            {
+                string danzy = zy[j].ToString();
+                if (j + 1 < zy.Length &&
+                    Encoding.UTF8.GetBytes(zy[j].ToString())[0] == Encoding.UTF8.GetBytes(zy[j + 1].ToString())[0] &&
+                    Encoding.UTF8.GetBytes(zy[j].ToString())[1] == Encoding.UTF8.GetBytes(zy[j + 1].ToString())[1] &&
+                    Encoding.UTF8.GetBytes(zy[j].ToString())[2] == Encoding.UTF8.GetBytes(zy[j + 1].ToString())[2])
+                {
+                    danzy = zy[j].ToString() + zy[j + 1].ToString();
+                    j++;
+                }
+                listZy.Add(danzy);
+            }
+            if (listZy.Count > 1 && listZy[0] == listZy[1])
+                return;
+            Dictionary<string, List<string>> map = ZyDict(listZy);
+            Dictionary<string, List<string>> sheng1 = ZyDict(listZy);
+            Dictionary<string, List<string>> in1zie5 = ZyDict(listZy);
+            Dictionary<string, List<string>> cie5in1 = ZyDict(listZy);
+
+            for (int row = 3; row <= ws.Cells.MaxDataRow; row++)
+            {//處理了一字所有古音
+                if (ws.Cells["P" + row.ToString()].Value == null || ws.Cells["G" + row.ToString()].Value == null)//"P"列是同聲旁同音字"G"列是上古音
+                    continue;
+                foreach (var a in listZy)
+                {
+                    if (ws.Cells["P" + row.ToString()].Value.ToString().Contains(a))//"P"列是同聲旁同音字
+                    {
+                        map[a].Add(ws.Cells["E" + row.ToString()].Value?.ToString());
+                        sheng1[a].Add(ws.Cells["H" + row.ToString()].Value?.ToString());
+                        in1zie5[a].Add(ws.Cells["G" + row.ToString()].Value?.ToString());
+                        cie5in1[a].Add(ws.Cells["N" + row.ToString()].Value?.ToString());
+                    }
+                }
+            }
+            if (listZy.Contains("坳"))
+            {
+            }
+            string hobin = String.Join("", listZy);
+            string fanghobin = String.Join(" ", listZy.AsEnumerable().Reverse());
+            bool i3iou3= luei4iong2.Contains(hobin)|| luei4iong2.Contains(fanghobin);//已有
+            if (!i3iou3  && AllListsShareCommonElement(cie5in1, true))
+            {
+                var gong4tong2in1 = Gong4Tong2In1(in1zie5, true);
+                bei4süän = gong4tong2in1.Count > 0;
+                if (bei4süän)//只選中古上古都同音的互通字
+                {
+                    string ciein = "";
+                    for (int i = 0; i < listZy.Count; i++)
+                    {
+                        if (i3iou3su3 > 0 && i==0)
+                            ciein += " ";
+                        ciein += listZy[i];                        
+                    }
+                    for (int i = 0; i < gong4tong2in1.Count; i++)
+                    {
+                        ciein += " " + gong4tong2in1[i];
+                    }
+                    Console.WriteLine(ciein);
+                    luei4iong2 += ciein;
+                    if (i3iou3su3 == 4)
+                        luei4iong2 += Environment.NewLine;
+                }
+            }
+
+            /*
+            if ((chu4li3liwn2miwn2 && (Shr4Die5Vin4(in1zie5) || !Shr4Shuang1Shen1(in1zie5))) ||//只選既不叠韻又不雙聲的連綿詞
+                (!chu4li3liwn2miwn2 && !(zy.Contains("+") || (!AllListsShareCommonElement(in1zie5, true) && AllListsShareCommonElement(cie5in1, true)))))//只選中古上古都不同音的互通字
+            {
+                for (int i = 0; i < listZy.Count; i++)
+                {
+
+                    Console.Write(listZy[i]);
+                    luei4iong2 += listZy[i];
+                    Console.Write(string.Join(";", in1zie5[listZy[i]]));
+                    luei4iong2 += string.Join(";", in1zie5[listZy[i]]);
+                    if (i == listZy.Count - 1)
+                    {
+                        Console.WriteLine();
+                        luei4iong2 += Environment.NewLine;
+                    }
+                }
+                string ciein = "";
+                for (int i = 0; i < listZy.Count; i++)
+                {
+                    ciein += string.Join(";", cie5in1[listZy[i]]) + " && ";
+                }
+                Console.WriteLine(ciein);
+                luei4iong2 += ciein + Environment.NewLine;
+            }
+            */
         }
 
         static void NeedNotice(string zy, Worksheet ws, ref string luei4iong2, bool chu4li3liwn2miwn2 = false)
@@ -208,6 +314,28 @@ namespace Shang4Gu3In1
                 }
             }
             return map;
+        }
+
+        static List<string> Gong4Tong2In1(Dictionary<string, List<string>> lists, bool ignoreEmptyList = false)
+        {
+            List<string> gong4tong2in1 = new List<string>();
+            if (lists == null || lists.Count == 0) return gong4tong2in1;
+            Dictionary<string, List<string>> dic = new Dictionary<string, List<string>>();
+            if (ignoreEmptyList)
+            {
+                foreach (var l in lists.Where(x => x.Value.Count > 0))
+                    dic.Add(l.Key, l.Value);
+            }
+            else
+            {
+                dic = lists;
+            }
+
+            // Wir starten mit der ersten Liste als Basis für die Schnittmenge
+            if (dic.Count == 0)//如：焙𤊷不在字表中
+                return gong4tong2in1;
+            gong4tong2in1 = Iou3Gong4Tong2Vwn2Su4(dic).ToList();
+            return gong4tong2in1;
         }
 
         static bool AllListsShareCommonElement(Dictionary<string, List<string>> lists, bool ignoreEmptyList = false)
