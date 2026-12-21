@@ -89,6 +89,8 @@ namespace Shang4Gu3In1
                 foreach (var c in shr)
                 {
                     var liwnmiwn = GetBetween(line, c.ToString(), "：");
+                    if (liwnmiwn.Contains("𢑦") || liwnmiwn.Contains("𡷘"))
+                        continue;
                     if (!string.IsNullOrEmpty(liwnmiwn) && shr.All(x=>!liwnmiwn.Contains(x)))
                     {
                         if (liwnmiwn.Contains("【"))
@@ -289,15 +291,15 @@ namespace Shang4Gu3In1
             {
                 bei4süän3 = true;
                 Console.WriteLine(string.Join("", die5üin4huä5Shuang1shen1));
-                luei4iong2 += (sin1hang2 > 0 ? " ":"") + string.Join("", die5üin4huä5Shuang1shen1) + (sin1hang2 == 4 ? Environment.NewLine : "");
+                luei4iong2 += (sin1hang2 > 0 ? " ":"") + string.Join("", ChuLiChongFuIn(die5üin4huä5Shuang1shen1)) + (sin1hang2 == 4 ? Environment.NewLine : "");
             }
             else {
                 die5üin4huä5Shuang1shen1 = Shr4Shuang1Shen1II(in1zie5);
                 if (die5üin4huä5Shuang1shen1.Count > 0)
                 {
-                    bei4süän3 = true;
+                    bei4süän3 = true;                   
                     Console.WriteLine(string.Join("", die5üin4huä5Shuang1shen1));
-                    luei4iong2 += (sin1hang2 > 0 ? " " : "") + string.Join("", die5üin4huä5Shuang1shen1) + (sin1hang2 == 4 ? Environment.NewLine : "");
+                    luei4iong2 += (sin1hang2 > 0 ? " " : "") + string.Join("", ChuLiChongFuIn(die5üin4huä5Shuang1shen1)) + (sin1hang2 == 4 ? Environment.NewLine : "");
                 }
             }
             /*
@@ -327,6 +329,41 @@ namespace Shang4Gu3In1
             }*/
         }
 
+        static List<string> ChuLiChongFuIn(List<string> zyHoIn)
+        {
+            List<string> res = new List<string>();
+            if (zyHoIn.Count > 5)
+            {
+                if (zyHoIn[1] == zyHoIn[2] && zyHoIn[4] == zyHoIn[5])
+                {
+                    for (int i = 0; i < zyHoIn.Count; i++)
+                    {
+                        if (i != 2 && i != 5)
+                            res.Add(zyHoIn[i]);
+                    }
+                }
+                else
+                {
+                    for (int i = 0; i < zyHoIn.Count; i++)
+                    {
+                        if (i == 2)
+                        {
+                            res.Add(zyHoIn[3]);
+                            res.Add(zyHoIn[4]);
+                            res.Add(" " + zyHoIn[0]);
+                        }
+                        else if (i == 4)
+                        {
+                            continue;
+                        }
+                        res.Add(zyHoIn[i]);
+                    }
+                }
+            }
+            else if (res.Count==0)
+                res = zyHoIn;
+            return res;
+        }
         static Dictionary<string, List<string>> ZyDict(List<string> listZy)
         {
             Dictionary<string, List<string>> map = new Dictionary<string, List<string>>();
