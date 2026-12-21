@@ -150,7 +150,7 @@ class Program
         try
         {
             Dictionary<int, string> üin4jo5zy4 = new Dictionary<int, string>();//韻腳字，如1.有，2.祀
-            Dictionary<int, List<string>> do1go4in1 = new Dictionary<int, List<string>>();//多個音如1.ɣʷəɣ	、ɣʷəh，2.sɣəɣ
+            Dictionary<int, List<string>> do1go4in1 = new Dictionary<int, List<string>>();//多個音如1.ɣʷəɣ、ɣʷəh，2.sɣəɣ
             Dictionary<int, List<string>> zy4ho2in1 = new Dictionary<int, List<string>>();//字和音
             int col = 1;
             int key = 0;

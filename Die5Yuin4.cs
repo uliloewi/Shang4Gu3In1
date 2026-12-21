@@ -47,6 +47,7 @@ namespace Shang4Gu3In1
             
             string tong2jia3 = "";
             int sin1hang2 = 0;//新行
+            
             foreach (string line in File.ReadLines(uen2jän4ja5 + "dazydiän.txt"))
             {
                 bool tong2üän2 = false;
@@ -79,7 +80,7 @@ namespace Shang4Gu3In1
             File.WriteAllText(uen2jän4ja5 + DateTime.Now.ToString("yyMMddHHmm") + "通假異體字.txt", tong2jia3);
             
             Console.WriteLine("異體結束");
-
+            
             string lianmian = "";
             List<string> lm = new List<string>();
             List<string> shr = new List<string>() { "1 ","2 ","3 ","4 ","5 ","❶","❷", "❸", "❹", "❺", "❻", "❼" };
@@ -115,7 +116,7 @@ namespace Shang4Gu3In1
                 }
                
             }
-            File.WriteAllText(uen2jän4ja5 + DateTime.Now.ToString("yyMMdd")+"連綿字.txt", lianmian);
+            File.WriteAllText(uen2jän4ja5 + DateTime.Now.ToString("yyMMddHHmm")+"雙聲疊韻連綿字.txt", lianmian);
         }
 
         static string GetTongJia(string line, string splitter, ref bool tong2üän2)
@@ -136,7 +137,7 @@ namespace Shang4Gu3In1
             return res;
         }
 
-        static void Chu4Li3I4Ti3(string zy, Worksheet ws, ref string luei4iong2, ref bool bei4süän, int i3iou3su3 = 6 )
+        static void Chu4Li3I4Ti3(string zy, Worksheet ws, ref string luei4iong2, ref bool bei4süän, int i3iou3su3 = 6 )//處理異體字通假字
         {
             if (zy[0].ToString() == zy[1].ToString()) return;
             bool res = false;
@@ -234,9 +235,10 @@ namespace Shang4Gu3In1
             */
         }
 
-        static void NeedNotice(string zy, Worksheet ws, ref string luei4iong2, bool chu4li3liwn2miwn2 = false)
+        static void NeedNotice(string zy, Worksheet ws, ref string luei4iong2, bool chu4li3liwn2miwn2 = true)
         {
-            if (zy[0].ToString() == zy[1].ToString()) return;
+            if ((zy.Length == 2 && zy[0] == zy[1]) || (zy.Length == 4 && zy[0] == zy[2] && zy[1] == zy[3]))
+                return;
             bool res = false;
             List<string> listZy = new List<string>();
 
@@ -276,30 +278,30 @@ namespace Shang4Gu3In1
                 }
             }
 
-            //if ((chu4li3liwn2miwn2 && !Shr4Die5Vin4(in1zie5) && !Shr4Shuang1Shen1(in1zie5)) ||//只選既不叠韻又不雙聲的連綿詞
-            //    (!chu4li3liwn2miwn2 && (zy.Contains("+") || (!AllListsShareCommonElement(in1zie5, true) && AllListsShareCommonElement(cie5in1, true)))))//只選中古上古都不同音的互通字
-            //{
-            for (int i = 0; i < listZy.Count; i++)
+            if (chu4li3liwn2miwn2 && (Shr4Die5Vin4(in1zie5) || Shr4Shuang1Shen1(in1zie5))) //只選叠韻連綿詞和雙聲連綿詞
+                //(!chu4li3liwn2miwn2 && (zy.Contains("+") || (!AllListsShareCommonElement(in1zie5, true) && AllListsShareCommonElement(cie5in1, true)))))//只選中古上古都不同音的互通字
             {
-
-                Console.Write(listZy[i]);
-                luei4iong2 += listZy[i];
-                Console.Write(string.Join(";", in1zie5[listZy[i]]));
-                luei4iong2 += string.Join(";", in1zie5[listZy[i]]);
-                if (i == listZy.Count - 1)
+                for (int i = 0; i < listZy.Count; i++)
                 {
-                    Console.WriteLine();
-                    luei4iong2 += Environment.NewLine;
+
+                    Console.Write(listZy[i]);
+                    luei4iong2 += listZy[i];
+                    Console.Write(string.Join(";", in1zie5[listZy[i]]));
+                    luei4iong2 += string.Join(";", in1zie5[listZy[i]]);
+                    if (i == listZy.Count - 1)
+                    {
+                        Console.WriteLine();
+                        luei4iong2 += Environment.NewLine;
+                    }
                 }
+                string ciein = "";
+                for (int i = 0; i < listZy.Count; i++)
+                {
+                    ciein += string.Join(";", cie5in1[listZy[i]]) + " && ";
+                }
+                Console.WriteLine(ciein);
+                luei4iong2 += ciein + Environment.NewLine;
             }
-            string ciein = "";
-            for (int i = 0; i < listZy.Count; i++)
-            {
-                ciein += string.Join(";", cie5in1[listZy[i]]) + " && ";
-            }
-            Console.WriteLine(ciein);
-            luei4iong2 += ciein + Environment.NewLine;
-            //}
         }
 
         static Dictionary<string, List<string>> ZyDict(List<string> listZy)
@@ -452,7 +454,7 @@ namespace Shang4Gu3In1
             return checkRK ? res.Replace("tʀ", "rk").Replace("dʀ", "rg").Replace("tʰʀ", "rx").Replace("nʀ", "rŋ") : res;
         }
 
-        static Dictionary<string, List<string>> Cv3Sheng1Mu3(Dictionary<string, List<string>> dic)
+        static Dictionary<string, List<string>> Cv3Sheng1Mu3(Dictionary<string, List<string>> dic)//取聲母
         {
             Dictionary<string, List<string>> res = new Dictionary<string, List<string>>();
             foreach (var l in dic)
