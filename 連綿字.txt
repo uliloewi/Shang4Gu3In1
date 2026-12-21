@@ -4,10 +4,10 @@ qan && dzan &&
 qyä́m;qöm;qöp && qö;qö́ && 
 腤hˤəm䐶stˤəm;stəmɣ
 qöm && tsöm;tsím && 
-腌hɛp;hʀap;hɛm臢
-qyöp;qyäp;qyöm &&  && 
-骯kʰˤaŋɣ;gˤaŋɣ髒stˤaŋɣ
-kháng;xáng && tsáng && 
+ 腌hɛp;hʀap;hɛm臢
+ && qyöp;qyäp;qyöm &&  && 
+ 骯kʰˤaŋɣ;gˤaŋɣ髒stˤaŋɣ
+ && kháng;xáng && tsáng && 
 菴hʀam;hˤəm䕡ʀa
 qyäm;qöm && lyo && 
 胦haŋ;hʀˤɔŋ肛kʀˤɔŋ;xʀˤɔŋ
@@ -34,7 +34,7 @@ qrau && zy &&
 qáu;qàu && dáu;dàu;náu;nàu && 
 䯪kʰˤoɣ;kʰˤoh𩑤ŋˤoɣ
 kháu;khàu && ngáu && 
-𠴺hʀˤɛ嘔hˤɔ;hˤɔɣ
+𠴺hʀˤɛl嘔hˤɔ;hˤɔɣ
 qre && qu;qú && 
 崍ʀˤə嵦ŋˤə
 löi && ngöi && 
@@ -58,16 +58,18 @@ pra && tscra &&
 phra;pra && hra;ngra && 
 𢑦dø𢃳dø;pʀˤaɣ
 dzjiäu && dzjiäu;prá && 
-跁bʀˤaɣ;bʀˤah跒kʰʀˤaɣ
-brá;brà && khrá && 
+.跁bʀˤaɣ;bʀˤah跒kʰʀˤaɣ
+ && brá;brà && khrá && 
 𥝧bʀˤah稏hʀˤah
 brà && qrà && 
+𥎱bʀˤɛt䂒kʰʀˤɛt
+brät && khrät && 
 菝bˤat;bʀˤɛt葜kʰʀˤɛt
 buat;brät && khrät && 
 菝bˤat;bʀˤɛt𦸉kʰʀˤɛt
 buat;brät && khrät && 
-𥎱bʀˤɛt䂒kʰʀˤɛt
-brät && khrät && 
+鳻bən;pʀˤan鳩ko
+büën;pran && kyu && 
 螌pʀˤan蝥mɔ;mʀˤo;mo;mɔh
 pran && müo;mrau;myu;müò && 
 斒pʀˤan;pʀˤɛn斕ʀˤɛn
@@ -84,22 +86,24 @@ puàn && ngàn;ngyä̀n &&
 thàn && buàn && 
 𧭤pʀˤøkh噪sˤoh
 pràu && sàu && 
+憊bʀˤəh賴ʀˤath
+brä̀i && làj && 
+㔥bʀˤɛlɣ𠢲kʰʀˤəɣ
+bré && khrä́i && 
 阸hʀˤɛk;hʀˤɛkh㠔pʀˤɛkh
 qrek;qrè && prè && 
-蘿ʀˤal蔔bˤək
-lö && bëk && 
-蓓bˤøɣ;bˤəlɣ蕾ʀʷˤəlɣ
-bö́i;buö́i && luö́i && 
+蓓bˤəɣ;bˤøɣ蕾ʀʷˤəlɣ
+buö́i;bö́i && luö́i && 
 賴ʀˤath䟺bˤath;pˤath
 làj && bàj;pàj && 
 顚伂pˤath
  && pàj && 
-𣬪pˤath㲡nˤath
+𣬪pˤath㲡ŋlˤath
 pàj && nàj && 
 𥄔pˤath;pʰˤath昧mˤəth;mˤath
 pàj;phàj && muö̀i;màj && 
-蔽pɛth芾pəth;pət;pˤath
-pièj && püë̀i;püët;pàj && 
+蔽pɛt;pɛth芾pəth;pət;pˤath
+piät;pièj && püë̀i;püët;pàj && 
 橐tʰˤak𩇯
 thak &&  && 
 㢰bʀɛlh㢻nʀʷɛlh
@@ -116,22 +120,24 @@ qúng && búng &&
 ngyu && biei;piḯ;piï;piéng && 
 㯅pˤɛ;bɛ;bʀɛ㯕sxˤɛ
 piei;biï;byï && siei && 
+蓖pˤøl麻mʀˤal
+piei && mra && 
 梐bˤølɣ;pˤøl枑ɣˤah
 biéi;piei && xò && 
-𥏠pˤɛ𥎬
-piei &&  && 
 狴pˤøl犴ŋˤan;ŋˤanh
 piei && ngan;ngàn && 
 峽ɣʀˤəp崥bˤɛ;pɛɣ
 xräp && biei;piḯ && 
+𦸣pɛɣ;bˤɛɣ;pøth鼠xlʷaɣ莞gʀʷˤanɣ;kʷˤan;gʷˤan
+piḯ;biéi;pì && sjyó && xwán;kuan;xuan && 
 𠈺bˤɛlɣ㒅kʰˤɛlɣ
 biéi && khiéi && 
 犢ɣlˤɔk襣bøth
 duk && bì && 
-㪏pˤɛɣ;pˤɛh㪒ŋˤɛ;ŋˤɛɣ
+㪏pˤɛɣ;pˤɛh㪒ŋˤɛl;ŋˤɛlɣ
 piéi;pièi && ngiei;ngiéi && 
-薜bˤɛkh;pʀˤɛk荔ʀɛkh;ʀˤɛkh
-bièi;prek && liï̀;lièi && 
+薜pʀˤɛk;bˤɛkh荔ʀɛkh;ʀˤɛkh
+prek;bièi && liï̀;lièi && 
 篳pøt篥ʀøt
 pit && lit && 
 鷝pøt;pʰøt鴋baŋ;paŋ;pʰaŋɣ
@@ -142,8 +148,6 @@ pit && lö &&
 buot;byt && tscyt && 
 胇bʀət肸xət;xʀət
 byt && hyët;hyt && 
-荸薺sdˤølɣ;sdøl
- && dziéi;dzi && 
 㱸bɛk;bˤɛk㱤sˤɛk
 biäk;biek && siek && 
 鷿bˤɛk鷉
@@ -158,18 +162,20 @@ pyk && üyk &&
 pyk && tscyk && 
 腷bøk臆hək
 byk && qyk && 
-鶝pək;bøk𪂉ɣʷək
-pyuk;byk && üyk && 
-鵖pʀəp;bʀap鴔bʀəp;bʀəp;bʀap
-pyp;byäp && byp;byp;byäp && 
-瘭pø疽stʰʷa;mok
-piäu && tshyo;myuk && 
-𦠎pø;pʰø𦟞xˤø
+鶝bøk;pək𪂉ɣʷək
+byk;pyuk && üyk && 
+鵖pʀap;pʀəp鴔pʀəp;bʀəp;bʀəp
+pyäp;pyp && pyp;byp;byp && 
+瘭pø疽stʰʷa
+piäu && tshyo && 
+𦠎pø;pʰø𦞵xˤø
 piäu;phiäu && hieu && 
 蝙pˤɛn蝠pək
 pien && pyuk && 
 萹pˤɛnɣ;pʰɛn;pˤɛn蓄xok;ʀxok
 pién;phiän;pien && hyuk;tchyuk && 
+𥣰pˤøn;pˤønɣ豆dˤɔh
+pien;pién && dù && 
 愝hˤɛnɣ惼pˤɛnɣ
 qién && pién && 
 艑bˤɛnɣ艖sdˤal;stʰʀˤal
@@ -178,12 +184,14 @@ bién && dzö;tschra &&
 bién && buk && 
 雀støk䒪bʀɛnh
 tsyak && byä̀n && 
-蹩bˤøt躠sˤat
-biet && sat && 
-𩓝bˤɛt䫔kʰˤɛt;kʰˤɛth;kʰˤɛh
-biet && khiet;khièi;khièi && 
+蹩bˤøt𨇨sˤøt
+biet && siet && 
+𩓝bˤɛt䫔kʰˤɛt;kʰˤɛkh
+biet && khiet;khièi && 
 大dˤalh;dˤath;tʰˤat𡷘bʀat
 dö̀;dàj;that && byät && 
+檳pøn榔ʀˤaŋɣ;ʀˤaŋ
+pin && láng;lang && 
 䚔pøn;pønh;pʰønh𧢜ban;pʰanh
 pin;pìn;phìn && büon;phüòn && 
 璘ʀøn霦pʀøn
@@ -194,16 +202,16 @@ piä́ng;piäng;bieng && jiäng &&
 bieng && sieng && 
 嶓pˤal冢tʀɔŋɣ
 puö && tcyóng && 
-玻pʰˤal璃ʀɛl
-phuö && liï && 
+ 玻pʰˤal璃ʀɛl
+ && phuö && liï && 
+ 蘿ʀˤal蔔bˤək
+ && lö && bëk && 
 駊pˤalɣ;pʰˤalɣ騀ŋˤalɣ
 puö́;phuö́ && ngö́ && 
 爆pʀˤøk;pʀˤøkh;pˤak爍xløk
 prök;pràu;puak && sjyak && 
 䑈pʀˤøk犖ʀˤøk
 prök && lrök && 
-骲bʀˤoɣ;bʀˤokh;pʰˤɔk;bʀˤok箭skɛnh
-bráu;bràu;phuk;brök && tsiä̀n && 
 䄶bˤət;bʀøt稡stʷˤət
 buot;byt && tsuot && 
 𣭷bˤət㲞sʷˤət
@@ -234,8 +242,8 @@ puak;brek;byäk && lo &&
 puak && dang && 
 餺pˤak飥tʰˤak
 puak && thak && 
-㟝bˤɔɣ塿ʀˤɔɣ
-bú && lú && 
+培bˤə;bˤɔɣ塿ʀˤɔɣ
+buöi;bú && lú && 
 䴺bˤɔɣ𪌘tʰˤɔɣ
 bú && thú && 
 婄bˤə;bˤɔɣ;pʰˤɔɣ𡝦nˤɔɣ
@@ -252,16 +260,18 @@ pò && byú &&
 bò;phò && lò && 
 糖ɣlˤaŋ䊇
 dang &&  && 
-餹ɣlˤaŋ餔pˤa;bˤah
-dang && po;bò && 
-鵏pˤa;bˤah鼓kˤaɣ
-po;bò && kó && 
+餹ɣlˤaŋ餔bˤah;pˤa
+dang && bò;po && 
+鵏bˤah;pˤa鼓kˤaɣ
+bò;po && kó && 
 彭bʀˤaŋ䧤pˤɔk
 bräng && puk && 
 棫ɣʷək樸bˤa;pʰʀˤɔk;bˤɔk;pˤɔk
 üyk && bo;phrök;buk;puk && 
 獛pˤɔk鉛ɣlʷɛn
 puk && jvän && 
+𪖈pˤɔk𪔿pʰˤɔk
+puk && phuk && 
 鏷bˤok𨬕
 bok &&  && 
 䗱bˤɔk;bˤok蠃ʀʷˤal;ʀʷˤalɣ
@@ -282,20 +292,22 @@ ngö́m;khym;khým;khyä́m && tshö́m;sö́m &&
 tshàn && làn && 
 蠐sdøl;sdˤøl螬sdˤo
 dzi;dziei && dzau && 
+髝ʀˤo;ʀˤoh髞sˤoh
+lau;làu && sàu && 
 𠹊stʰˤoɣ𡂕ʀˤoɣ
 tsháu && láu && 
 愺stʰˤoɣ恅ʀˤoɣ
 tsháu && láu && 
-寀stʰˤəɣ地ɣlɛlh°
-tshö́i && dì && 
+寀stʰˤəɣ地glˤɛlh;glˤal
+tshö́i && dì;dö && 
 䊞tʰʀˤɛk;tʀˤɛk𥹵tʰʀɔk
 tchrek;tcrek && tchyok && 
-㞚sʀˤap;skʰʀəp;skʀˤəp㞏ʀgəp
-scrap;tschyp;tscräp && dcyp && 
+㞚sʀˤap;skʰʀəp;skʀˤəp㞏pʰʀɛp;ʀgəp
+scrap;tschyp;tscräp && phüöp;dcyp && 
 𡍪skʰʀəp㙷ʀgəp;ʀgap
 tschyp && dcyp;dcyäp && 
-謅stʰʀo;stʰʀˤoɣ䜉stʰʀøt
-tschyu;tschráu && tschyt && 
+謅stʰʀo;stʰʀˤoɣ䜉stʰʀøt;tʰʀɛl;tʰʀølh;tʰʀølh°
+tschyu;tschráu && tschyt;tchyï;tchyì;tchỳ && 
 跉ʀɛŋ;ʀˤɛŋ䟓tʀˤɛŋ;tʰʀˤaŋ;tʰʀɛŋ
 liäng;lieng && tcreng;tchräng;tchiäng && 
 欃sdʀˤamh;sdʀˤəm槍stʰʀˤaŋ;stʰaŋ
@@ -318,17 +330,19 @@ dzcreng;dzcräng && üäng;xweng &&
 dzcreng && nreng && 
 鏳sdʀˤɛŋ鎗stʰʀˤaŋ
 dzcreng && tschräng && 
+蠪ʀˤɔŋ虰tˤɛŋ;tʰʀɛŋ;dʀˤəŋ蟻ŋʀalɣ
+lung && tieng;tchiäng;dcreng && ngyḯ && 
 䆵dʀˤɛŋ𥥈hʀʷˤaŋh;hʀʷˤɛŋ
 dcreng && qwä̀ng;qweng && 
-碅磳stˤəŋ;sdʀəŋ
- && tsëng;dzcyng && 
+硱kʰʷˤənɣ;kʰəŋ磳stˤəŋ;sdʀəŋ
+khuón;khyng && tsëng;dzcyng && 
 瞢moŋ;moŋh;mˤəŋ䁬sdˤəŋ
 myung;myùng;mëng && dzëng && 
 蹭stʰˤəŋh蹬dˤəŋh
 tshë̀ng && dë̀ng && 
 䐤stʰʀˤɛl;stʰʀˤal腶tʷˤanh
 tschre;tschra && tuàn && 
-侘tʰʀˤakh;tʰʀˤa傺tʰʀath
+侘tʰʀˤakh;tʰʀˤa傺tʰʀɛth
 tchrà;tchra && tchyèj && 
 㝞hʀˤa𡨀ʀgˤa
 qra && dcra && 
@@ -344,8 +358,8 @@ tchyäm;sjiäm && tsjhiäm;hräm;hiem &&
 tsjhiäm && tsjhièj;tsjhiḯ && 
 僝sgʀˤɛn;sgʀʷanh僽sgʀoh
 dzcrän;dzcüä̀n && dzcyù && 
-單tˤan;dɛn;dɛnh;dɛnɣ于ɣʷa
-tan;dzjiän;dzjiä̀n;dzjiä́n && üo && 
+單dɛn;dɛnh;dɛnɣ;tˤan于ɣʷa
+dzjiän;dzjiä̀n;dzjiä́n;tan && üo && 
 撣dˤanh;dˤan;dɛn援ɣʷan;ɣʀʷanh
 dàn;dan;dzjiän && üon;üä̀n && 
 儃dˤan;dɛn佪ɣʷˤəl
@@ -354,8 +368,8 @@ dan;dzjiän && xuöi &&
 dzjiän && qvän && 
 萇dʀaŋ楚skʰʀaɣ;skʰʀah
 dcyang && tschyó;tschyò && 
-蟾tam;dam蜍ɣlʷa;dʷa
-tsjiäm;dzjiäm && jyo;dzjyo && 
+蟾dam;tam蜍ɣlʷa;dʷa
+dzjiäm;tsjiäm && jyo;dzjyo && 
 獑sdʀˤəm;sdʀˤam猢ɣˤa
 dzcräm;dzcram && xo && 
 嫦娥ŋˤal
@@ -366,6 +380,8 @@ dzjyang && jyang &&
 dzjyang;dzjyàng && jyang && 
 䳯dʀɔŋ𪄹glaŋ
 dcyong && dzjyang && 
+𡾰gʀɛnɣ;kʀɛnɣ嵼sxʀˤɛnɣ
+gyä́n;kyä́n && scrä́n && 
 𢠵kʰlaŋɣ怳xʷaŋɣ
 tsjhyáng && hüáng && 
 欩tʰʀø歊xˤok;xʀø
@@ -386,9 +402,9 @@ xöm;xö́m && tschre &&
 tschre && tschyáng;scyáng && 
 鬼kʷəlɣ芆stʰʀˤɛl
 küë́i && tschre && 
-茈sdɛ;stɛɣ;sdʀˤɛ葫ɣˤa;xˤa
+茈sgɛ;skɛɣ;sgʀˤɛ葫ɣˤa;xˤa
 dziï;tsiḯ;dzcre && xo;ho && 
-𪗶sdʀˤɛ𪘲ŋʀˤɛ
+𪗶sgʀˤɛ𪘲ŋʀˤɛ
 dzcre && ngre && 
 瘛gˤɛth;kʰlɛt;kʰlɛth瘲stɔŋh
 xièi;tsjhiät;tsjhièj && tsyòng && 
@@ -412,7 +428,7 @@ tchyng && dcỳng;dcreng;dcyng &&
 tchym;scym && lièi && 
 綝ʀxəm纚sʀɛlɣ
 tchym && scyḯ && 
-鷐glən風pəm;pəmh
+鷐glən風pʀəm;pʀəmh
 dzjin && pyung;pyùng && 
 莐ʀgəm藩ban;pan
 dcym && büon;püon && 
@@ -450,8 +466,8 @@ sjyong && sjyó &&
 duk && sjyong && 
 埫ʀxɔŋɣ塎ɣlɔŋɣ
 tchyóng && jyóng && 
-躊dʀo躇dʀa
-dcyu && dcyo && 
+躊dʀo躇dʀa;dʀah
+dcyu && dcyo;dcyò && 
 𦡴dʀoɣ;dʀo腊sak
 dcyú;dcyu && siäk && 
 𦚈tʰˤak脪xənh;xʀənɣ;ʀxøl
@@ -470,25 +486,25 @@ xräm && dcyï &&
 dcyï && tsjit && 
 彽dʀøl徊ɣʷˤəl
 dcyi && xuöi && 
-菭ɣlˤə;ʀgøl蘠sdaŋ
+菭glˤə;ʀgə°蘠sdaŋ
 döi;dcyi && dzyang && 
 㚲tʰam;tʰap姼dalɣ;dal;tʰɛlɣ
 tsjhiäm;tsjhiäp && dzjiḯ;dzjiï;tsjhiḯ && 
 惉懘tʰɛth;tʰalɣ
  && tsjhièj;tsjhiḯ && 
-嚜mʀølh杘tʰʀølh
+嚜mʀøth杘tʰʀøth
 myì && tchyì && 
 跮tʰʀøt;tʰʀøth踱dˤak
 tchyt;tchyì && dak && 
-佁ɣləɣ;lˤəɣ;ʀxəh儗ŋəɣ;ŋəh;ŋˤəh;xˤəh
-jý;jö́i;tchỳ && ngý;ngỳ;ngö̀i;hö̀i && 
+佁ɣləɣ;ɣlˤəh°;ʀxəh儗ŋəɣ;ŋəh;ŋˤəh;xˤəh
+jý;jö̀i;tchỳ && ngý;ngỳ;ngö̀i;hö̀i && 
 蚇tʰak蠖hʷˤak
 tsjhiäk && quak && 
 淔tʰʀək灌kʷˤanh
 tchyk && kuàn && 
-谿kʰˤɛ𪀦ʀxək
-khiei && tchyk && 
 鸂kʰˤɛ鷘ʀxək
+khiei && tchyk && 
+谿kʰˤɛ𪀦ʀxək
 khiei && tchyk && 
 湁ʀxəp湒stəp
 tchyp && tsip && 
@@ -500,8 +516,8 @@ gyo && dcyo &&
 dcyu && dcyo && 
 著dʀa;tʀaɣ;tʀah;tʀak;dʀak雍hɔŋh;hɔŋ
 dcyo;tcyó;tcyò;tcyak;dcyak && qyòng;qyong && 
-休xo;xɔɣ屠dˤa;dʀa
-hyu;hüó && do;dcyo && 
+休xoɣ;xo;xɔɣ屠dˤa;dʀa
+hyú;hyu;hüó && do;dcyo && 
 荎dʀøl;dˤøt藸tʀa;dʀa
 dcyi;diet && tcyo;dcyo && 
 茱dɔ萸lɔ
@@ -528,10 +544,10 @@ liän && tchüä̀n;tchüän &&
 dcröng && khröng && 
 饞sdʀˤəm𩞐sdʀˤɔŋ
 dzcräm && dzcröng && 
-愴stʰʀaŋh;stʰʀaŋɣ恍kʷˤaŋ
-tschyàng;tschyáng && kuang && 
-𡯥xʷˤəl;xʀʷˤəl尵dʷˤəl;dʀʷˤəl
-huöi;hwäi && duöi;dcwäi && 
+愴stʰʀaŋh;stʰʀaŋ;stʰʀaŋɣ恍kʷˤaŋ
+tschyàng;tschyang;tschyáng && kuang && 
+虺xʷˤəl;xʀʷˤəl;xʷəlɣ尵dʷˤəl;dʀʷˤəl
+huöi;hwäi;hüë́i && duöi;dcwäi && 
 鳻bən;pʀˤan鶞ʀxʷən
 büën;pran && tchüyn && 
 𦚧kʰlʷənɣ䏰nʷənh
@@ -540,6 +556,10 @@ tsjhvín && njvìn &&
 tshiei && qreng && 
 麡sdˤøl;sdʀˤøl;stˤøl狼ʀˤaŋ
 dziei;dzcräi;tsiei && lang && 
+蝤sto;sdo蠐sdøl;sdˤøl
+tsyu;dzyu && dzi;dziei && 
+ 荸薺sdˤølɣ;sdøl
+ &&  && dziéi;dzi && 
 𧙞skʰɛk膝søt
 tshiäk && sit && 
 𪒑skʰˤɛk𪒄mˤɛk
@@ -560,8 +580,14 @@ dziäu && ngieu &&
 lieu && dziäu;dzcrau && 
 僬støh;sdø;stø僥ŋˤø
 tsiä̀u;dziäu;tsiäu && ngieu && 
+㴥stʰøh㴂tʰˤam
+tshiä̀u && tham && 
+傻sxʀʷˤalɣ;sxʀʷˤalh俏stʰøh
+scwá;scwà && tshiä̀u && 
 𪑊stʰøh䵴ɣləŋh
 tshiä̀u && jỳng && 
+傻sxʀʷˤalɣ;sxʀʷˤalh偢
+scwá;scwà &&  && 
 桾kʷən櫏stʰɛn
 küën && tshiän && 
 䇹kʷən䉦stʰɛn
@@ -578,6 +604,8 @@ döm && mra &&
 tshièn;tshiä̀ng && lièn && 
 嬮hamh;ham;hap嬱stʰamh
 qiä̀m;qiäm;qiäp && tshiä̀m && 
+趔ʀɛt趄stʰʷa
+liät && tshyo && 
 鵁kʀˤo鶄stʰˤɛŋ;stɛŋ
 krau && tshieng;tsiäng && 
 蜻stʰˤɛŋ;stɛŋ蜓dˤɛŋ;dˤɛŋɣ;dˤøŋɣ
@@ -588,22 +616,18 @@ tsìm;tshim && jim &&
 dzim && ngräm && 
 眳mɛŋɣ;mˤɛŋɣ睛stɛŋ;stʰɛŋɣ
 miä́ng;miéng && tsiäng;tshiä́ng && 
-䒌mˤɛŋh靘stʰˤɛŋ;stʰˤɛŋh
-mièng && tshieng;tshièng && 
+䒌mˤɛŋh靘stʰˤɛŋh;stʰˤɛŋ
+mièng && tshièng;tshieng && 
 𪓰stʰo𪓿slɛl
 tshyu && sjiï && 
-次stʰølh蟗stʰo
-tshì && tshyu && 
-蝤sto;sdo蠐sdøl;sdˤøl
-tsyu;dzyu && dzi;dziei && 
+次stʰølh;sdøl蟗stʰo
+tshì;dzi && tshyu && 
 嵯stʰʀɛl;sdˤal峨ŋˤal
 tschyï;dzö && ngö && 
-銼stʰʷˤalh;sdʷˤal;stʷˤal;sdʷˤal𨰠ʀʷˤal
-tshuö̀;dzuö;dzuö;dzuö && luö && 
+銼stʷˤal;stʰʷˤalh;sdʷˤal;sdʷˤal𨰠ʀʷˤal
+tsuö;tshuö̀;dzuö;dzuö && luö && 
 硰sʀˤal;stʷˤalɣ;stʰˤalɣ石dak
 scra;tsuö́;tshö́ && dzjiäk && 
-擩nˤɔh;nɔɣ;nʷəl;nɔh;nˤɔh莝stʰʷˤalh
-nù;njüó;njvi;njüò;nù && tshuö̀ && 
 𨣼stʰˤɔŋ𨢊mˤɔŋ
 tshung && mung && 
 從stʰɔŋ;sdɔŋ;sdɔŋh容ɣlɔŋ
@@ -644,11 +668,11 @@ tshi && tshyo &&
 qrök && tshvän && 
 𦭵ɣlaŋ葲sgʷɛn
 jyang && dzvän && 
-𦽏bɔ茈sdɛ;stɛɣ;sdʀˤɛ
+𦽏bɔ茈sgɛ;skɛɣ;sgʀˤɛ
 büo && dziï;tsiḯ;dzcre && 
-無ma𣐑sdɛ
+無ma𣐑sgɛ
 müo && dziï && 
-𪈁kləm鴜sdɛ;stɛ
+𪈁kləm鴜sgɛ;skɛ
 tsjim && dziï;tsiï && 
 𧓉sdøl螬sdˤo
 dzi && dzau && 
@@ -662,8 +686,8 @@ kyu;küi && tsy;dzy &&
 lo && tsy;dzy && 
 妲tˤat己kəɣ
 tat && ký && 
-獦kˤat;ʀap狚tˤanɣ;tˤanh;tˤat
-kat;liäp && tán;tàn;tat && 
+獦kˤat;ʀap狚tˤat;tˤanɣ;tˤanh
+kat;liäp && tat;tán;tàn && 
 𧝒ɣʀʷˤaŋ褡klˤəp;klˤap
 xwäng && töp;tap && 
 㜓klˤəp姶hˤəp
@@ -672,14 +696,14 @@ töp && qöp &&
 xöp && döp && 
 馺sxˤəp𩣯glˤəp
 söp && döp && 
-儑ŋˤap;ŋˤəmh;ŋˤəp𠉤glˤəp
-ngap;ngö̀m;ngöp && döp && 
+𠉤glˤəp儑ŋˤap;ŋˤəmh;ŋˤəp
+döp && ngap;ngö̀m;ngöp && 
 菈ʀˤəp𦾽glˤəp
 löp && döp && 
 䗘kˤap𧌏dˤəp
 kap && döp && 
-𣤶skˤəp;stok;sdok𣣴glˤəp
-tsöp;tsyuk;dzyuk && döp && 
+𣤶stok;sdok;stˤəp𣣴glˤəp
+tsyuk;dzyuk;tsöp && döp && 
 𥀰ʀˤap㿴tˤap
 lap && tap && 
 𩝣tˤap𩚛nˤap
@@ -700,21 +724,21 @@ xuang && tán;tàn &&
 tuòn &&  && 
 顲ʀˤəmɣ;ʀˤəmh;ʀəmɣ䪴klˤəmɣ;kləmɣ
 lö́m;lö̀m;lím && tö́m;tsjím && 
-石dak䃫tˤamɣ
+石dak䃫klˤamɣ
 dzjiäk && tám && 
 嵣ɣlˤaŋɣ;ɣlˤaŋh㟐mˤaŋh;mˤaŋɣ
 dáng;dàng && màng;máng && 
 菡ɣˤəmɣ萏ɣlˤəmɣ
 xö́m && dö́m && 
-獵ʀap狚tˤanɣ;tˤanh;tˤat
-liäp && tán;tàn;tat && 
-澶dˤanh;dɛn漫mˤanh
-dàn;dzjiän && muàn && 
+獵ʀap狚tˤat;tˤanɣ;tˤanh
+liäp && tat;tán;tàn && 
+澶dɛn;dˤanh漫mˤanh
+dzjiän;dàn && muàn && 
 䕞ʀˤaŋh𦿆dˤaŋh
 làng && dàng && 
 莨ʀˤaŋ菪
 lang &&  && 
-閃xlamɣ;xlamh闣klˤaŋh
+閃slamɣ;slamh闣klˤaŋh
 sjiä́m;sjiä̀m && tàng && 
 魛tˤo魚ŋa
 tau && ngyo && 
@@ -722,8 +746,8 @@ tau && ngyo &&
 tau && xau && 
 𪑚ʀˤə𪒴tˤə;dˤə
 löi && töi;döi && 
-駘ɣlˤə;ɣlˤəɣ蕩dˤaŋɣ;tʰˤaŋh
-döi;dö́i && dáng;thàng && 
+駘ɣlˤə;ɣlˤəɣ蕩dˤaŋɣ;tʰˤaŋ;tʰˤaŋh
+döi;dö́i && dáng;thang;thàng && 
 輆kʰˤəɣ軩ɣlˤəɣ
 khö́i && dö́i && 
 𢄔tˤath方baŋ;paŋ
@@ -740,6 +764,8 @@ këk && tëk &&
 thap && tëng && 
 𧀧mˤəŋh𧄼tˤəŋh
 më̀ng && të̀ng && 
+踜ʀˤəŋh蹬dˤəŋh
+lë̀ng && dë̀ng && 
 㱥ʀəŋ;ʀˤəŋh𣩟dˤəŋh
 lyng;lë̀ng && dë̀ng && 
 倰ʀˤəŋ僜dˤəŋh;dˤəŋh;tʰʀəŋ
@@ -754,8 +780,8 @@ tiei;tièi && xiei;kvei &&
 diei;tiei && xvei && 
 𦠓ʀˤɛk䐎tˤɛ
 liek && tiei && 
-剅ʀˤɔ;tˤɔ㓳tˤɛ
-lu;tu && tiei && 
+剅tˤɔ;ʀˤɔ㓳tˤɛ
+tu;lu && tiei && 
 䬫dˤøl;tˤøl餬ɣˤa
 diei;tiei && xo && 
 螮tɛth蝀tˤɔŋ;tˤɔŋɣ
@@ -776,10 +802,8 @@ lieng && tiek &&
 tiek && liek && 
 馬mʀˤaɣ𩷎dˤɛk
 mrá && diek && 
-嘀咕
- &&  && 
-弴tʷˤən;tˤø弓kʷəŋ
-tuon;tieu && kyung && 
+ 弴tʷˤən;tˤø弓kʷəŋ
+ && tuon;tieu && kyung && 
 𦶌tˤø葫ɣˤa;xˤa
 tieu && xo;ho && 
 𩾗stø;tˤø鷯ʀøh;ʀˤø
@@ -790,12 +814,14 @@ tcrau;tsjiäu;tcyu;tiéu && liéu &&
 ngràu;khiéu;khrau && diéu && 
 伄tˤøkh儅klˤaŋ;tˤaŋh
 tièu && tang;tàng && 
-窵tˤøh窅hˤøɣ;hʀˤø
-tièu && qiéu;qrau && 
+窵tˤøh窅hʀˤø;hˤøɣ
+tièu && qrau;qiéu && 
 驒dˤal;dˤan;tˤɛn騱gˤɛ
 dö;dan;tien && xiei && 
 𩬑tˤɛm鬑ʀˤɛm;ʀam
 tiem && liem;liäm && 
+䩇tʀˤɛm;tˤɛm𩈜tʷˤəl
+tcräm;tiem && tuöi && 
 蝘hanɣ;hˤɛnɣ蜒lɛn
 qyón;qién && jiän && 
 㶘ɣlˤɛmɣ淊gˤəmɣ;hʀˤəm;hʀˤəmh;ɣlamɣ
@@ -850,8 +876,8 @@ bieng && diéng;dièn &&
 dieng;diéng;dién && muk && 
 鹿ʀˤɔk茤
 luk &&  && 
-哆tˤalɣ;tˤalh;tʀˤalh;tʰʀˤal;tʰalɣ;tʰaɣ;tʰəh嗦
-tö́;tö̀;tcrà;tchra;tsjhiḯ;tsjhyá;tsjhỳ &&  && 
+ 哆tˤalɣ;tˤalh;tʀˤalh;tʰʀˤal;tʰalɣ;tʰaɣ;tʰəh嗦
+ && tö́;tö̀;tcrà;tchra;tsjhiḯ;tsjhyá;tsjhỳ &&  && 
 瀢ɣlʷˤəlɣ;ɣlʷəlɣ𣵻ɣlˤalɣ
 duö́i;jví && dö́ && 
 活gʷˤat;kʷˤat莌xlʷˤat;ɣlʷˤat
@@ -868,10 +894,10 @@ sak && dak &&
 tsjvin && dak && 
 𨍏dˤak輅ʀˤak;ʀˤakh
 dak && lak;lò && 
-菄tˤɔŋ風pəm;pəmh
+菄tˤɔŋ風pʀəm;pʀəmh
 tung && pyung;pyùng && 
-儱ʀɔŋh;ʀˤɔŋɣ倲tˤɔŋ
-lyòng;lúng && tung && 
+儱ʀɔŋh;ʀˤɔŋ;ʀˤɔŋɣ倲tˤɔŋ
+lyòng;lung;lúng && tung && 
 𢔅tˤɔŋ然nɛn
 tung && njiän && 
 蛞kʰʷˤat𧓕tˤɔŋ
@@ -884,6 +910,8 @@ múng;më̀ng && túng &&
 tùng && tshyong;song;sùng;syong && 
 佔tˤɛm侸tˤɔ
 tiem && tu && 
+僂ʀɔɣ;ʀˤɔ;ʀˤɔh侸tˤɔ
+lüó;lu;lù && tu && 
 𩮷tˤɔ𩮶sˤɔ
 tu && su && 
 蝌kʰʷˤal蚪tˤɔɣ
@@ -914,8 +942,8 @@ luk;lyok && dok;duk;dcyuk &&
 luk && duk && 
 罜dˤɔk;tɔh䍡ʀˤɔk
 duk;tsjüò && luk && 
-㒔dɔk;dˤɔk㑛slɔk;sˤɔk
-dzjyok;duk && sjyok;suk && 
+㒔dɔk;dˤɔk㑛sˤɔk;slɔk
+dzjyok;duk && suk;sjyok && 
 𣫔tˤɔk𣫎sˤɔk
 tuk && suk && 
 蝳dˤok蜍ɣlʷa;dʷa
@@ -926,8 +954,8 @@ dok;dö̀i && màu;muö̀i;mok &&
 dang && duot && 
 鶟dʷˤət鶘ɣˤa
 duot && xo && 
-榾kʷˤət柮klʷˤət;sgʷˤat
-kuot && tuot;dzuat && 
+榾kʷˤət柮sgʷˤat;klʷˤət
+kuot && dzuat;tuot && 
 䮩kʷˤət𩢎klʷˤət
 kuot && tuot && 
 冒mˤokh;mˤək頓tʷˤənh
@@ -936,14 +964,12 @@ màu;mëk && tuòn &&
 ku && tuan && 
 仯stʰʀˤoh偳tʰʷˤan;tʷˤan
 tschràu && thuan;tuan && 
-腶tʷˤanh脩so;sø
-tuàn && syu;siäu && 
+腶tʷˤanh脩dˤøk;so;sø
+tuàn && diek;syu;siäu && 
 毋ma頧tʷˤəl;tʷˤəlɣ
 müo && tuöi;tuö́i && 
-䩇tʀˤɛm;tˤɛm𩈜tʷˤəl
-tcräm;tiem && tuöi && 
-礧ʀʷˤəlɣ;ʀʷˤəlh䃍ɣlʷˤəlh
-luö́i;luö̀i && duö̀i && 
+ 礧ʀʷˤəlɣ;ʀʷˤəlh䃍ɣlʷˤəlh
+ && luö́i;luö̀i && duö̀i && 
 𨻾ʀʷˤəlɣ𡑈tʷˤəlɣ
 luö́i && tuö́i && 
 頛ʀʷˤəlɣ頧tʷˤəl;tʷˤəlɣ
@@ -964,8 +990,8 @@ thö́m;dö́m && duö̀i &&
 dö́m && duö̀i && 
 𩪁kʷˤəlh䯟ɣlʷˤəlh
 kuö̀i && duö̀i && 
-餛ɣʷˤən飩dʷˤən
-xuon && duon && 
+ 餛ɣʷˤən飩dʷˤən
+ && xuon && duon && 
 混ɣʷˤənɣ沌dʷˤən;dʷˤənɣ;dʀʷanɣ
 xuón && duon;duón;dcüä́n && 
 倱ɣʷˤənɣ伅
@@ -975,8 +1001,8 @@ duòn && xuon;nguon;nguòn &&
 䭡hˤənh;hʷˤənh䭓ŋˤənh
 qòn;quòn && ngòn && 
 瀴;hʀˤaŋh;hˤɛŋɣ㵾stʰʀɛŋh;sdɛŋh
-miéng;qrä̀ng;qiéng && tschrä̀ng;dziä̀ng && 
-婼ʀxak;na;nɛ羌kʰaŋ
+miéng;qrä̀ng;qiéng && tschyä̀ng;dziä̀ng && 
+婼tʰʀak;na;nɛ羌kʰaŋ
 tchyak;njya;njiï && khyang && 
 連ʀɛn洏nʀə
 liän && njy && 
@@ -1012,9 +1038,11 @@ qyë́i;qö̀i && phüë̀i &&
 büë̀i && jvi;jvì && 
 蘆ʀa;ʀˤa䉬path
 lyo;lo && püö̀j && 
-猦pəm𤝕mˤoɣ
+鼣bath鼠xlʷaɣ
+büö̀j && sjyó && 
+猦pʀəm𤝕mˤoɣ
 pyung && mú && 
-猦pəm母mˤoɣ
+猦pʀəm母mˤoɣ
 pyung && mú && 
 偓hʀˤɔk㒥pʰoŋ
 qrök && phyung && 
@@ -1058,8 +1086,8 @@ büo && sang &&
  && büo && 
 枹pʀˤo;bo;bɔ䍐xˤanɣ;xˤanh
 prau;byu;büo && hán;hàn && 
-枹pʀˤo;bo;bɔ罕xˤanɣ
-prau;byu;büo && hán && 
+枹pʀˤo;bo;bɔ罕xˤanɣ;xˤanh
+prau;byu;büo && hán;hàn && 
 枎ba疏sʀah;sʀa
 büo && scyò;scyo && 
 粰bo𥹷ʀo
@@ -1068,40 +1096,42 @@ byu && lyu &&
 byu && jý && 
 鉜bo鏂hˤɔ
 byu && qu && 
-輿ɣlʷah;ɣlʷa父paɣ;baɣ
-jyò;jyo && püó;büó && 
+輿ɣlʷah;ɣlʷa父baɣ;paɣ
+jyò;jyo && büó;püó && 
 萐sʀˤəp;sʀap莆paɣ
 scräp;scyäp && püó && 
 輿ɣlʷah;ɣlʷa𧉊paɣ
 jyò;jyo && püó && 
-㕮paɣ;baɣ咀stʷaɣ;sdʷaɣ
-püó;büó && tsyó;dzyó && 
+㕮baɣ;paɣ咀stʷaɣ;sdʷaɣ
+büó;püó && tsyó;dzyó && 
 𥒰paɣ䃊stak;stʷaɣ
 püó && tsiäk;tsyó && 
-蜛ka蚥paɣ;baɣ
-kyo && püó;büó && 
+蜛ka蚥baɣ;paɣ
+kyo && büó;püó && 
 𩾿baɣ鳼mən
 büó && müën && 
 䘀boɣ螽toŋ
 byú && tsjyung && 
 鼠xlʷaɣ𧌈bəɣ
 sjyó && byú && 
-附bˤɔɣ;bɔh;bɔh婁ʀɔ;ʀˤɔ
-bú;büò;büò && lüo;lu && 
+附bˤɔɣ;bɔh婁ʀɔ;ʀˤɔ
+bú;büò && lüo;lu && 
+䠵bɔh䠼slɔh
+büò && sjüò && 
 嘔hˤɔ;hˤɔɣ咐pɔ
 qu;qú && püo && 
-踾pʰøk;pək;bøk踧dˤøk;stok
-phyk;pyuk;byk && diek;tsyuk && 
-偪pək;pøk陽laŋ
-pyuk;pyk && jyang && 
-茯bok苓ʀøŋ;ʀˤɛŋ
+踾pʰøk;bøk;pək踧dˤøk;stok
+phyk;byk;pyuk && diek;tsyuk && 
+偪pøk;pək陽laŋ
+pyk;pyuk && jyang && 
+茯bək苓ʀøŋ;ʀˤɛŋ
 byuk && lin;lieng && 
-𪃃bok鶝pək;bøk
-byuk && pyuk;byk && 
+𪃃bok鶝bøk;pək
+byuk && byk;pyuk && 
 蘆ʀa;ʀˤa菔bək;bˤək
 lyo;lo && byuk;bëk && 
-䔰pʰək;pəkh𦼱sgʷɛnɣ
-phyuk;pyù && dzvä́n && 
+䔰pəkh;pʰək𦼱sgʷɛnɣ
+pyù;phyuk && dzvä́n && 
 熚pøt𤊸pət
 pit && püët && 
 仿pʰaŋɣ佛bət
@@ -1120,33 +1150,33 @@ kö́m;kùng;kö̀m && jüo &&
 kàm;krä̀m && thàm && 
 㟸kˤo㟉ʀˤo
 kau && lau && 
-咎kˤo;goɣ繇lø;lo;dʀoh
-kau;gyú && jiäu;jyu;dcyù && 
-𪁜ʀˤaŋ鷱kˤo
+咎goh;goɣ;kˤo繇lø;lo;dʀoh
+gyù;gyú;kau && jiäu;jyu;dcyù && 
+𪁜ʀˤaŋ鷎kˤo
 lang && kau && 
 桔kˤɛt;gˤɛt槔kˤo
 kiet;xiet && kau && 
 女nʀaɣ;nʀah𥓖kˤoɣ
 nyó;nyò && káu && 
-疙ŋət瘩
-ngyët &&  && 
-虼蚤stˤoɣ
- && tsáu && 
 𥉔kʀˤɛŋɣ䁅mʀˤaŋh;mʀˤɛŋɣ
 kréng && mrä̀ng;mréng && 
 牂stˤaŋ牁kˤal
 tsang && kö && 
 㗻kʷˤal;gʷˤal唆sxʷˤal
 kuö;xuö && suö && 
-蝸kʀʷˤɛl;kʀʷˤal牛ŋʷə
-kwe;kwa && ngyu && 
+ 蝸kʀʷˤɛl;kʀʷˤal牛ŋʷə
+ && kwe;kwa && ngyu && 
 猓kʷˤalɣ𤡮nɛn
 kuö́ && njiän && 
+猓kʷˤalɣ玀
+kuö́ &&  && 
 蜾kʷˤalɣ蠃ʀʷˤal;ʀʷˤalɣ
 kuö́ && luö;luö́ && 
 䈓kˤat䉈sxˤat;sxˤanɣ
 kat && sat;sán && 
 轇kʀˤo輵kˤat
+krau && kat && 
+㶀kʀˤo㵧kˤat
 krau && kat && 
 閤kˤəp閭ʀa
 köp && lyo && 
@@ -1166,10 +1196,8 @@ ngo && kung;tsjyong &&
  &&  && 
 髸kɔŋ鬆skʰɔŋ;sxˤoŋ;sxˤɔŋh;sxɔŋ
 kyong && tshyong;song;sùng;syong && 
-孑kʀat孓kʷat;kʷət
-kiät && küot;küët && 
-輁gɔŋ;kɔŋɣ軸dʀok
-gyong;kyóng && dcyuk && 
+輁gɔŋ;kɔŋɣ軸dʀokh;dʀok
+gyong;kyóng && dcyuk;dcyuk && 
 從stʰɔŋ;sdɔŋ;sdɔŋh𨹁gˤɔŋ;kˤɔŋh
 tshyong;dzyong;dzyòng && xung;kùng && 
 𤫱kˤɔ𤬏ʀˤɔ
@@ -1182,8 +1210,8 @@ küó;ku;kú && khý &&
 kräi;kré;krè && kú && 
 岣kɔ;kˤɔɣ嶁ʀˤɔɣ;ʀɔ;ʀɔɣ
 küo;kú && lú;lüo;lüó && 
-句gɔ;kˤɔ;kɔh;kˤɔh當klˤaŋ;klˤaŋh
-güo;ku;küò;kù && tang;tàng && 
+句gɔ;kˤɔ;kˤɔh;kɔh當klˤaŋ;klˤaŋh
+güo;ku;kù;küò && tang;tàng && 
 怐kʰˤɔkh;kɔkh;kˤɔkh;xˤɔh愗mˤɔkh
 khù;küò;kù;hù && mù && 
 佝xˤɔh僂ʀɔɣ;ʀˤɔ;ʀˤɔh
@@ -1202,6 +1230,8 @@ pò && kuk &&
 kuk && suk && 
 枸kɔɣ;kˤɔ;kˤɔɣ榾kʷˤət
 küó;ku;kú && kuot && 
+蝸kʀʷˤɛl;kʀʷˤal牛ŋʷə
+kwe;kwa && ngyu && 
 歄kʀʷˤɛl𣢉ŋʀʷˤal
 kwe && ngwa && 
 籰ɣʷak䈑kʀʷˤalɣ
@@ -1212,20 +1242,20 @@ kwe && ngwa &&
 kwá &&  && 
 鶬stʰˤaŋ鴰kʷˤat;kʀʷˤat
 tshang && kuat;kwat && 
-樂ŋʀˤøk;ŋʀˤøkh;ʀˤak涫kʷˤan;kʷˤanh;koŋ
-ngrök;ngràu;lak && kuan;kuàn;kyung && 
+樂ŋʀˤøk;ŋʀˤøkh;ʀˤak涫kʷˤan;kʷˤanh
+ngrök;ngràu;lak && kuan;kuàn && 
 桄kʷˤaŋ;kʷˤaŋh榔ʀˤaŋɣ;ʀˤaŋ
 kuang;kuàng && láng;lang && 
 膀bˤaŋ胱kʷˤaŋ
 bang && kuang && 
-騤kʷˤɛt;ɣʀøl𩧉kʷˤaŋ
+騤kʷˤɛt;gʀøl𩧉kʷˤaŋ
 kvet;güi && kuang && 
-決kʷˤɛt;xʷˤɛt𩧉kʷˤaŋ
-kvet;hvet && kuang && 
+決kʷˤɛth;kʷˤɛt;xʷˤɛt𩧉kʷˤaŋ
+kvèi;kvet;hvet && kuang && 
 芵kʷˤɛt茪kʷˤaŋ
 kvet && kuang && 
-東tˤɔŋ莞gʀʷˤanɣ;kʷˤan;gʷˤan
-tung && xwán;kuan;xuan && 
+ 東tˤɔŋ莞gʀʷˤanɣ;kʷˤan;gʷˤan
+ && tung && xwán;kuan;xuan && 
 䒷kʷˤat蔞ʀɔ;ʀˤɔ;ʀɔɣ
 kuat && lüo;lu;lüó && 
 𦸈kʷˤat𧁾ʀˤɔ
@@ -1244,12 +1274,12 @@ kvei && tu &&
 lyuk && güí;küḯ && 
 鷶mʀˤɛlɣ𪀗ŋʀʷɛlɣ;kʀʷɛlɣ
 mré && ngüḯ;küḯ && 
-會kʷˤath;gʷˤath稽kˤøl;kʰˤølɣ
-kuàj;xuàj && kiei;khiéi && 
+ 會kʷˤath;gʷˤath稽kˤøl;kʰˤølɣ
+ && kuàj;xuàj && kiei;khiéi && 
 𤳤kʰˤɛ𤱾kʷˤɛth
 khiei && kvèi && 
-𤲺𤰮kʷˤɛth
- && kvèi && 
+𤳃𤱉
+ &&  && 
 鷤dˤøl;dˤølh;dˤan䳏kˤølh
 diei;dièi;dan && kvèi && 
 蹶gʷat;kʷat;kʀʷɛth;kʀʷɛt洩lɛth
@@ -1268,8 +1298,8 @@ kuon;kuón && ngo;xwa &&
 kuon;kuón && ngyo;ngyó && 
 猑kʷˤən蹄dˤøl
 kuon && diei && 
-𣣠ɣˤɔh㰺ɣʀˤa
-xù && xra && 
+ 𣣠ɣˤɔh㰺ɣʀˤa
+ && xù && xra && 
 顢mˤan頇ŋˤanh;ŋˤat;xˤan
 muan && ngàn;ngat;han && 
 欴ʀˤaŋ㰠xˤaŋ
@@ -1298,25 +1328,27 @@ xöm && duö́;tuö́ &&
 xang;xáng && xö̀i;xrä̀i && 
 𢇞ɣˤəmɣ嘾ɣlˤəmɣ
 xö́m && dö́m && 
-𡻡ɣˤəmɣ;ŋʀˤɛm崿ŋˤak
-xö́m;ngräm && ngak && 
+𡻡ŋʀˤɛm;ɣˤəmɣ崿ŋˤak
+ngräm;xö́m && ngak && 
 䑇tøt䏷gˤanh
 tsjit && xàn && 
 焄xʷən蒿xˤo
 hüën && hau && 
-𧯌xˤo䜮ʀˤo;ʀˤø
+䜰xˤo䜮ʀˤo;ʀˤø
 hau && lau;lieu && 
 豪ɣˤo豬tʀa
 xau && tcyo && 
 薃ɣˤoɣ侯ɣˤɔ
 xáu && xu && 
+ 抬頦gˤə;kˤəɣ
+ &&  && xöi;kö́i && 
 𩷕ʀˤaŋ䱺gˤəl
 lang && xöi && 
 躴ʀˤaŋ䠽gˤəl
 lang && xöi && 
 榽gˤɛ;gʀˤɛ橀xˤəɣ;xˤɛ
 xiei;xre && hö́i;hiei && 
-豎dɔɣ𥩲gˤəɣ
+竪dɔɣ𥩲gˤəɣ
 dzjüó && xö́i && 
 赫xʀˤak茲skə
 hräk && tsy && 
@@ -1338,8 +1370,6 @@ xat && üo &&
 muat && zjiät;xat && 
 𠗂gˤak凙glˤak
 xak && dak && 
-癨xʷˤak亂ʀʷˤanh
-huak && luàn && 
 鑊ɣʷˤak鐸glˤak
 xuak && dak && 
 𩂹ɣlʷɛk䨥ɣʷˤak;klɛk
@@ -1348,7 +1378,7 @@ jväk && xuak;tsjiäk &&
 xo && xuak && 
 廓kʰʷˤak𢋒ɣʷˤak
 khuak && xuak && 
-隕ɣʀønɣ獲ɣʀʷˤək;ɣʷˤak
+隕ɣʀʷənɣ獲ɣʀʷˤək;ɣʷˤak
 üýn && xwek;xuak && 
 䢔gˤəp遝glˤəp
 xöp && döp && 
@@ -1392,18 +1422,20 @@ xu && diei;ji &&
 siï;jiï && xu && 
 䙈ɣˤɔ褕lɔ;lø
 xu && jüo;jiäu && 
-邂gʀˤɛh逅gˤɔh
-xrè && xù && 
+邂gʀˤɛh逅gˤɔ;gˤɔh
+xrè && xu;xù && 
 䞀ɣˤɔh𧷡ʀˤɔh
 xù && lù && 
+𣣠ɣˤɔh㰺ɣʀˤa
+xù && xra && 
 𣤋ʀˤɔh㰯tʰˤɔh;xˤɔh
 lù && thù;hù && 
 𧫞ʀˤɔh詬xˤɔh;kʰˤɔh;kˤɔɣ
 lù && hù;khù;kú && 
 豆dˤɔh蔻xˤɔh
 dù && hù && 
-滹xˤa沱ɣlˤalɣ;ɣlˤal
-ho && dö́;dö && 
+滹xˤa沱ɣlˤal;ɣlˤalɣ
+ho && dö;dö́ && 
 㽃pʰˤan瓳ɣˤa
 phuan && xo && 
 珊sˤan瑚ɣˤa
@@ -1414,6 +1446,8 @@ diei;diei && xo &&
 thiéi;diei && xo && 
 𪖋𪕱ɣˤa
  && xo && 
+葫ɣˤa;xˤa蘆ʀa;ʀˤa
+xo;ho && lyo;lo && 
 瓠ɣˤa;ɣˤah𤬜ʀˤa
 xo;xò && lo && 
 衚衕ɣlˤɔŋh;ɣlˤɔŋ
@@ -1440,7 +1474,7 @@ kuang && huot &&
 hüáng && huot && 
 驊ɣʀʷˤa騮ʀo
 xwa && lyu && 
-磆gʀʷˤət石dak
+磆gʀʷˤɛt石dak
 xwät && dzjiäk && 
 㑻mʀˤɛt傄xʀʷˤɛt
 mrät && hwät && 
@@ -1466,8 +1500,8 @@ nyó;nyò && xuang &&
 bang && xuang && 
 撗目mok
  && myuk && 
-休xo;xɔɣ崲
-hyu;hüó &&  && 
+休xoɣ;xo;xɔɣ崲
+hyú;hyu;hüó &&  && 
 硫ʀo磺
 lyu &&  && 
 盤bˤan桓ɣʷˤan
@@ -1486,8 +1520,8 @@ tháng && huáng &&
 muán && xuán && 
 䝹hʷˤanɣ𧶲tʷˤanɣ
 quán && tuán && 
-莞gʀʷˤanɣ;kʷˤan;gʷˤan爾nˤølɣ;nɛlɣ
-xwán;kuan;xuan && niéi;njiḯ && 
+ 莞gʀʷˤanɣ;kʷˤan;gʷˤan爾nˤølɣ;nølɣ
+ && xwán;kuan;xuan && niéi;njiḯ && 
 漫mˤanh漶ɣʷˤanh
 muàn && xuàn && 
 睕hʷanɣ;hʷˤanh;hʷˤat䀓ɣʷˤanh
@@ -1496,34 +1530,34 @@ qüón;quàn;quat && xuàn &&
 siḯ && huàn && 
 無ma槵ɣʀʷˤanh
 müo && xwàn && 
-虺xʷˤəl;xʀʷˤəl;xʷəlɣ尵dʷˤəl;dʀʷˤəl
-huöi;hwäi;hüë́i && duöi;dcwäi && 
 崴hʀʷˤəl㠢gʷˤəlɣ
 qwäi && xuö́i && 
 𥘄hʷət䃶gʀʷˤəl
 qüët && xwäi && 
-𧱘ŋʀʷˤəth𧱳xʀʷˤəth
+𧱘mʀˤəth𧱳xʀʷˤəth
 mrä̀i && hwä̀i && 
 𦑍xʷək𦒧xʀʷˤak
 hüyk && hwäk && 
 漰pʰˤəŋ湱xʀʷˤɛk;xʀʷˤak
 phëng && hwek;hwäk && 
+漍kʀʷˤək湱xʀʷˤɛk;xʀʷˤak
+kwek && hwek;hwäk && 
 㗲ɣʀʷˤɛk嘖skʀˤɛk;skʀˤak;sgʀˤɛk
 xwek && tscrek;tscräk;dzcrek && 
 䎕xʀʷˤaŋ;xʀʷˤɛŋ𦑌xʷək;xʀʷˤək
 hwäng;hweng && hüyk;hwek && 
 鬼kʷəlɣ䰥ɣʷˤək
 küë́i && xuëk && 
-仳bʀølɣ;pʰalɣ;bøl倠kʰøl
+仳bʀølɣ;pʰalɣ;bøl倠xøl
 byí;phiḯ;bi && hvi && 
-觜stɛ;stʷɛ;stʷɛɣ蠵ɣlʷɛ;ɣʷˤɛ
+觜skɛ;skʷɛ;skʷɛɣ蠵ɣlʷɛ;ɣʷˤɛ
 tsiï;tsvï;tsvḯ && jvï;xvei && 
-子skəɣ巂gʷˤɛ
-tsý && xvei && 
-觜stɛ;stʷɛ;stʷɛɣ觿ɣʷˤɛ;xʷɛ
+觜skɛ;skʷɛ;skʷɛɣ觿ɣʷˤɛ;xʷɛ
 tsiï;tsvï;tsvḯ && xvei;hvï && 
 徘bˤəl徊ɣʷˤəl
 buöi && xuöi && 
+俳bʀˤəl佪ɣʷˤəl
+bräi && xuöi && 
 茴ɣʷˤəl香xaŋ
 xuöi && hyang && 
 𦞙tʷˤəlɣ;xʷˤəlɣ䏨tʷˤəlɣ
@@ -1536,12 +1570,14 @@ qwäi;xuö́i && nuö́i;svi &&
 xuö́i && thuö́i && 
 𨝀ɣʷˤəlɣ;hʷˤəlɣ䣂ʀʷˤəlɣ;ʀʷˤəlh
 xuö́i;quö́i && luö́i;luö̀i && 
-恣stølh睢kʰøl;xølh;xʷɛl;sxʷəl
-tsì && hvi;hvì;hvï;svi && 
+恣stølh睢xølh;xøl;xʷɛl;sxʷəl
+tsì && hvì;hvi;hvï;svi && 
 蟪ɣʷˤɛth蛄kˤa
 xvèi && ko && 
 𥏙kʰʷath䂕xʷath
 khüö̀j && hüö̀j && 
+餛ɣʷˤən飩dʷˤən
+xuon && duon && 
 餫ɣʷənh;ɣʷˤən飩dʷˤən
 üë̀n;xuon && duon && 
 惛xʷˤən;xʷˤənɣ;xʷˤənh懣mˤanɣ;mˤənɣ;mˤənh
@@ -1550,9 +1586,9 @@ huon;huón;huòn && muán;muón;muòn &&
 xuón;hüëi;xuon && xuang && 
 旖hʀal;hʀalɣ旎nʀalɣ
 qyï;qyḯ && nyḯ && 
-天tʰˤøŋ䧇həl
+天xlˤøŋ䧇həl
 thien && qyëi && 
-嫛hˤɛ婗ŋˤɛ
+嫛hˤɛl婗ŋˤɛl
 qiei && ngiei && 
 𣕁ŋˤɛ;hˤɛ㯕sxˤɛ
 ngiei;qiei && siei && 
@@ -1574,6 +1610,10 @@ jiï && jyu;jüo &&
 jiï && jüo;du && 
 螔sɛl;lɛl蝓lɔ
 siï;jiï && jüo && 
+委hʀʷɛl;hʀʷɛlɣ蛇ɣlɛl;ŋlal;xlˤal
+qüï;qüḯ && jiï;zjya;thö && 
+委hʀʷɛl;hʀʷɛlɣ虵lalɣ;ɣlɛl;ŋlal
+qüï;qüḯ && jyá;jiï;zjya && 
 鵕sxʷənh䴊ŋʀal
 svìn && ngyï && 
 嵎ŋɔ峓løl
@@ -1590,6 +1630,8 @@ scra;scrà && jiä̀n;ziä̀n;ji &&
 diei;ji && jièj && 
 㽃pʰˤan㼢ɣlə
 phuan && jy && 
+墨mˤək台xlˤə;ɣlə
+mëk && thöi;jy && 
 盱xʷa眙ɣlə;ʀxəh
 hüo && jy;tchỳ && 
 猗hʀal;hʀalɣ狔nʀalɣ
@@ -1608,7 +1650,7 @@ xö́i;khöi && jý;zý &&
 qyë́i;qö̀i && hyëi;hyë́i && 
 靉həlɣ;hˤəth霼xəlɣ;xəth
 qyë́i;qö̀i && hyë́i;hyë̀i && 
-埤bɛ堄ŋˤɛɣ;ŋˤɛh 裨晲
+埤bɛ堄ŋˤɛlɣ;ŋˤɛlh
 biï && ngiéi;ngièi && 
 𣈯㒾xlɛlh;ɣlɛlh
  && sjiï̀;jiï̀ && 
@@ -1620,20 +1662,18 @@ qiï̀ && nyó;nyò &&
 qỳ && njy && 
 唭kʰəh㘈ŋək;ŋəh
 khỳ && ngyk;ngỳ && 
-窺kʰʷɛl視dølɣ;dølh
-khvï && dzjí;dzjì && 
 枍hˤɛh栺kløl;ŋˤɛh
 qièi && tsji;ngièi && 
-婉hʷanɣ嫕hˤɛh;hˤɛth
-qüón && qièi;qièi && 
-蘙hˤɛh薈hʷˤath
+婉hʷanɣ嫕hˤɛth
+qüón && qièi && 
+蘙hˤɛlh薈hʷˤath
 qièi && quàj && 
 𧬇hˤøth;hˤɛth𧫚dˤɛth
 qièi;qièi && dièi && 
 溶ɣlɔŋ;ɣlɔŋɣ㵝ɣlɛth
 jyong;jyóng && jièj && 
-聱ŋˤo;ŋʀˤø;ŋʀo䎲ŋʀøt
-ngau;ngrau;ngiu && ngyt && 
+聱ŋʀˤø;ŋˤo;ŋʀo䎲ŋʀøt
+ngrau;ngau;ngiu && ngyt && 
 𦶩hɛk母mˤoɣ
 qiäk && mú && 
 脈mʀˤɛk痬ɣlɛk
@@ -1680,7 +1720,7 @@ krat;qrät;khiet &&  &&
 qrät && jüó && 
 䱀haŋ䰲hʀˤɛt
 qyang && qrät && 
-鶷ɣʀˤat𪆰hʀˤat
+鶷gʀˤat𪆰hʀˤat
 xrat && qrat && 
 勜hˤɔŋɣ劜hʀˤat
 qúng && qrat && 
@@ -1698,8 +1738,8 @@ lau;lieu && qieu &&
 biäu;phiäu && jiäu && 
 𦾺lø芅ɣlək
 jiäu && jyk && 
-皐kˤo陶lˤo;lø
-kau && dau;jiäu && 
+皐kˤo陶lˤoh;lˤo;lø
+kau && dàu;dau;jiäu && 
 偠hˤøɣ㒟nˤøɣ
 qiéu && niéu && 
 婹hˤøɣ㜵nˤøɣ
@@ -1722,8 +1762,8 @@ khrau;khràu && ngràu;khiéu;khrau &&
 njiä́n;qien && tsjiï && 
 胭hˤɛn脂kløl
 qien && tsji && 
-閼hˤat;hat;hʀan;hˤɛn氏klɛ;glɛɣ;skɛŋ
-qat;qyot;qyän;qien && tsjiï;dzjiḯ;tsiäng && 
+閼ha;hˤat;hat;hʀan;hˤɛn氏klɛ;glɛɣ;skɛŋ
+qyo;qat;qyot;qyän;qien && tsjiï;dzjiḯ;tsiäng && 
 崦hʀam嵫skə
 qyäm && tsy && 
 㤿hɛmh;ham憸sxam;skʰamɣ;skʰam;xʀamɣ
@@ -1748,8 +1788,8 @@ dzcrä́n && ngran;ngyä́n &&
 ngyä́m && ngüo;ngyong && 
 𡹮hʀamɣ嵫skə
 qyä́m && tsy && 
-掩hʀamɣ𠆲ŋɛmɣ
-qyä́m && ngyö́m && 
+俺hʀamh;hɛmh𠆲ŋɛmɣ
+qyä̀m;qyö̀m && ngyö́m && 
 曼manh;mˤan延lɛnh;lɛn
 müòn;muan && jiä̀n;jiän && 
 蔓manh;mˤan莚lɛnh;lɛn
@@ -1760,15 +1800,15 @@ liä́m;liä̀m && jiä̀m &&
 qyö̀m && khú && 
 琅ʀˤaŋ邪ɣla;sɣa
 lang && jya;zya && 
+莫mˤak;mˤakh邪ɣla;sɣa
+mak;mò && jya;zya && 
+邪ɣla;sɣa𢋅lo;lɔ
+jya;zya && jyu;jüo && 
 琅ʀˤaŋ琊
 lang &&  && 
 琅ʀˤaŋ瑘ɣla
 lang && jya && 
 鏌mˤak釾ɣla
-mak && jya && 
-鏌mˤak鋣
-mak &&  && 
-鏌mˤak鎁ɣla
 mak && jya && 
 揶揄lˤɔɣ;lˤɔ;lo;lɔ
  && dú;du;jyu;jüo && 
@@ -1786,8 +1826,8 @@ jyá;jiï;zjya && tiet;diet;tchyt &&
 jyá;jiï;zjya && tsjit;tcyt;tiet && 
 僕bˤɔk;bˤok射ŋlak;ŋlakh;ɣlak;ɣlakh
 buk;bok && zjiäk;zjyà;jiäk;jyà && 
-單tˤan;dɛn;dɛnh;dɛnɣ閼hˤat;hat;hʀan;hˤɛn
-tan;dzjiän;dzjiä̀n;dzjiä́n && qat;qyot;qyän;qien && 
+單dɛn;dɛnh;dɛnɣ;tˤan閼ha;hˤat;hat;hʀan;hˤɛn
+dzjiän;dzjiä̀n;dzjiä́n;tan && qyo;qat;qyot;qyän;qien && 
 蠮hˤɛt螉hˤɔŋ
 qiet && qung && 
 獒ŋˤo𤝱hˤɛt
@@ -1812,6 +1852,8 @@ qreng && müó &&
 jiäu && qreng;xreng && 
 蘡hɛŋ薁hok
 qiäng && qyuk && 
+螢ɣʷˤɛŋ火xʷˤalɣ蟲dʀoŋ;dʀoŋh
+xveng && huö́ && dcyung;dcyùng && 
 屵ŋˤat;ŋanɣ磭tʰøk;ŋʀənɣ;ŋøk
 ngat;ngyón && tsjhyak;ngýn;ngyak && 
 蚯kʰʷə蚓lønɣ
@@ -1826,10 +1868,14 @@ qiéng && miéng &&
 miéng;qrä̀ng;qiéng && mieng;miéng && 
 濎tˤɛŋɣ濙hʷˤɛŋɣ
 tiéng && qvéng && 
+瀅hʷˤɛŋh濙hʷˤɛŋɣ
+qièng && qvéng && 
 潭ɣləmɣ;ɣlˤəm𤄶ɣløk
 jím;döm && jyak && 
 汀tʰˤɛŋ;tʰˤɛŋh瀅hʷˤɛŋh
 thieng;thièng && qièng && 
+𩔝kʰʀəmh𩒻ŋʀəm
+khỳm && ngym && 
 䫴ɣʀəmh;gʀəmɣ齘gʀˤɛth
 ỳm;gým && xrä̀i && 
 鸑ŋʀˤok鷟sdʀˤok
@@ -1838,7 +1884,7 @@ ngrök && dzcrök &&
 liek;jyak && jyang && 
 矐xʷˤak;xˤak𥌺løk;løkh
 huak;hak && jyak;jiä̀u && 
-天tʰˤøŋ鸙løk
+天xlˤøŋ鸙løk
 thien && jyak && 
 趠tʰʀˤok;tʰʀˤokh䟑løk
 tchrök;tchràu && jyak && 
@@ -1864,6 +1910,8 @@ jyong && njyong &&
 jyong && tsjyok;duk;dcrök && 
 蠑ɣʀʷɛŋ螺ʀʷˤal
 üäng && luö && 
+蠑ɣʀʷɛŋ螈
+üäng &&  && 
 慫sɔŋɣ慂ɣlɔŋɣ
 syóng && jyóng && 
 慫sɔŋɣ恿ɣlɔŋɣ
@@ -1884,15 +1932,15 @@ jyu && jiän &&
 byu && jyu && 
 䬀hoɣ;hʀoɣ𩖴ʀoɣ
 qyú;qiú && lyú && 
-懮hoɣ受doɣ
-qyú && dzjyú && 
+懮ho;hoɣ受doɣ
+qyu;qyú && dzjyú && 
 蚴hʀoɣ蟉ʀo°;gʀoɣ;gʀo
 qiú && liu;giú;giu && 
 柚loh;dʀok木mˤɔk
 jyù;dcyuk && muk && 
 浩kˤəp;gˤoɣ油lo;loh
 köp;xáu && jyu;jyù && 
-𪖛kʰoh𪖐ŋˤøh;ŋoh
+𪖛kʰoh鼼ŋˤøh;ŋoh
 khyù && ngièu;ngyù && 
 袈kʀˤa裟sʀˤal
 kra && scra && 
@@ -1904,8 +1952,8 @@ kra && ngra &&
 kra && ngrà;ngra && 
 跏kʀˤal趺pa;pɔ
 kra && püo;püo && 
-蟼kʀɛŋ;kʀɛŋɣ;kʀˤa蟆mʀˤa
-kyäng;kyä́ng;kra && mra && 
+蟼kʀɛŋɣ;kʀɛŋ;kʀˤa蟆mʀˤa
+kyä́ng;kyäng;kra && mra && 
 𦙺kʀˤalh䐒tʀˤal;tʀˤalh
 krà && tcra;tcrà && 
 鴶kʀˤɛt鵴kok;gok
@@ -1928,10 +1976,6 @@ bröng;phröng && kröng;hröng &&
 mrö́ng;mröng && hrö́ng;krö́ng && 
 秦sdøŋ𦫶kʀˤo;kʀˤo;ko
 dzin && krau;krau;kyu && 
-轇kʀˤo轕kˤat
-krau && kat && 
-㶀kʀˤo㵧kˤat
-krau && kat && 
 𥹜kʀˤo𥺝to
 krau && tsjyu && 
 䘨kˤøɣ𧘈ʀˤøɣ
@@ -1944,10 +1988,6 @@ liéu && gyä́u &&
 kräm && krä̀i && 
 蛤kˤəp蚧kʀˤɛth
 köp && krä̀i && 
-𣘖kan子skəɣ
-kyon && tsý && 
-𢳚kan子skəɣ
-kyon && tsý && 
 黎ʀˤøl靬kan;kʀˤən;kʰˤanh;kʰˤan
 liei && kyon;krän;khàn;khan && 
 驪ʀˤøl;ʀɛl靬kan;kʀˤən;kʰˤanh;kʰˤan
@@ -1958,14 +1998,12 @@ diei && kien &&
 qyón && kyä́n;gyón && 
 𢵈kʀanɣ搌tʀanɣ;tʰʀanɣ
 kyä́n && tcyä́n;tchyä́n && 
-𡾰gʀɛnɣ;kʀɛnɣ嵼sxʀˤɛnɣ
-gyä́n;kyä́n && scrä́n && 
 釋xlak迦kʀˤal;
 sjiäk && kra;kyö && 
 趌kʀat;kʰøt;køt;gʀət𧼨kat
 kiät;khit;kit;gyt && kyot && 
-桔kˤɛt;gˤɛt梗kʀˤaŋɣ
-kiet;xiet && krä́ng && 
+桔kˤɛt;gˤɛt梗kʀˤaŋɣ;kʀˤaŋh
+kiet;xiet && krä́ng;krä̀ng && 
 𣚃kˤøt槔kˤo
 kiet && kau && 
 拮køt;kˤøt据ka
@@ -1984,13 +2022,13 @@ kiep && thiep;diep &&
 dzjiäk && kyöp && 
 密mʀøt虮kʀøl
 myt && kyi && 
-鎡skə錤gə;kə
-tsy && gy;ky && 
+鎡skə錤kə;gə
+tsy && ky;gy && 
 菹stʀʷa𦺬kəl
 tscyo && kyëi && 
 剞kʀalɣ劂kʷat
 kyḯ && küot && 
-枳klɛlɣ;kɛlɣ椇kɔɣ 中古新造聯綿字
+枳klɛlɣ;kɛlɣ椇kɔɣ
 tsjiḯ;kiḯ && küó && 
 女nʀaɣ;nʀah㞦kʀølɣ
 nyó;nyò && kyí && 
@@ -2018,6 +2056,8 @@ dzjvï && kyk &&
 gyp && kyu && 
 羌kʰaŋ鶁kʀaŋ
 khyang && kyäng && 
+鸒ɣlʷah;ɣlʷa鵛kˤɛŋ
+jyò;jyo && kieng && 
 殑gəŋ;gəŋɣ;gəŋh㱡sʀəŋ;sʀəŋɣ
 gyng;gýng;gỳng && scyng;scýng && 
 徼kˤø;kˤøh𠊬kʰʀak;gak
@@ -2050,10 +2090,6 @@ gyó && hyo &&
 khó;khò && gyó;gyo && 
 蒟kɔh;kɔɣ醬staŋh
 küò;küó && tsyàng && 
-鴶kʀˤɛt𪁁gok
-krät && gyuk && 
-鴶kʀˤɛt𪈓kok
-krät && kyuk && 
 䗇gok鼀stʰok
 gyuk && tshyuk && 
 突tʰʷˤət;dʷˤət厥kʷat;kʷət
@@ -2066,6 +2102,8 @@ kyḯ && küët;küèj &&
 khüot;küët && diek && 
 屈kʷət;kʰʷət産
 küët;khüët &&  && 
+屈kʷət;kʰʷət狄dˤɛk
+küët;khüët && diek && 
 菤kʀʷɛnɣ耳nəɣ
 küä́n && njý && 
 西sˤøl捲kʀʷɛnɣ;kʀʷɛnh;gʀʷɛn
@@ -2092,6 +2130,8 @@ qang && khang &&
 lang && khang && 
 慷kʰˤaŋɣ慨kʰˤəth
 kháng && khö̀i && 
+骯kʰˤaŋɣ;gˤaŋɣ髒stˤaŋɣ
+kháng;xáng && tsáng && 
 𡻚kʰˤaŋɣ崀ʀˤaŋɣ
 kháng && láng && 
 㝩kʰˤaŋ;kʰˤaŋɣ㝗ʀˤaŋɣ;ʀˤaŋ
@@ -2110,6 +2150,8 @@ khàng && lang;làng &&
 khàng;khräng && lang && 
 栲kʰˤoɣ栳ʀˤoɣ
 kháu && láu && 
+𥬯䇭
+ &&  && 
 䯪kʰˤoɣ;kʰˤoh䫨ŋˤo;ŋˤoh
 kháu;khàu && ngau;ngàu && 
 㱾gˤəɣ;kʰˤə㱼xˤə
@@ -2132,10 +2174,12 @@ khö́m;khöp && ngöp &&
 khap && tang && 
 崆kʰˤɔŋ;kʰʀˤɔŋ;kʰˤɔŋ巄ʀˤɔŋ
 khung;khröng;khung && lung && 
+崆kʰˤɔŋ;kʰʀˤɔŋ;kʰˤɔŋ峒ɣlˤɔŋh;ɣlˤɔŋ
+khung;khröng;khung && dùng;dung && 
 倥kʰˤɔŋ;kʰˤɔŋh;kʰˤɔŋɣ侗xlˤɔŋ;xlˤɔŋɣ;dˤɔŋ
 khung;khùng;khúng && thung;thúng;dung && 
-涳nʀˤɔŋ;kʰʀˤɔŋ;kʰˤɔŋ濛mˤɔŋ;mˤɔŋɣ
-nröng;khröng;khung && mung;múng && 
+涳nʀˤɔŋ;kʰʀˤɔŋ;kʰˤɔŋ濛mˤɔŋɣ;mˤɔŋ
+nröng;khröng;khung && múng;mung && 
 𦱇kʰˤɔŋ心səm
 khung && sim && 
 𧌆kʰˤɔŋ皮bʀɛl
@@ -2170,17 +2214,19 @@ khüang && njyang &&
 khüang && nräng;njyang && 
 䯑kʰʷˤaŋ䯖ʀˤaŋ
 khuang && lang && 
-𡰟𡰝gʀʷɛn;gʀʷˤɛn
- && güän;gwän && 
+𡰠ʀʷˤalh;ʀʷɛl;ʀʷˤɛn𡰝ɣʀʷˤɛn;gʀʷˤɛn
+luö̀;lvï;lwän && xwän;gwän && 
 䡉kʰʷˤaŋɣ;kʰˤaŋɣ𨋕ŋaŋh
 khuáng;kháng && ngyàng && 
+蛞kʰʷˤat蝓lɔ
+khuat && jüo && 
 鮭kʷˤɛ;kʰʷˤɛ;kʷˤɛ;gʀˤɛ陽laŋ
 kvei;khvei;kvei;xre && jyang && 
 藈kʰˤøl菇kˤa
 khvei && ko && 
-柊toŋ楑ɣølɣ;ɣøl
+柊toŋ楑gølɣ;gøl
 tsjyung && gví;gvi && 
-䑏gʀʷɛn𦝢ɣøl;ɣʀøl
+䑏gʀʷɛn𦝢gøl;gʀøl
 güän && gvi;güi && 
 躨gʀʷəl跜nʀəl
 güi && nyi && 
@@ -2188,8 +2234,8 @@ güi && nyi &&
 kuöi;khuö́i && luöi;luö́i && 
 磈hʷəlɣ;kʰʷˤəlɣ礧ʀʷˤəlɣ;ʀʷˤəlh
 qüë́i;khuö́i && luö́i;luö̀i && 
-硱kʰəŋ;kʰʷˤənɣ碖ʀʷˤənh;ʀʷˤənɣ
-khyng;khuón && luòn;luón && 
+硱kʰʷˤənɣ;kʰəŋ碖ʀʷˤənh;ʀʷˤənɣ
+khuón;khyng && luòn;luón && 
 𧬅tʀˤa詉nʀˤa
 tcra && nra && 
 譇tʀˤa𧦮nʀˤa
@@ -2200,12 +2246,16 @@ tcrá && nrá &&
 lrá &&  && 
 喇叭
  &&  && 
+喇嘛
+ &&  && 
 撥pˤat攋ʀˤat
 puat && lat && 
 姶hˤəp妠nˤəmh;nˤəp;nʀʷˤat
 qöp && nö̀m;nöp;nwat && 
 邋ʀˤap;ʀap遢tʰˤap
 lap;liäp && thap && 
+儠ʀap𠎷sxˤap
+liäp && sap && 
 喢skʰʀˤəp;kʰlap;sʀˤəp;sʀap㗙nʀˤəp
 tschräp;tsjhiäp;scräp;scyäp && nräp && 
 偛stʀˤəp;stʀap㑳sdʀoh;stʀɔ;nʀˤəp
@@ -2256,42 +2306,42 @@ qyang;qáng && náng;nàng &&
 láng && tháng && 
 坎kʰˤəmɣ;xˤam壈ʀˤəmɣ
 khö́m;ham && lö́m && 
-蒗ʀˤaŋh蕩dˤaŋɣ;tʰˤaŋh
-làng && dáng;thàng && 
+蒗ʀˤaŋh蕩dˤaŋɣ;tʰˤaŋ;tʰˤaŋh
+làng && dáng;thang;thàng && 
 坱hˤaŋɣ㚂nˤaŋh
 qáng && nàng && 
-諵nʀˤəm;nʀˤəmh謏sˤɔh;sˤɔɣ;sˤøɣ;sʀok
-nräm;nrä̀m && sù;sú;siéu;scyuk && 
+諵nʀˤəm;nʀˤəmh謏sʀok;sˤɔh;sˤɔɣ;sˤøɣ
+nräm;nrä̀m && scyuk;sù;sú;siéu && 
 鳭tʀˤø䴃nʀˤø
 tcrau && nrau && 
 𥗰nʀˤo砂sʀˤal
 nrau && scra && 
-𣳦sˤølh沙sʀˤal;sʀˤah
-sièi && scra;scrà && 
+𣲿nʀˤo沙sʀˤal;sʀˤah
+nrau && scra;scrà && 
 硇nʀˤo;nʀˤo砂sʀˤal
 nrau;nrau && scra && 
 顤xʀˤø;ŋˤø;ŋˤøh顟ʀˤø;ʀˤɛ
 hrau;ngieu;ngièu && lieu;lrau && 
 㗦ʀˤo嘈sdˤo
 lau && dzau && 
-髝ʀˤo;ʀˤoh髞sˤoh
-lau;làu && sàu && 
 𨦭ʀˤo鑪ʀˤa
 lau && lo && 
+鐒鑪ʀˤa
+ && lo && 
 懊hˤokh;hˤoɣ;hok憹nˤoŋ
 qàu;qáu;qyuk && nong && 
 瑪瑙
  &&  && 
 碼mʀˤaɣ碯nˤoɣ
 mrá && náu && 
-羺nˤɔ䍲nʀˤɛ
+羺nˤɔ䍲nʀˤɛl
 nu && nre && 
 揩kʰʀˤøl;kʰʀˤølh摨nʀˤøl
 khräi;khrä̀i && nräi && 
-渿nˤath沛pˤath;pʰˤath
+渿ŋlˤath沛pˤath;pʰˤath
 nàj && pàj;phàj && 
-礐kʰʀˤok;kʰʀˤøk;ʀʷˤək;gˤɔk;gˤok硞kʰˤok;kʰʀˤøk
-khrök;khrök;lrek;xuk;xok && khok;khrök && 
+礐kʰʀˤøk;gˤɔk;gˤok;ʀʷˤək硞kʰˤok;kʰʀˤøk
+khrök;xuk;xok;lrek && khok;khrök && 
 𥖪ʀʷˤək礋ʀgˤak
 lrek && dcräk && 
 羅ʀˤal艻ʀˤək
@@ -2306,8 +2356,6 @@ dziéi;dzi && nreng &&
 qreng && nreng && 
 倰ʀˤəŋ儯glˤəŋ
 lëng && dëng && 
-踜ʀˤəŋh蹬dˤəŋh
-lë̀ng && dë̀ng && 
 𪂈ɣlam𪅆ʀɛl
 jiäm && liï && 
 江kʀˤɔŋ蘺ʀɛl
@@ -2344,19 +2392,19 @@ liei && lu &&
 phuö && liei && 
 駣dˤo;dʀøɣ;dˤoɣ𩧋ʀˤøl
 dau;dcyä́u;dáu && liei && 
-㦒ʀˤøl;忚xˤøl
-liei;nièi && hiei && 
+㦒ʀˤɛl忚xˤɛl
+liei && hiei && 
 忸nʀok怩nʀəl
 nyuk && nyi && 
 䖡nʀok蚭nʀəl
 nyuk && nyi && 
 呢nʀəl喃nʀˤəm
 nyi && nräm && 
-狻sxʷˤan猊ŋˤɛ
+狻sxʷˤan猊ŋˤɛl
 suan && ngiei && 
 𠆵ŋˤɛ㑮ɣʷˤən;ŋʷˤən
 ngiei && xuon;nguon && 
-㸚ʀˤølh;ʀɛlɣ爾nˤølɣ;nɛlɣ
+㸚ʀˤølh;ʀɛlɣ爾nˤølɣ;nølɣ
 lièi;liḯ && niéi;njiḯ && 
 妯tʰʀo;dʀok娌ʀəɣ
 tchyu;dcyuk && lý && 
@@ -2370,8 +2418,8 @@ liï̀;lièi && tsjiï &&
 lat;làj && lì && 
 牡mˤoɣ蠣ʀɛth
 mú && lièj && 
-𢤇忚xˤøl
-nièi && hiei && 
+𢤇忚xˤɛl
+ && hiei && 
 鶹ʀo鷅ʀøt
 lyu && lit && 
 凓ʀøt冽ʀɛt
@@ -2394,8 +2442,8 @@ liek && siei &&
 kó && liek && 
 葶tˤɛŋɣ;dˤɛŋ藶ʀˤɛk
 tiéng;dieng && liek && 
-寂sdˤøk寥;ʀˤø;tʀˤo
-dziek && liek;lieu;tcrau && 
+寂sdˤøk寥ʀˤø
+dziek && lieu && 
 𥌮ʀˤɛk𥉶ʀˤɔk
 liek && luk && 
 羃mˤɛk䍥ʀˤɛk
@@ -2404,6 +2452,8 @@ miek && liek &&
 khiei;xiei && liek && 
 崱sdʀək屴ʀək
 dzcyk && lyk && 
+鵧bˤɛŋ;bøl鷑
+bieng;bi &&  && 
 岦ʀəp岌ŋʀəp
 lip && ngyp && 
 戢stʀəp孨skʀʷanh;klʷɛnɣ;nʀəp
@@ -2412,6 +2462,8 @@ tscyp && tscüä̀n;tsjvä́n;nyp &&
 tsip && nyp && 
 蜣kʰaŋ蜋ʀˤaŋ;ʀaŋ
 khyang && lang;lyang && 
+輼輬ʀaŋ車ka;kʰla
+ && lyang && kyo;tsjhya && 
 魍maŋɣ魎ʀaŋɣ
 müáng && lyáng && 
 蛧maŋɣ蜽ʀaŋɣ
@@ -2430,12 +2482,14 @@ tsiäu && liä̀u;lieu &&
 tieu && lieu && 
 潦ʀˤø;ʀˤoɣ;ʀˤoh倒tˤoɣ;tˤoh
 lieu;láu;làu && táu;tàu && 
+潦ʀˤø;ʀˤoɣ;ʀˤoh草stʰˤoɣ
+lieu;láu;làu && tsháu && 
 𥗀ʀˤøɣ𢁕tˤøɣ
 liéu && tiéu && 
 𤁸ʀˤøɣ澥gʀˤɛɣ
 liéu && xré && 
-䃵nˤøɣ䂪kʰˤøɣ
-niéu && khiéu && 
+䃵nˤøɣ䂪kʰˤøɣ;dˤøɣ
+niéu && khiéu;diéu && 
 𩕐ʀˤøh顤xʀˤø;ŋˤø;ŋˤøh
 lièu && hrau;ngieu;ngièu && 
 𪍴ʀˤøŋ𪍣ʀˤɔɣ
@@ -2448,8 +2502,8 @@ sien;sièn && lieng;lien;lièng &&
 lien && lu;lú && 
 謰謱ʀˤɔ;ʀɔɣ;ʀˤɔɣ
  && lu;lüó;lú && 
-令ʀˤɛŋh;ʀɛŋh;ʀˤɛŋ;ʀɛn;ʀɛŋ居ka;kə
-lièng;liä̀ng;lieng;liän;liäng && kyo;ky && 
+令ʀˤɛŋh;ʀɛŋh;ʀˤɛŋ;ʀɛn;ʀɛŋ居kah;ka;kə
+lièng;liä̀ng;lieng;liän;liäng && kyò;kyo;ky && 
 蜚pəlɣ;bəlh;bəlh蠊ʀam
 püë́i;büë̀i;büë̀i && liäm && 
 飛pəl蠊ʀam
@@ -2462,7 +2516,7 @@ dzjiä́n && liä́n &&
 liä́n && njvä́n && 
 醶skʰʀˤamɣ;ʀɛmɣ䤘skʰʀˤɛmɣ;skʰamɣ
 tschrám;lrä́m && tschrä́m;tshiä́m && 
-芊stʰˤøŋ;stʰˤøŋh萰ʀˤøŋh
+芊stʰˤøŋ;stʰˤøŋh萰ʀˤønh
 tshien;tshièn && lièn && 
 堜ʀˤønh塘ɣlˤaŋ
 lièn && dang && 
@@ -2474,20 +2528,16 @@ làm;lám;liä̀m && jiä̀m;hvek &&
 liém;lièm;xiem;xräm && sièm && 
 𥸸ʀˤɛt𡔢kʰˤɛt;kˤɛt;gˤɛt
 liet && khiet;kiet;xiet && 
-嘍ʀˤɔ;ʀˤɔɣ唳ʀˤøth;ʀˤøt
+嘍ʀˤɔ;ʀˤɔɣ唳ʀˤɛth;ʀˤøt
 lu;lú && lièi;liet && 
 蜻stʰˤɛŋ;stɛŋ蛚ʀɛt
 tshieng;tsiäng && liät && 
-趔ʀɛt趄stʰʷa
-liät && tshyo && 
-儠ʀap𠎷sxˤap
-liäp && sap && 
 䃳ʀap崨sgap
 liäp && dziäp && 
-鞍𩋏ŋlˤɛp
+鞍𩋏ŋˤɛp
  && niep && 
-𡂩ʀˤɛp𠲷tˤɛp
-liep && tiep && 
+𡂩ʀˤɛp;ʀˤɛp𠲷tˤɛp
+liep;liep && tiep && 
 嶙ʀøn;ʀønɣ峋sxøn
 lin;lín && svin && 
 翷ʀøn𦐈pʰən
@@ -2512,8 +2562,8 @@ lieng && lung &&
 lieng && lung;lúng && 
 䯍ʀˤɛŋ䯕tʰˤɛŋ
 lieng && thieng && 
-嘌pʰø呤ʀˤɛŋ
-phiäu && lieng && 
+嘌pʰø;pʰøh呤ʀˤɛŋ
+phiäu;phiä̀u && lieng && 
 冷ʀˤɛŋ;ʀʷˤaŋɣ;ʀˤɛŋɣ;ʀˤɛŋ凙glˤak
 lieng;lrä́ng;liéng;lieng && dak && 
 岭ʀˤɛŋ嵤ɣʀʷˤɛŋ
@@ -2522,8 +2572,10 @@ lieng && xweng &&
 nieng;nièng && kvet && 
 叮tˤɛŋ嚀nˤɛŋ
 tieng && nieng && 
-檸nʀˤaŋɣ檬mˤɔŋ
-nrä́ng && mung && 
+嚶hʀˤɛŋ嚀nˤɛŋ
+qreng && nieng && 
+ 檸nʀˤaŋɣ檬mˤɔŋ
+ && nrä́ng && mung && 
 㱥ʀəŋ;ʀˤəŋh殑gəŋ;gəŋɣ;gəŋh
 lyng;lë̀ng && gyng;gýng;gỳng && 
 箖ʀəm箊ha
@@ -2554,8 +2606,8 @@ büo;püo && lyu &&
 byu && lyu && 
 𪆱ʀo𩿀dʀoŋh
 lyu && dcyùng && 
-逗dˤɔh;dʀɔh遛ʀo
-dù;dcüò && lyu && 
+ 逗dˤɔh;dʀɔh遛ʀo
+ && dù;dcüò && lyu && 
 觩gʀo䚧ʀo
 giu && lyu && 
 石dak窌pʰʀˤɔh;ʀˤɛ;ʀoh
@@ -2586,7 +2638,7 @@ muö́ && lö́ &&
 lö́ && tö́;tö̀;tcrà;tchra;tsjhiḯ;tsjhyá;tsjhỳ && 
 妸hˤal;hˤalɣ娜nˤalɣ
 qö;qö́ && nö́ && 
-𧙃hˤalɣ袲tʰɛlɣ;lɛl;nˤalɣ
+𧙃hˤalɣ袲tʰalɣ;lɛl;nˤalɣ
 qö́ && tsjhiḯ;jiï;nö́ && 
 㫊hˤalɣ𣃽
 qö́ &&  && 
@@ -2596,12 +2648,10 @@ qö́ && nö́ &&
 lrök && khrök && 
 啅tʀˤøk𡁆ʀˤøk
 tcrök && lrök && 
+瓔hɛŋ珞ʀˤak
+qiäng && lak && 
 駱ʀˤak駝ɣlˤal
 lak && dö && 
-馲ʀˤak;tʀˤak;tʰˤak駝ɣlˤal
-lak;tcräk;thak && dö && 
-𩧐ʀˤak;tʰˤak駝ɣlˤal
-lak;thak && dö && 
 鴝kˤɔ;gɔ鵅kʀˤak;ʀˤak
 ku;güo && kräk;lak && 
 㰚ʀɛl𣛗ʀˤak
@@ -2610,34 +2660,36 @@ liï && lak &&
 lak &&  && 
 𥕖kʰʷˤak𨏒ʀʷˤəl;ʀˤak
 khuak && luöi;lak && 
-𦐦𦐚
-phuak &&  && 
+𦐦ʀˤak;𦐚
+lak;phuak &&  && 
 䎊ʀˤak䎅pʰˤak
 lak && phuak && 
 窟kʰʷˤət窿ʀoŋ
 khuot && lyung && 
+穹kʰoŋ窿ʀoŋ
+khyung && lyung && 
 豐pʰoŋ霳ʀoŋ
 phyung && lyung && 
 朦mˤɔŋ朧ʀˤɔŋ
 mung && lung && 
-曚mˤɔŋ;mˤɔŋɣ曨ʀˤɔŋ;ʀˤɔŋɣ
-mung;múng && lung;lúng && 
+曚mˤɔŋɣ;mˤɔŋ曨ʀˤɔŋ;ʀˤɔŋɣ
+múng;mung && lung;lúng && 
 矇mˤɔŋ矓
 mung &&  && 
-巃ʀˤɔŋ;ʀˤɔŋɣ嵸stˤɔŋɣ;stˤɔŋ
-lung;lúng && tsúng;tsung && 
 㦀bˤɔŋ憹nˤoŋ
 bung && nong && 
 曈dˤɔŋ;tʰˤɔŋ;tʰˤɔŋɣ曨ʀˤɔŋ;ʀˤɔŋɣ
 dung;thung;thúng && lung;lúng && 
-𢤱ʀˤɔŋɣ悷ʀˤøth
+巃ʀˤɔŋ;ʀˤɔŋɣ嵸stˤɔŋɣ;stˤɔŋ
+lung;lúng && tsúng;tsung && 
+𢤱ʀˤɔŋɣ悷ʀˤɛth
 lúng && lièi && 
-儱ʀɔŋh;ʀˤɔŋɣ侗xlˤɔŋ;xlˤɔŋɣ;dˤɔŋ
-lyòng;lúng && thung;thúng;dung && 
+儱ʀɔŋh;ʀˤɔŋ;ʀˤɔŋɣ侗xlˤɔŋ;xlˤɔŋɣ;dˤɔŋ
+lyòng;lung;lúng && thung;thúng;dung && 
 𢙱ʀˤɔŋh戇xʷˤəmh;ʀkʷˤəmh
 lùng && hùng;tcrö̀ng && 
-儱ʀɔŋh;ʀˤɔŋɣ偅tɔŋh
-lyòng;lúng && tsjyòng && 
+儱ʀɔŋh;ʀˤɔŋ;ʀˤɔŋɣ偅tɔŋh
+lyòng;lung;lúng && tsjyòng && 
 鞮tˤɛ鞻ʀˤɔ
 tiei && lu && 
 鵱ʀok鷜ʀɔ;ʀˤɔ
@@ -2656,6 +2708,8 @@ lu;lù && dzu;dzù &&
 lù && lyo;lo && 
 鏉sˤɔh;sʀoh;sˤɔ𨫒ʀˤɔh
 sù;scyù;su && lù && 
+𨫒ʀˤɔh楱stʰˤɔh;sdˤɔh
+lù && tshù;dzù && 
 轆ʀˤɔk轤ʀˤa
 luk && lo && 
 㪆tˤølɣ㪭ʀˤa
@@ -2680,8 +2734,8 @@ gyó && luk &&
 luk;lyok && tshuk;tshyok && 
 蔏slaŋ𦸐ʀok
 sjyang && lyuk && 
-轓pʰan;pan䡜ʀok
-phüon;püon && lyuk && 
+轓pan;pʰan䡜ʀok
+püon;phüon && lyuk && 
 腽hʷˤət肭nʷˤət;nʀʷˤət
 quot && nuot;nwät && 
 揾hʷˤət;hʷˤənh;hʷənɣ抐nʷˤənh;nʷˤət
@@ -2692,8 +2746,6 @@ quot;quon && nuot &&
 quan;qwät;kuàn && nö̀m;nöp;nwat && 
 團dʷˤan圞ʀʷˤan
 duan && luan && 
-𡰠ʀʷˤalh;ʀʷɛl;ʀʷˤɛn𡰝gʀʷɛn;gʀʷˤɛn
-luö̀;lvï;lwän && güän;gwän && 
 䐯ʀʷˤɛl膗sgʀʷˤɛl
 lwäi && dzcwäi && 
 㟪hʷəl𡿔ʀʷəl
@@ -2724,17 +2776,19 @@ quö́i && nuö́i &&
 dzjỳ;dcý && luö̀i && 
 𡔇ʀʷˤəlh塊kʰʷˤəlh
 luö̀i && khuö̀i && 
-䈁ʀʷən子skəɣ
-lvin && tsý && 
+礧ʀʷˤəlɣ;ʀʷˤəlh䃍ɣlʷˤəlh
+luö́i;luö̀i && duö̀i && 
 囫圇
  &&  && 
 畽tʰʷˤaŋɣ;tʰʷˤənɣ㤻ʀʷˤənɣ
 thuán;thuón && luón && 
 漏ʀˤɔh蘆ʀa;ʀˤa
 lù && lyo;lo && 
-棕stˤɔŋ櫚ʀa
-tsung && lyo && 
+棕櫚ʀa
+ && lyo && 
 茹nʷah;nʷa;nʷaɣ藘ʀa
+njyò;njyo;njyó && lyo && 
+茹nʷah;nʷa;nʷaɣ䕡ʀa
 njyò;njyo;njyó && lyo && 
 浘məlɣ𤁵ʀa
 müë́i && lyo && 
@@ -2748,6 +2802,8 @@ gyo && nyo &&
 lüo;lu;lüó && hau && 
 𥈈xɔ瞜ʀɔ;ʀˤɔ
 hüo && lüo;lu && 
+瞴mɔ;mɔɣ瞜ʀɔ;ʀˤɔ
+müo;müó && lüo;lu && 
 屬tɔk;dɔk;dɔkh鏤ʀˤɔh;ʀɔ
 tsjyok;dzjyok;dzjüò && lù;lüo && 
 痀kɔ瘻ʀɔ;ʀˤɔh
@@ -2764,14 +2820,12 @@ güot;küot;küèj;küät && lvät &&
 xra && mra && 
 痲mʀˤal瘋
 mra &&  && 
-𪓬mˤɛ𪓹mʀˤal
+𪓬mˤɛl𪓹mʀˤal
 miei && mra && 
 㦄mʀˤal𢝅ɣʀˤal
 mra && xra && 
 𩔶mʀˤal䫗ɣʀˤa;ɣʀˤal
 mra && xra;xra && 
-蛨mʀˤak蚱stʀˤak
-mräk && tscräk && 
 五ŋˤaɣ㟌mʀˤɔŋ
 ngó && mröng && 
 饅mˤan頭dˤɔ
@@ -2796,12 +2850,10 @@ làn && muàn &&
 mrau && tsjhi && 
 酕mˤo醄dˤo
 mau && dau && 
-𩍃mʀˤɛ鞵gʀˤɛ
-mre && xre && 
-虴tʀˤak蛨mʀˤak
-tcräk && mräk && 
-馲ʀˤak;tʀˤak;tʰˤak𩢷mʀˤak
-lak;tcräk;thak && mräk && 
+𪄀bˤan𪃑
+buan &&  && 
+馲ʀˤak;tʰˤak;tʀˤak𩢷mʀˤak
+lak;thak;tcräk && mräk && 
 𤜤tʀˤak㹮mʀˤak
 tcräk && mräk && 
 銆mʀˤak刀tˤo
@@ -2810,7 +2862,7 @@ mräk && tau &&
 mrek && muk && 
 蟙tək䘃mˤək
 tsjyk && mëk && 
-万ŋʀʷanh;mˤək俟;ɣʀəɣ
+万mʀanh;mˤək俟;ɣʀəɣ
 müòn;mëk && gyëi;zcý && 
 𢄏mˤək俟;ɣʀəɣ
 mëk && gyëi;zcý && 
@@ -2822,26 +2874,26 @@ thëk && mëk &&
 ngö && myi && 
 鶥mʀøl鴰kʷˤat;kʀʷˤat
 myi && kuat;kwat && 
-蘪mʀøl蕪ma
-myi && müo && 
+蘪mʀøl蕪ma;maɣ
+myi && müo;müó && 
 䒲tʀˤakh葿mʀøl
 tcrà && myi && 
 玫mˤəl瑰gʷˤəl;kʷˤəl
 muöi && xuöi;kuöi && 
-鸏mˤɔŋ;mˤɔŋɣ䴀dˤɔŋ
-mung;múng && dung && 
+鸏mˤɔŋɣ;mˤɔŋ䴀dˤɔŋ
+múng;mung && dung && 
 覭mˤɛk;mˤɛŋ髳mˤɔŋ
 miek;mieng && mung && 
-蠓mˤɔŋ;mˤɔŋɣ螉hˤɔŋ
-mung;múng && qung && 
+蠓mˤɔŋɣ;mˤɔŋ螉hˤɔŋ
+múng;mung && qung && 
 嫈hʀˤɛŋh;hʀˤɛŋ;hʷɛŋ嫇mˤɛŋ;mˤɛŋɣ;mʀˤɛŋ
 qrèng;qreng;qväng && mieng;miéng;mreng && 
 䒐mˤəŋ䒏sˤəŋ
 mëng && sëng && 
-濛mˤɔŋ;mˤɔŋɣ澒gˤɔŋɣ
-mung;múng && xúng && 
-暡hˤɔŋɣ曚mˤɔŋ;mˤɔŋɣ
-qúng && mung;múng && 
+濛mˤɔŋɣ;mˤɔŋ澒gˤɔŋɣ
+múng;mung && xúng && 
+暡hˤɔŋɣ曚mˤɔŋɣ;mˤɔŋ
+qúng && múng;mung && 
 蚱stʀˤak蜢mʀˤaŋɣ
 tscräk && mrä́ng && 
 舴stʀˤak;tʀˤak艋mʀˤaŋɣ
@@ -2854,16 +2906,16 @@ mrä̀ng;myäng && tsin &&
 mrä̀ng;mréng && dcräng;tcrä́ng && 
 朚mˤaŋ;maŋ;mʀˤaŋh倀tʰʀaŋ;tʀˤaŋh
 mang;müang;mrä̀ng && tchyang;tcrä̀ng && 
-蘼mʀɛl;mʀɛlɣ蕪ma
-myï;myḯ && müo && 
+蘼mʀɛl;mʀɛlɣ蕪ma;maɣ
+myï;myḯ && müo;müó && 
 酴ɣlˤa醿mʀɛl
 do && myï && 
-拘kɔ擟nɛl
-küo && miï && 
+拘kɔh;kɔ擟nɛl
+küò;küo && miï && 
 麊mɛl泠ʀˤɛŋ
 miï && lieng && 
-渺møɣ瀰nølɣ;nˤølɣ;nɛl
-miä́u && miḯ;niéi;miï && 
+渺møɣ瀰nˤɛlɣ;nɛlɣ
+miä́u && niéi;miḯ && 
 醭pʰˤɔk䤍mˤøl
 phuk && miei && 
 莢kˤɛp蒾
@@ -2878,9 +2930,9 @@ siek;siï && miek;mieng &&
 miek && tshiek && 
 𧊸sxˤɛk𧐎mˤɛk
 siek && miek && 
-蜱bɛ;mø蛸sø;sʀˤø
-biï;miäu && siäu;scrau && 
-腼腆xlˤøŋɣ
+蜱mø;bɛ蛸sø;sʀˤø
+miäu;biï && siäu;scrau && 
+腼腆tʰˤønɣ
  && thién && 
 滇tˤøn;tʰˤønh;dˤøn㴐mˤønh
 tien;thièn;dien && mièn && 
@@ -2888,48 +2940,38 @@ tien;thièn;dien && mièn &&
 mièn && xvèn && 
 㩢mˤɛt;mˤɛth;mʀˤat揳sxˤɛt
 miet;mièi;mrat && siet && 
-蠛mˤɛt蠓mˤɔŋ;mˤɔŋɣ
-miet && mung;múng && 
-㒝mˤɛt;mat僣tʰˤɛt
-miet;müot && thiet && 
+蠛mˤɛt蠓mˤɔŋɣ;mˤɔŋ
+miet && múng;mung && 
+㒝mat;mˤøt僣tʰˤøt
+müot;miet && thiet && 
 瀎mˤat;mˤɛt潏kʷˤɛt;ɣlʷət;ŋlʷət
 muat;miet && kvet;jvit;zjvit && 
 𥌨mˤɛt頡kʀˤɛt;gˤɛt
 miet && krät;xiet && 
-鷦stø䳟mʀaŋ
+鷦stø䳟mʀɛŋ
 tsiäu && myäng && 
-榠mˤɛŋ𣙁
-mieng &&  && 
-溟mˤɛŋ;mˤɛŋɣ濛mˤɔŋ;mˤɔŋɣ
-mieng;miéng && mung;múng && 
-螟mˤɛŋ蛾ŋˤal;ŋʀalɣ
-mieng && ngö;ngyḯ && 
+榠mˤɛŋ楂sdʀˤa
+mieng && dzcra && 
 蓂mˤɛk;mˤɛŋ莢kˤɛp
 miek;mieng && kiep && 
 黽møŋɣ;mʀˤəŋɣ;mɛnɣ池ɣlˤal;ʀgal
 mín;mréng;miä́n && dö;dcyï && 
 澠møŋɣ;ŋləŋ池ɣlˤal;ʀgal
 mín;zjyng && dö;dcyï && 
-䐇mønɣ合kˤəp;gˤəp
-mín && köp;xöp && 
-溟mˤɛŋ;mˤɛŋɣ涬ɣˤɛŋɣ
-mieng;miéng && xiéng && 
 嫫mˤa母mˤoɣ
 mo && mú && 
 𨡭mˤa;mo䤅lˤɔ;lˤa
 mo;myu && du;do && 
 南nˤəm无mˤa;ma
 nöm && mo;müo && 
-膜mˤak;mˤa拜pʀˤɛth
-mak;mo && prä̀i && 
-什gləp麽
-dzjip &&  && 
-甚gləmɣ;gləmh麽
-dzjím;dzjìm &&  && 
-懡mˤalɣ㦬ʀˤalɣ
-muö́ && lö́ && 
+膜mˤa;mˤak拜pʀˤɛth
+mo;mak && prä̀i && 
+慈sgə峔mˤaɣ山sʀˤɛn
+dzy && mó && scrän && 
 𩑷mˤat䫘ɣˤat;xˤat
 muat && xat;hat && 
+瀎mˤat;mˤɛt泧xʷat;ɣʷat;xʷˤat
+muat;miet && hüot;üot;huat && 
 妺mˤat嬉xə;xəh
 muat && hy;hỳ && 
 𠇱mˤat㒓tʰˤat
@@ -2942,20 +2984,26 @@ phuat && muat &&
 myu && mú && 
 蝤sto;sdo蛑mo
 tsyu;dzyu && myu && 
+䖦tʷɛt蟱
+tsjvät &&  && 
 踇mˤoɣ偶ŋˤɔh;ŋˤɔɣ
 mú && ngù;ngú && 
-鸚hʀˤɛŋ䳇mˤoɣ;maɣ
-qreng && mú;müó && 
+ 鸚hʀˤɛŋ䳇mˤoɣ;maɣ
+ && qreng && mú;müó && 
 苜mok蓿sok
 myuk && syuk && 
 艒mˤək;mˤɔk;mˤok;mˤok䑿sok
 mëk;muk;mok;mok && syuk && 
 萺mok;mˤok𦸚sdap
 myuk;mok && zip && 
+媕hʀamɣ;hˤəm;hˤəp婀
+qyä́m;qöm;qöp &&  && 
 婀娜nˤalɣ
  && nö́ && 
-老ʀˤoɣ撾ʀkʷˤal
-láu && tcwa && 
+ 老ʀˤoɣ撾ʀkʷˤal
+ && láu && tcwa && 
+騀ŋˤalɣ騼ʀˤɔk
+ngö́ && luk && 
 砐ŋˤəp硪ŋˤal;ŋˤalɣ
 ngöp && ngö;ngö́ && 
 娿hˤal;hˤalɣ娜nˤalɣ
@@ -2966,7 +3014,7 @@ quö́;kwa && nguö́;nuö́ &&
 quö;quö́;qüï && hvï;duö́;thuö́ && 
 尺tʰak蠖hʷˤak
 tsjhiäk && quak && 
-𧼎hˤəp䞙skˤəp
+𧼎hˤəp䞙stˤəp
 qöp && tsöp && 
 磼sgˤəp礏ŋˤəp
 dzöp && ngöp && 
@@ -2980,42 +3028,40 @@ qap && tsyang &&
 jväng;qweng;hwäng && nreng && 
 崆kʰˤɔŋ;kʰʀˤɔŋ;kʰˤɔŋ㟅ŋˤɔŋ;ŋʀˤɔŋ;ʀˤɔŋ
 khung;khröng;khung && ngung;ngröng;lung && 
-歐hˤɔ;hˤɔɣ陽laŋ
-qu;qú && jyang && 
-剾hˤɔ;kʰˤɔ㓱lˤɔ
-qu;khu && du && 
 妑pʰʀˤa頭dˤɔ
 phra && du && 
-枇bøl;pølɣ;bølh杷bʀˤah;bʀˤɛh;bʀˤa
-bi;pí;bì && brà;brè;bra && 
 琵bøl琶bʀˤa
 bi && bra && 
-番pˤal;pˤalh;pʰˤan;pʰan;ban禺ŋɔ;ŋɔh
-puö;puö̀;phuan;phüon;büon && ngüo;ngüò && 
+枇bøl;pølɣ;bølh杷bʀˤah;bʀˤɛh;bʀˤa
+bi;pí;bì && brà;brè;bra && 
+帕pʰʀˤah;mʀˤat斯sxɛ卡
+phrà;mrat && siï &&  && 
+番pˤalh;pˤal;bˤal;pʰˤan;pʰan;ban禺ŋɔ;ŋɔh
+puö̀;puö;buö;phuan;phüon;büon && ngüo;ngüò && 
 蹣bˤan;mˤan跚sˤan
 buan;muan && san && 
 磻bˤan溪kʰˤɛ
 buan && khiei && 
-𪄀bˤan𪃑
-buan &&  && 
+媻bˤan;bˤal姍sˤan
+buan;buö && san && 
 𤠍bˤan狐ɣˤa
 buan && xo && 
+彷bˤaŋ;pʰaŋɣ徉ɣlaŋ
+bang;phüáng && jyang && 
+ 膀bˤaŋ胱kʷˤaŋ
+ && bang && kuang && 
 阿hˤal房bˤaŋ;baŋ
 qö && bang;büang && 
 螃pˤaŋɣ;pˤaŋh;bˤaŋ蟹gʀˤɛɣ
 páng;pàng;bang && xré && 
 䛌dˤo譁xʀʷˤa
 dau && hwa && 
-澎pʰʀˤaŋ;bʀˤaŋ湃pʰʀˤɛth
-phräng;bräng && phrä̀i && 
-憺lˤamɣ;lˤamh怕pʰʀˤah;pʰʀˤak
+憺ɣlˤamɣ;ɣlˤamh怕pʰʀˤah;pʰʀˤak
 dám;dàm && phrà;phräk && 
-澹dˤam;dˤamɣ;dˤamh泊bˤak
+澹ɣlˤam;ɣlˤamɣ;ɣlˤamh泊bˤak
 dam;dám;dàm && buak && 
 髬pʰʀə髵nʀə
 phyi && njy && 
-俳bʀˤəl佪ɣʷˤəl
-bräi && xuöi && 
 匉pʰʀˤøŋ訇ɣʷˤɛn;xʀˤøŋ
 phreng && xven;hweng && 
 髼bˤɔŋ鬆skʰɔŋ;sxˤoŋ;sxˤɔŋh;sxɔŋ
@@ -3030,44 +3076,62 @@ buon && kyu &&
 páng;bräng && nräng;njyang && 
 𩡕bʀˤaŋ馞pʰˤət;bˤət
 bräng && phuot;buot && 
+輣bʀˤaŋ;bʀˤøŋ軋hʀˤɛt
+bräng;breng && qrät && 
 鬅bˤəŋ鬙sˤəŋ
 bëng && sëng && 
+𢾱pʰøl𢼹pʰˤa
+phi && pho && 
 𪄆pʰˤøl鵊kʀˤəp
 phiei && kräp && 
+郫bʀɛ;bʀˤɛ;bɛ都tˤa
+byï;bre;biï && to && 
 蚍bøl蜉bo
 bi && byu && 
 𩶯魮bøl
  && bi && 
 崥bˤɛ;pɛɣ崹dˤɛ
 biei;piḯ && diei && 
-苤藍ʀˤam
- && lam && 
-睥pʰˤɛh睨ŋˤɛh
+ 苤藍ʀˤam
+ &&  && lam && 
+睥pʰˤɛh睨ŋˤɛlh
 phièi && ngièi && 
-稫pʰøk𥟔stʀək
-phyk && tscyk && 
+鷝pøt;pʰøt鶋ka
+pit;phit && kyo && 
 螵bø;pʰø蛸sø;sʀˤø
 biäu;phiäu && siäu;scrau && 
+縹pʰøɣ緲
+phiä́u &&  && 
+漂pʰø;pʰøh亮ʀaŋh
+phiäu;phiä̀u && lyàng && 
 潎pʰɛth;pʰɛt洌ʀɛt;ʀɛth
 phièj;phiät && liät;lièj && 
 㛹bɛn娟hʷɛn
 biän && qvän && 
-𧍲bɛn䗠sɣʷɛn
-biän && zvän && 
+𧍻䗠sɣʷɛn
+ && zvän && 
 繽pʰøn紛pʰən
 phin && phüën && 
 砏pʰʀən;pʀən;pʰən磤hənɣ
 phyn;pyn;phüën && qyë́n && 
 蘋bøn果kʷˤalɣ
 bin && kuö́ && 
+苹bʀɛŋ果kʷˤalɣ
+byäng && kuö́ && 
+䶄bˤɛŋ𪕌ʀˤɛŋ
+bieng && lieng && 
 淜bəŋ滂pʰˤaŋ
 byng && phang && 
 㵗bəŋ㶔bʀˤəth
 byng && brä̀i && 
 𨸭pʰˤal陀ɣlˤal
 phuö && dö && 
-番pˤal;pˤalh;pʰˤan;pʰan;ban兒ŋˤɛ;ŋˤɛ;nɛ
-puö;puö̀;phuan;phüon;büon && ngiei;ngiei;njiï && 
+ 玻pʰˤal瓈ʀˤøl
+ && phuö && liei && 
+番pˤalh;pˤal;bˤal;pʰˤan;pʰan;ban兒ŋˤɛl;ŋɛl
+puö̀;puö;buö;phuan;phüon;büon && ngiei;njiï && 
+番pˤalh;pˤal;bˤal;pʰˤan;pʰan;ban陽laŋ
+puö̀;puö;buö;phuan;phüon;büon && jyang && 
 鄱bˤal陽laŋ
 buö && jyang && 
 蔢bˤal䓾sˤal
@@ -3082,32 +3146,28 @@ tsau && phuak &&
 phuak && tsyo;tshyo;tsyó;dzcra && 
 𩚭bˤɔ饇hɔh
 bu && qüò && 
-𢾱pʰøl𢼹pʰˤa
-phi && pho && 
+𩹲pʰˤa䱐pʰɔ;bo
+pho && phüo;byu && 
 匍bˤa匐bok;bˤək
 bo && byuk;bëk && 
-匍bˤa伏bəkh;bok
+匍bˤa伏bəkh;bək
 bo && byù;byuk && 
 荹bˤa;bˤah攎ʀˤa
 bo;bò && lo && 
-菩bəɣ;bˤøɣ;bˤa;bˤək提dˤɛh;dɛ;dˤɛ
-byú;bö́i;bo;bëk && dièi;dzjiï;diei && 
 葡萄dˤo
  && dau && 
-瀑bˤøkh;bˤøk布pˤah
-bàu;buk && pò && 
-𪖈pˤɔk𪔿pʰˤɔk
-puk && phuk && 
 㤍kʰʀˤo㤉kʰʀˤa
 khrau && khra && 
 㝞hʀˤa𡤫kʰʀˤa
 qra && khra && 
+跁bʀˤaɣ;bʀˤah跒kʰʀˤaɣ
+brá;brà && khrá && 
 𧩶kʰʀˤalh詬xˤɔh;kʰˤɔh;kˤɔɣ
 khrà && hù;khù;kú && 
 䁁ʀaŋh𥇉kʰaŋh
 lyàng && khyàng && 
-𡩇kʰˤø寥;ʀˤø;tʀˤo
-khieu && liek;lieu;tcrau && 
+𡩇kʰˤø寥ʀˤø
+khieu && lieu && 
 䂭kʰʀˤø磝ŋʀˤø
 khrau && ngrau && 
 蕎kʀø;gʀø麥mʀˤək
@@ -3118,7 +3178,11 @@ lung && kyä́u;gyäu &&
 lien;liä́n && giäu && 
 䲾kʰʀˤoɣ婦bəɣ
 khráu && byú && 
-𢜩kʰʀˤəmɣ;kʰʀam㥓kʰʀal;kʰʀalɣ
+俳bʀˤəl𢔡kʰʀˤøl;kʰʀˤəl
+bräi && khräi;khräi && 
+矲bʀˤɛlɣ𥏪kʰʀˤølɣ
+bré && khrä́i && 
+𢜩kʰʀˤɛmɣ;kʰʀam㥓kʰʀal;kʰʀalɣ
 khrä́m;khyäm && khyï;khyḯ && 
 嵁kʰʀˤəm;kʰˤəm;ŋˤəm;ŋˤəmɣ;sdʀˤəmɣ巖ŋʀˤam
 khräm;khöm;ngöm;ngö́m;dzcrä́m && ngram && 
@@ -3130,20 +3194,22 @@ khöm;khyö̀m;khyöm;gym && khyï &&
 kyon;gyän && üï && 
 蜸kʰˤɛnɣ蚕tʰˤɛnɣ
 khién && thién && 
-繾kʰɛnɣ;kʰɛnh綣kʰʷanh;kʰʷanɣ
-khiä́n;khiä̀n && khüòn;khüón && 
 𩝡kʰɛnɣ䊎kʰʷanɣ
 khiä́n && khüón && 
+繾kʰɛnɣ;kʰɛnh綣kʰʷanɣ;kʰʷanh
+khiä́n;khiä̀n && khüón;khüòn && 
 𥳐kʰɛnɣ䉳sɛn;sɛnɣ
 khiä́n && siän;siä́n && 
-𩑳kʰʀamɣ顩ʀgəmɣ;ŋʀamɣ
-khyä́m && dcým;ngyä́m && 
 嵰kʰʀamɣ嶮ŋʀamɣ;xʀamɣ
 khyä́m && ngyä́m;hyä́m && 
-𠏃hʷal𠋧xlʷal
-qüö && khyö && 
+𩑳kʰʀamɣ顩ʀgəmɣ;ŋʀamɣ
+khyä́m && dcým;ngyä́m && 
+𠏃hʷal𠋧
+qüö &&  && 
 猰kʀˤat;hʀˤɛt;kʰˤɛt犺kʰˤaŋh
 krat;qrät;khiet && khàng && 
+藒kʰʀat車ka;kʰla
+khyät && kyo;tsjhya && 
 鵋gəh𪅾kʰə
 gỳ && khy && 
 鵸gʀal䳜ɣlʷa
@@ -3160,8 +3226,8 @@ bräng && gy &&
 gyëi;khyï;khyḯ;gyï && ngyḯ && 
 蟿kʰˤɛh;kʰølh螽toŋ
 khièi;khì && tsjyung && 
-居ka;kə䀈xəth;kʰəth;kʰʀɛlh
-kyo;ky && hyë̀i;khyë̀i;khỳ && 
+居kah;ka;kə䀈xəth;kʰəth;kʰʀɛlh
+kyò;kyo;ky && hyë̀i;khyë̀i;khỳ && 
 䔾kʰʀath;ɣlˤat車ka;kʰla
 khyèj;jyat && kyo;tsjhya && 
 詰kʰøt屈kʷət;kʰʷət
@@ -3170,20 +3236,16 @@ khit && küët;khüët &&
 khyët;hyët && jyò;jyo && 
 契kʰˤɛt;kʰət;kʰˤɛth丹tˤan
 khiet;khyët;khièi && tan && 
-硱kʰəŋ;kʰʷˤənɣ磳stˤəŋ;sdʀəŋ
-khyng;khuón && tsëng;dzcyng && 
 林ʀəm檎gʀəm
 lim && gym && 
 靲gʀəm鞻ʀˤɔ
 gym && lu && 
 𩒣kʰɛmɣ;sgʀəmɣ𩖄kʰʀəmɣ
 khyö́m;dzcým && khým && 
-𩔝kʰʀəmh𩒻ŋʀəm
-khỳm && ngym && 
+𥀣gʀˤok𤿩kʰʀˤok
+xrök && khrök && 
 芎kʰoŋ藭goŋ
 khyung && gyung && 
-𦭭gɔŋ蓂mˤɛk;mˤɛŋ
-gyong && miek;mieng && 
 𠌖gɔŋ倯sxɔŋ
 gyong && syong && 
 𩬰gɔŋ鬆skʰɔŋ;sxˤoŋ;sxˤɔŋh;sxɔŋ
@@ -3196,8 +3258,6 @@ qo && qüo;qu;khyu;qüò &&
 tcyung;tcyùng && gyu;güi && 
 犰go狳ɣlʷa
 gyu && jyo && 
-𦬖go薋sdøl
-gyu && dzi && 
 䠗kʰʀoh;xoŋh蹌stʰaŋ
 khiù;hyùng && tshyang && 
 崎gəl;kʰʀal㠊kʰa
@@ -3206,18 +3266,26 @@ gyëi;khyï && khyo &&
 khüo && ngüo && 
 芙ba蕖ga
 büo && gyo && 
+蒗ʀˤaŋh蕖ga
+làng && gyo && 
 蘧ga;gʷa麥mʀˤək
 gyo;güo && mrek && 
-㯫ga枯kʰˤa
-gyo && kho && 
+㯫ga栫sgˤønh;sgʷˤənh
+gyo && dzièn;dzuòn && 
 氍gɔ毹sʀɔ
 güo && scüo && 
 鸜gɔ鵒ɣlɔk
 güo && jyok && 
 鴝kˤɔ;gɔ鵒ɣlɔk
 ku;güo && jyok && 
-冤hʷan句gɔ;kˤɔ;kɔh;kˤɔh
-qüon && güo;ku;küò;kù && 
+冤hʷan句gɔ;kˤɔ;kˤɔh;kɔh
+qüon && güo;ku;kù;küò && 
+須sɔ句gɔ;kˤɔ;kˤɔh;kɔh
+süo && güo;ku;kù;küò && 
+句gɔ;kˤɔ;kˤɔh;kɔh町tʰˤɛŋɣ;tʰˤɛŋ;dˤɛŋɣ;tʰˤøŋɣ
+güo;ku;kù;küò && thiéng;thieng;diéng;thién && 
+蠷gɔ螋sʀo;sʀɔ
+güo && scyu;scüo && 
 蚼gɔ;xˤɔɣ蛘ɣlaŋ;ɣlaŋɣ
 güo;hú && jyang;jyáng && 
 䠑kʰʷɛɣ踽kʷaɣ;kʰʷaɣ
@@ -3238,48 +3306,50 @@ khvet && hvet &&
 lin;lín && khüyn && 
 蘘naŋ荷ɣˤal;ɣˤalɣ
 njyang && xö;xö́ && 
-恇kʰʷaŋ孃naŋ;nʀaŋ
-khüang && njyang;nyang && 
 蛅nam蟴sxɛ
 njiäm && siï && 
 蠰nˤaŋ;slaŋh;sʀaŋ;naŋɣ谿kʰˤɛ
 nang;sjyàng;scyang;njyáng && khiei && 
 䤔sdamɣ䣸namɣ
 dziä́m && njiä́m && 
-般pˤan;bˤan;pʀˤan若nak;na;naɣ
-puan;buan;pran && njyak;njya;njyá && 
 蒟kɔh;kɔɣ蒻nøk
 küò;küó && njyak && 
 楉nak榴ʀo
 njyak && lyu && 
-香xaŋ葇no;noɣ
-hyang && njyu;njyú && 
-鶝pək;bøk鶔no
-pyuk;byk && njyu && 
-葇no;noɣ釀nʀaŋh
-njyu;njyú && nyàng && 
+𣯼sɔk㲨
+syok &&  && 
+鶝bøk;pək鶔no
+byk;pyuk && njyu && 
 蕠nʷa藘ʀa
 njyo && lyo && 
 𤝹tɔ獳nˤɔ;nɔ
 tsjüo && nu;njüo && 
-嚅nɔ唲hʀˤɛ;nɛ
+嚅nɔ唲hʀˤɛl;ŋɛl
 njüo && qre;njiï && 
+囁nap;tap嚅nɔ
+njiäp;tsjiäp && njüo && 
 顳nap顬nɔ
 njiäp && njüo && 
+擩nˤɔh;nɔɣ;nʷəl;nɔh;nˤɔh莝stʰʷˤalh
+nù;njüó;njvi;njüò;nù && tshuö̀ && 
 郟kʀˤəp鄏nɔk
 kräp && njyok && 
 囑tɔk嗕nɔk
 tsjyok && njyok && 
 𥞃kʰlʷɛlh䄲nʷɛlh
 tsjhvï̀ && njvï̀ && 
-喝hʀˤath;xˤat𠱡sʀˤath;sˤat
-qràj;hat && scràj;sat && 
+跋bˤat躠sˤat
+buat && sat && 
 媕hʀamɣ;hˤəm;hˤəp㚫sxˤəp
 qyä́m;qöm;qöp && söp && 
 傝tʰˤap;tʰˤəmh𠎷sxˤap
 thap;thö̀m && sap && 
 蔘sʀəm;sˤəm綏sʷəl;nʷəl
 scym;söm && svi;njvi && 
+襳sam;sʀam;sʀɛm褷sʀɛl
+siäm;scyäm;scym && scyï && 
+襤ʀˤam𢁘sˤam
+lam && sam && 
 䰐ʀˤam鬖sˤam
 lam && sam && 
 顉ŋˤəmɣ;kʰʀəm;kʰʀəmɣ;kʰʀamɣ𢕕sˤəmɣ
@@ -3288,12 +3358,10 @@ ngö́m;khym;khým;khyä́m && sö́m &&
 xö́m && sö́m && 
 僋kʰlˤəmh;ʀˤəmh俕sxˤəmh
 thö̀m;lö̀m && sö̀m && 
-憛xlˤəmh㤾sˤəmh
+憛xlˤəmh㤾sxˤəmh
 thö̀m && sö̀m && 
 顉ŋˤəmɣ;kʰʀəm;kʰʀəmɣ;kʰʀamɣ䫅sxˤəmh
 ngö́m;khym;khým;khyä́m && sö̀m && 
-糔soɣ溲sʀo;sʀoɣ
-syú && scyu;scyú && 
 掃sˤoɣ;sˤoh帚toɣ
 sáu;sàu && tsjyú && 
 擡dˤə揌sˤə
@@ -3304,14 +3372,18 @@ buöi && söi &&
 sit;scyt && scüyt && 
 瘮sʀəmɣ㾊sʀˤɛk
 scým && screk && 
-㒊sʀəp譶ʀgəp;glˤəp
+㒊sxʀəp譶ʀgəp;glˤəp
 scyp && dcyp;döp && 
-襳sxam;sxʀam;sxʀɛm襹sʀalh;sʀɛl
+譅sxʀəp譶ʀgəp;glˤəp
+scyp && dcyp;döp && 
+襳sam;sʀam;sʀɛm襹sʀalh;sʀɛl
 siäm;scyäm;scym && scyï̀;scyï && 
 㼬ɣʀˤɛŋɣ㼳sʀɛŋɣ
 xréng && scyä́ng && 
 桬sʀˤal棠ɣlˤaŋ
 scra && dang && 
+莎sʷˤal雞kˤɛ
+suö && kiei && 
 蔱sʀˤɛt;sʀath蘠sdaŋ
 scrät;scyèj && dzyang && 
 啑sʀˤap;tˤøth喋dˤɛp;dʀˤap;tˤɛp
@@ -3322,20 +3394,24 @@ scrap;tièi && diep;dcrap;tiep &&
 sjyang && kräng && 
 稴ʀˤɛmɣ;ʀˤɛmh;gˤɛm;gʀˤɛm穇sʀˤam
 liém;lièm;xiem;xräm && scram && 
-㶒tʰˤəmh;slamɣ瀹løk
-thö̀m;sjiä́m && jyak && 
 㺝ɣʀˤamɣ;ɣʀˤəmɣ㺑sʀˤəm;sʀˤamɣ;sʀˤəmɣ
 xrám;xrä́m && scräm;scrám;scrä́m && 
 鄯glɛnɣ;glɛnh善glɛnɣ
 dzjiä́n;dzjiä̀n && dzjiä́n && 
 蠨sˤø蛸sø;sʀˤø
 sieu && siäu;scrau && 
+喝hʀˤath;xˤat𠱡sʀˤath;sˤat
+qràj;hat && scràj;sat && 
 宜ŋʀal𣝒daɣ
 ngyï && dzjyá && 
+ 什gləp麼mˤalɣ
+ && dzjip && muö́ && 
+甚gləmɣ;gləmh麼mˤalɣ
+dzjím;dzjìm && muö́ && 
 苣gaɣ蕂xləŋh
 gyó && sjỳng && 
-蒴sʀˤɔk藋dˤøh
-scrök && dièu && 
+蒴sʀˤɔk𧃔dʀˤɔk
+scrök && dcrök && 
 㩋sˤøɣ;sok;sʀok;sˤø;sˤøh𦋞sʀˤøk
 siéu;syuk;scyuk;sieu;sièu && scrök && 
 儵slok爚sløk;løk
@@ -3344,22 +3420,16 @@ sjyuk && sjyak;jyak &&
 dzjyak && qyak;qiä̀u && 
 芍tˤɛk;døk;tʀøk;stʰøk;gˤøɣ藥ɣløk
 tiek;dzjyak;tcyak;tshyak;xiéu && jyak && 
-蛄kˤa䗐xlɛl;xlɛlh
-ko && sjiï;sjiï̀ && 
 鳲xløl鳩ko
 sji && kyu && 
 蒔də;dəh蘿ʀˤal
 dzjy;dzjỳ && lö && 
+蛄kˤa䗐xlɛl;xlɛlh
+ko && sjiï;sjiï̀ && 
 鍮tʰˤɔ鉐dak
 thu && dzjiäk && 
-褲kʰˤah褶dˤɛp;dəp;sdap
-khò && diep;dzjip;zip && 
-𦺗xlʷa;xlʷa蔀bˤɔɣ;pʰˤɔɣ
-sjyo;sjyo && bú;phú && 
 𧑓xlʷaɣ蝜bəɣ
 sjyó && byú && 
-䠵bɔh䠼slɔh
-büò && sjüò && 
 𧑐ɣlʷət;ŋlʷət蟥ɣʷˤaŋ
 jvit;zjvit && xuang && 
 葰sxʷˤalɣ;sxʀʷˤalɣ;sxʷəl;sxʷəl人nʀøŋ
@@ -3372,10 +3442,12 @@ xröng && scröng &&
 syuk && scyang && 
 驌sok騻sʀaŋ
 syuk && scyang && 
-鷞sʀaŋɣ;sʀaŋ;ʀˤə鳩ko
-scyáng;scyang;löi && kyu && 
+鷞sʀaŋɣ;sʀaŋ鳩ko
+scyáng;scyang && kyu && 
 賱hʷənɣ賰slʷənɣ
 qüë́n && sjvín && 
+木mˤɔk樨
+muk &&  && 
 提dˤɛh;dɛ;dˤɛ撕sxˤɛ
 dièi;dzjiï;diei && siei && 
 痠sxʷˤan㾷sɛl;sˤøl
@@ -3386,11 +3458,11 @@ suan && siï;siei &&
 svín && syk && 
 颯sxˤəp飁sdap
 söp && zip && 
-鴣kˤa𪄶sdap
-ko && zip && 
+鴣kˤa𪄶
+ko &&  && 
 𦸚sdap茵høn
 zip && qin && 
-簷lam𥱵sdap;sɣʷɛth
+簷ɣlam𥱵sdap;sɣʷɛth
 jiäm && zip;zvèj && 
 袴kʰˤah褶dˤɛp;dəp;sdap
 khò && diep;dzjip;zip && 
@@ -3398,12 +3470,12 @@ khò && diep;dzjip;zip &&
 syang && jyang && 
 橚sok;sˤø槮sˤəmɣ;stʰʀəm;sʀəm;sʀəmɣ
 syuk;sieu && sö́m;tschym;scym;scým && 
+搖lø;løh捎sø;sʀˤø
+jiäu;jiä̀u && siäu;scrau && 
 逍sø遙lø
 siäu && jiäu && 
 䔑ɣla;sɣa蒿xˤo
 jya;zya && hau && 
-蹩bˤøt𨇨sˤøt
-biet && siet && 
 瀎mˤat;mˤɛt㴽sˤɛt
 muat;miet && siet && 
 蹀dˤɛp躞sxˤɛp
@@ -3428,8 +3500,6 @@ piäng && sieng &&
 syu && lyuk && 
 婆bˤal娑sˤal;sˤalɣ
 buö && sö;sö́ && 
-䓾sˤal蔢bˤal
-sö && buö && 
 𩊮sˤal;sʀˤal鞄bʀˤo;pʰʀˤok;bʀˤoɣ;bʀˤokh
 sö;scra && brau;phrök;bráu;bràu && 
 桫sˤal欏ʀˤal
@@ -3444,16 +3514,16 @@ suö && dièi;diei &&
 söp && sö;sö́ && 
 裾ka𧜠sʀʷət
 kyo && scüyt && 
+有ɣʷəɣ;ɣʷəh娀soŋ氏klɛ;glɛɣ;skɛŋ
+yú;yù && syung && tsjiï;dzjiḯ;tsiäng && 
 惺sɛŋɣ;sˤɛŋ忪tɔŋ
 siä́ng;sieng && tsjyong && 
 蜙sxɔŋ蝑sxah;sxʷa
 syong && syà;syo && 
-蠷gɔ螋sʀo;sʀɔ
-güo && scyu;scüo && 
 𩢸tʀo騪sʀo
 tcyu && scyu && 
-𧻖tʀo𧽏sʀok;sʀo
-tcyu && scyuk;scyu && 
+𧻖tʀo𧽏sʀo;sʀok
+tcyu && scyu;scyuk && 
 摟ʀɔ;ʀˤɔ摗sˤɔ
 lüo;lu && su && 
 酴ɣlˤa酥sxˤa
@@ -3468,17 +3538,15 @@ bo;phrök;buk;puk && suk &&
 kyuk;gyuk && tshyù && 
 蝍stˤøt;støt;skək𧐴sʀok
 tsiet;tsit;tsyk && scyuk && 
-鷫sok鷞sʀaŋɣ;sʀaŋ;ʀˤə
-syuk && scyáng;scyang;löi && 
+鷫sok鷞sʀaŋɣ;sʀaŋ
+syuk && scyáng;scyang && 
 蟰sok;sˤø蛸sø;sʀˤø
 syuk;sieu && siäu;scrau && 
-𣯼sɔk㲨
-syok &&  && 
 勃bˤət窣sʷˤət
 buot && suot && 
-鵓bˤət𪅄sʷˤət
+鵓bˤət𪅄sxʷˤət
 buot && suot && 
-䝜sxʷˤan貎ŋˤɛ
+䝜sxʷˤan貎ŋˤɛl
 suan && ngiei && 
 浽nʷˤəlɣ;sʷəl㵟mʀøl;məl
 nuö́i;svi && myi;müëi && 
@@ -3488,23 +3556,21 @@ suöi && duöi &&
 buöi && suöi && 
 越ɣʷat;ɣʷˤat嶲sxʷɛlɣ
 üot;xuat && svḯ && 
-靃sxʷɛlɣ;xʷˤak靡mʀɛlɣ
-svḯ;huak && myḯ && 
+靃sxʷɛlɣ;xʷˤak靡mʀɛl;mʀɛlɣ
+svḯ;huak && myï;myḯ && 
 陽laŋ檖sɣʷəth
 jyang && zvì && 
-薞蕪ma
- && müo && 
+薞蕪ma;maɣ
+ && müo;müó && 
 捫mˤən搎sʷˤən
 muon && suon && 
-少sløɣ;sløh選sxʷɛnɣ;sxʷɛnh
-sjiä́u;sjiä̀u && svä́n;svä̀n && 
 㰬sxøn㰭xʷa;xɔ
 svin && hüo;hüo && 
 𪀠sɣøn䳦xʷan;sxʷɛn
 zvin && hüon;svän && 
 委hʀʷɛl;hʀʷɛlɣ虒sɛl
 qüï;qüḯ && siï && 
-傂sɛl;dʀɛl;dʀɛlɣ祁klølɣ;gʀøl
+傂sɛl;dʀɛl;dʀɛlɣ祁klølɣ;gʀəl
 siï;dcyï;dcyḯ && tsjí;gi && 
 𩓨stɛŋ䫢sɛl
 tsiäng && siï && 
@@ -3522,28 +3588,26 @@ byu;byu && sy &&
 lò &&  && 
 駓pʰʀə騃ɣʀəɣ;ŋʀˤəɣ
 phyi && zcý;ngrä́i && 
-佅mʀˤath㒓tʰˤat
-mràj && that && 
 𧪦tʰˤap𧪞kˤap;gˤap;sxʷət
 thap && kap;xap;svit && 
-𩧆𩥑tʰˤap
- && thap && 
+邋ʀˤap;ʀap遢tʰˤap，𩧆𩥑tʰˤap
+lap;liäp && thap &&  &&  && thap && 
 擹tʰˤan蒱bˤa
 than && bo && 
 𦧴dˤɛn;tʰˤan𦧝tʰˤɛn
 dien;than && thien && 
 搫bˤan;bˤal㨏xlˤan
 buan;buö && than && 
+闛ɣlˤaŋ;xlˤaŋ闔gˤap
+dang;thang && xap && 
 盪dˤaŋɣ;tʰˤaŋ;tʰˤaŋh突tʰʷˤət;dʷˤət
 dáng;thang;thàng && thuot;duot && 
 蛈tʰˤøt蝪tʰˤaŋ
 thiet && thang && 
-蓫xok;tʰʀok;dʀok薚tʰˤaŋ
-hyuk;tchyuk;dcyuk && thang && 
+蓫dʀok薚tʰˤaŋ
+dcyuk && thang && 
 濫ʀˤamh;ɣʀˤamɣ𦸁xlˤam
 làm;xrám && tham && 
-㴥stʰøh㴂tʰˤam
-tshiä̀u && tham && 
 唐ɣlˤaŋ突tʰʷˤət;dʷˤət
 dang && thuot;duot && 
 搪ɣlˤaŋ突tʰʷˤət;dʷˤət
@@ -3556,8 +3620,8 @@ dang && mung &&
 dieu && dang && 
 螳ɣlˤaŋ螂
 dang &&  && 
-芒mˤaŋ;maŋ碭dˤaŋh;dˤaŋ
-mang;müang && dàng;dang && 
+芒xʷˤaŋɣ;mˤaŋ;maŋ碭dˤaŋh;dˤaŋ
+huáng;mang;müang && dàng;dang && 
 鶶ɣlˤaŋ鷵ɣlˤa
 dang && do && 
 鎕ɣlˤaŋ銻lˤøl
@@ -3568,6 +3632,8 @@ dang && dö̀i;dièi &&
 dang && njỳ && 
 馣hˤəm𩡝ɣlˤəm
 qöm && döm && 
+澹ɣlˤam;ɣlˤamɣ;ɣlˤamh臺dˤə
+dam;dám;dàm && döi && 
 曭xlˤaŋɣ莽mˤoɣ;mˤaɣ;mˤaŋɣ
 tháng && mú;mó;máng && 
 𣎲xlˤaŋɣ莽mˤoɣ;mˤaɣ;mˤaŋɣ
@@ -3578,8 +3644,8 @@ tháng && máng &&
 thiek && tháng;thàng && 
 戃xlˤaŋɣ慌xʷˤaŋɣ
 tháng && huáng && 
-爣xlˤaŋɣ朗ʀˤaŋɣ
-tháng && láng && 
+爣xlˤaŋɣ朗ʀˤaŋɣ;ʀˤaŋ
+tháng && láng;lang && 
 忐忑
  &&  && 
 湠xlˤanh漫mˤanh
@@ -3596,7 +3662,7 @@ thau && dau &&
 dau && do && 
 𩬠xlˤə𩬳klʷˤəlɣ
 thöi && tuö́i && 
-天tʰˤøŋ台xlˤə;ɣlə
+天xlˤøŋ台xlˤə;ɣlə
 thien && thöi;jy && 
 㘆tʰˤəɣ𠷂ɣlˤəɣ
 thö́i && dö́i && 
@@ -3618,6 +3684,8 @@ dang && diei &&
 dang && diei && 
 趧dˤɛ婁ʀɔ;ʀˤɔ
 diei && lüo;lu && 
+趧dˤɛ赽kʷˤɛt
+diei && kvet && 
 寧nˤɛŋ𢝹tʰˤøth
 nieng && thièi && 
 𣬸dˤø㲖sˤø
@@ -3630,15 +3698,13 @@ qiéu;qièu && thiéu;thièu &&
 thien && dien;than && 
 舚tʰˤɛm;tʰˤɛmh舑tʰˤam;nam
 thiem;thièm && tham;njiäm && 
-痶xlˤøŋɣ瘓xʷˤanɣ;tʰʷˤaŋɣ
+痶tʰˤønɣ瘓xʷˤanɣ;tʰʷˤaŋɣ
 thién && huán;thuán && 
 𤲖tʰˤøŋɣ疃tʰʷˤaŋɣ
 thién && thuán && 
 町tʰˤɛŋɣ;tʰˤɛŋ;dˤɛŋɣ;tʰˤøŋɣ畽tʰʷˤaŋɣ;tʰʷˤənɣ
 thiéng;thieng;diéng;thién && thuán;thuón && 
-豎dɔɣ蚕tʰˤɛnɣ
-dzjüó && thién && 
-僣tʰˤɛt侻tʰʷˤat
+僣tʰˤøt侻tʰʷˤat
 thiet && thuat && 
 蝶tʰˤɛp;dˤɛp𧌏dˤəp
 thiep;diep && döp && 
@@ -3648,22 +3714,24 @@ thiéng;thieng && xveng &&
 pyï;pyï̀ && dö && 
 蹉stʰˤal跎ɣlˤal
 tshö && dö && 
-委hʀʷɛl;hʀʷɛlɣ佗ɣlˤal;xlˤal
-qüï;qüḯ && dö;thö && 
+委hʀʷɛl;hʀʷɛlɣ佗ɣlˤal;xlˤal;ɣlˤalɣ
+qüï;qüḯ && dö;thö;dö́ && 
 逶hʀʷɛl迤
 qüï &&  && 
 逶hʀʷɛl迱ɣlˤal
 qüï && dö && 
-落ʀˤak魄xlˤak;pʰʀˤak
-lak && thak;phräk && 
+落ʀˤak拓tʰˤak;tak
+lak && thak;tsjiäk && 
+馲ʀˤak;tʰˤak;tʀˤak駝ɣlˤal
+lak;thak;tcräk && dö && 
 𨂫xlˤak弛xlɛlɣ
 thak && sjiḯ && 
-崆kʰˤɔŋ;kʰʀˤɔŋ;kʰˤɔŋ峒ɣlˤɔŋh;ɣlˤɔŋ
-khung;khröng;khung && dùng;dung && 
+矺tʰˤak;tʀˤək;tˤap鼠xlʷaɣ
+thak;tcrek;tap && sjyó && 
 洪gˤɔŋ洞ɣlˤɔŋh;ɣlˤɔŋ
 xung && dùng;dung && 
-洚kʀˤɔŋh;gˤɔŋ;gˤoŋ;gʀˤoŋ洞ɣlˤɔŋh;ɣlˤɔŋ
-krö̀ng;xung;xong;xröng && dùng;dung && 
+洚kʀˤoŋh;gˤoŋ;gʀˤoŋ;gˤɔŋ洞ɣlˤɔŋh;ɣlˤɔŋ
+krö̀ng;xong;xröng;xung && dùng;dung && 
 鴻gˤɔŋ;gˤɔŋɣ洞ɣlˤɔŋh;ɣlˤɔŋ
 xung;xúng && dùng;dung && 
 哃ɣlˤɔŋ𠹔
@@ -3682,14 +3750,16 @@ buak && tho &&
 do;dcra && jyang && 
 於hˤa;ha菟tʰˤah;dˤa
 qo;qyo && thò;do && 
+菟tʰˤah;dˤa裘gʷə
+thò;do && gyu && 
 烏hˤa䖘dˤa
 qo && do && 
 簢mʀənɣ筡ʀxʷa;ɣlˤa
 mýn && tchyo;do && 
 木mˤɔk鵵tʰˤah
 muk && thò && 
-詆tʰˤɛk;tˤølɣ;dˤøl䛢tʰˤɔk;xlʷˤal
-thiek;tiéi;diei && thuk;thuö && 
+詆tˤølɣ;dˤøl;tʰˤɛk䛢tʰˤɔk;xlʷˤal
+tiéi;diei;thiek && thuk;thuö && 
 鵚tʰˤɔk鶖stʰo
 thuk && tshyu && 
 㥆xlʷˤəth;xlʷˤət忽xʷˤət
@@ -3700,9 +3770,9 @@ kuàn && duan;tsjvän &&
 thiéng;thieng;diéng;thién && thuán && 
 町tʰˤɛŋɣ;tʰˤɛŋ;dˤɛŋɣ;tʰˤøŋɣ𤲫tʰʷˤaŋɣ
 thiéng;thieng;diéng;thién && thuán && 
-𧨩xlˤɛmɣ䜝
+𧨩tʰˤɛmɣ䜝
 thiém &&  && 
-悿xlˤɛmɣ𢣎
+悿tʰˤɛmɣ𢣎
 thiém &&  && 
 牛ŋʷə藬xlʷˤəl
 ngyu && thuöi && 
@@ -3734,12 +3804,12 @@ qo && dzëk &&
 qo && jyuk && 
 盤bˤan盓hˤa
 buan && qo && 
+蚅hʀˤɛk螐hˤa蠋dʀɔk;tɔk
+qrek && qo && dcyok;tsjyok && 
 𦶀hˤa蓲hɔ;hˤɔ;kʰo;hɔh
 qo && qüo;qu;khyu;qüò && 
 鴮hˤa鸅ʀgˤak
 qo && dcräk && 
-瞴mɔ;mɔɣ瞜ʀɔ;ʀˤɔ
-müo;müó && lüo;lu && 
 鼄tʀɔ蝥mɔ;mʀˤo;mo;mɔh
 tcüo && müo;mrau;myu;müò && 
 琨kʷˤən㻍ŋˤa
@@ -3750,7 +3820,9 @@ kuon && ngo &&
 dzcyó && ngyo;ngyó;ngo && 
 梧ŋˤa桐ɣlˤɔŋ
 ngo && dung && 
-仵ŋˤaɣ作stˤak;stˤakh;stˤalh
+鸚hʀˤɛŋ䳇mˤoɣ;maɣ
+qreng && mú;müó && 
+仵ŋˤaɣ作stˤak;stˤakh;stˤakh°
 ngó && tsak;tsò;tsö̀ && 
 喑hʀəm;hˤəm;hʀəmh噁hˤakh
 qym;qöm;qỳm && qò && 
@@ -3760,26 +3832,26 @@ güët;ngüët && müët &&
 müët;myt && myuk && 
 硉ʀʷˤət兀ŋʷˤət
 luot && nguot && 
+兀ŋʷˤət臬ŋˤɛt
+nguot && ngiet && 
 杌ŋʷˤət隉ŋˤɛt
 nguot && ngiet && 
-𠨜ŋʷˤət臲ŋˤɛt
-nguot && ngiet && 
-卼ŋʷˤət臲ŋˤɛt
-nguot && ngiet && 
+𠨜ŋʷˤət臲ŋˤɛt;ŋˤɛt，卼ŋʷˤət臲ŋˤɛt;ŋˤɛt
+nguot && ngiet;ngiet &&  && nguot && ngiet;ngiet && 
 畖hʀʷˤa留ʀoh;ʀo
 qwa && lyù;lyu && 
 䯞kʰʀʷˤal𩨾ŋʀʷˤal
 khwa && ngwa && 
-㒝mˤɛt;mat羯kat
-miet;müot && kyot && 
+㒝mat;mˤøt羯kat
+müot;miet && kyot && 
 硭maŋ硝sø
 müang && siäu && 
 𩵭ɣʷaŋ鮪ɣʀʷəɣ
 üang && üí && 
 蚟ɣʷaŋ孫sxʷˤən
 üang && suon && 
-汪hʷaŋɣ;hʷˤaŋ;hʷˤaŋh陶lˤo;lø
-qüáng;quang;qàng && dau;jiäu && 
+汪hʷaŋɣ;hʷˤaŋ;hʷˤaŋh陶lˤoh;lˤo;lø
+qüáng;quang;quàng && dàu;dau;jiäu && 
 崴hʀʷˤəl嵬ŋʷˤəlɣ;ŋʷˤəl
 qwäi && nguö́i;nguöi && 
 溾hʀʷˤəl;gʷˤəlɣ涹hʷˤal
@@ -3787,10 +3859,8 @@ qwäi;xuö́i && quö &&
 溛瀤gʀʷˤəl
  && xwäi && 
 蒯kʰʀʷˤəth𩔀ŋʀʷˤəth
-khwä̀i && ngyë̀i;nguö́i;tcwä̀i && 
+khwä̀i && ngwä̀i && 
 蜲hʀʷɛl;hʀʷɛlɣ蛇ɣlɛl;ŋlal;xlˤal
-qüï;qüḯ && jiï;zjya;thö && 
-委hʀʷɛl;hʀʷɛlɣ蛇ɣlɛl;ŋlal;xlˤal
 qüï;qüḯ && jiï;zjya;thö && 
 倭hʷˤal;hʷˤalɣ;hʀʷal遲dʀøl
 quö;quö́;qüï && dcyi && 
@@ -3804,6 +3874,8 @@ tsvï && ngüï &&
  && jvï && 
 磈hʷəlɣ;kʰʷˤəlɣ硊ŋʀʷɛlɣ
 qüë́i;khuö́i && ngüḯ && 
+𥳣sdʷˤath䇻
+dzuàj &&  && 
 𥓔hʷˤəlɣ磊ʀʷˤəlɣ
 quö́i && luö́i && 
 萎hʀʷɛlh;hʀʷɛl蕤nʷəl
@@ -3842,8 +3914,8 @@ jyo && xuang &&
 tsiäp && jyo && 
 倢sgap伃ɣlʷa
 dziäp && jyo && 
-騶stʀo虞ŋʷa
-tscyu && ngüo && 
+騶stʀo虞ŋʷa;ŋʷah
+tscyu && ngüo;ngüò && 
 騶stʀo𩦢ŋʷa
 tscyu && ngüo && 
 堣ŋɔ夷løl
@@ -3860,8 +3932,8 @@ süo && jüo;güì &&
 jüo;süo;sjüo;sjüò && myi && 
 巴pʀˤa歈lɔ;lˤɔ
 pra && jüo;du && 
-崳lɔ次stʰølh
-jüo && tshì && 
+崳lɔ次stʰølh;sdøl
+jüo && tshì;dzi && 
 鉏sdʀʷa;sdʀʷaɣ鋙ŋa;ŋaɣ
 dzcyo;dzcyó && ngyo;ngyó && 
 鉏sdʀʷa;sdʀʷaɣ䥏ŋaɣ
@@ -3882,22 +3954,24 @@ qyuk;yú && lý &&
 qüó;qyuk && qi && 
 鸀tɔk;dˤɔk;dʀˤɔk鳿ŋɔk
 tsjyok;duk;dcrök && ngyok && 
-濩ɣʷˤak;ɣˤakh;hʀʷak澤ʀgˤak
-xuak;xò;qüäk && dcräk && 
+濩ɣʷˤak;ɣˤakh;hʀʷak澤ʀgˤak;xlak;ɣlak
+xuak;xò;qüäk && dcräk;sjiäk;jiäk && 
 獨dˤɔk𤞞ɣlɔk;kˤɔk
 duk && jyok;kuk && 
+吐tʰˤah;tʰˤaɣ谷ɣlɔk;kˤɔk;ʀˤɔk渾ɣʷˤən;ɣʷˤənɣ
+thò;thó && jyok;kuk;luk && xuon;xuón && 
 灪hʷət滃hˤɔŋɣ
 qüët && qúng && 
+灪hʷət䃶gʀʷˤəl
+qüët && xwäi && 
 棘kək蒬hʷan
 kyk && qüon && 
 五ŋˤaɣ阮ŋʷanɣ;ŋʷan
 ngó && ngüón;ngüon && 
-蠑ɣʀʷɛŋ螈
-üäng &&  && 
 蠑ɣʀʷɛŋ蚖ŋʷan;ŋʷˤan
 üäng && ngüon;nguan && 
-鶢ɣʷan居ka;kə
-üon && kyo;ky && 
+鶢ɣʷan居kah;ka;kə
+üon && kyò;kyo;ky && 
 嬋dɛn媛ɣʷan;ɣʀʷanh
 dzjiän && üon;üä̀n && 
 𦿂ɣlʷɛn尾məlɣ
@@ -3938,13 +4012,13 @@ hat;hyot;khüöp && hyäu &&
 qrau && hrau;ngieu;ngièu && 
 鴟tʰøl𩾾xʀˤø
 tsjhi && hrau && 
-㮁ɣʀˤo桃tʰˤø;dˤo
+㮁ɣʀˤø桃tʰˤø;dˤo
 xrau && thieu;dau && 
-嬥dˤø;dˤøɣ;dˤøh;dʀˤøk嬈xˤøh;nøɣ;nˤøɣ
-dieu;diéu;dièu;dcrök && hièu;njiä́u;niéu && 
+嬥dˤø;dˤøɣ;dˤøh;dʀˤøk嬈xˤøh;ŋˤøɣ;nøɣ
+dieu;diéu;dièu;dcrök && hièu;niéu;njiä́u && 
 娎xʀat;xˤøh㛍xˤɛp;kʰˤɛp;xʀamɣ
 hyät;hièu && hiep;khiep;hyä́m && 
-㰰xʀˤəp㰨xʀˤɛ
+㰰xʀˤəp㰨xʀˤɛl
 hräp && hre && 
 䓳ɣˤənɣ;ɣʀˤəl菔bək;bˤək
 xón;xräi && byuk;bëk && 
@@ -3976,8 +4050,10 @@ xräm && huan &&
 hyón && puak;phuak;püò && 
 獫ʀam;ʀamɣ;ʀamh;xʀamɣ狁ɣlʷənɣ
 liäm;liä́m;liä̀m;hyä́m && jvín && 
-㛍xˤɛp;kʰˤɛp;xʀamɣ姱kʰʀʷˤa
-hiep;khiep;hyä́m && khwa && 
+㛍xˤɛp;kʰˤɛp;xʀamɣ姱kʰʀʷˤa;gˤaɣ
+hiep;khiep;hyä́m && khwa;xó && 
+睍ɣˤɛnɣ睆ɣʀʷˤanɣ
+xién && xwán && 
 覱stʀˤamh㒈xʀˤamh
 tscràm && hràm && 
 𦪬xat艎ɣʷˤaŋ
@@ -3996,28 +4072,28 @@ qyë́i;qyëi && hyëi;hyë́i &&
 thò;do && xiei;xièi && 
 𡰖dˤɛ;tˤɛ𡰄dˤɛ;ɣˤɛ
 diei;tiei && diei;xiei && 
-唸klˤɛmh;klˤɛnh㕧xʀəth
+唸klˤɛmh;tˤønh㕧xʀəth
 tièm;tièn && hyì && 
 贔bʀəth屓xʀəth
 byì && hyì && 
+肸xət;xʀət蠁xaŋɣ;xaŋh
+hyët;hyt && hyáng;hyàng && 
 丁tʀˤɛŋ;tˤɛŋ蛵xˤɛŋ
 tcreng;tieng && hieng && 
 𩈉klˤəmh𩈡xɛŋh
 tö̀m && hiä̀ng && 
-𥀣gʀˤok𤿩kʰʀˤok
-xrök && khrök && 
-㾋xo息sək
+㾋xo息sxək
 hyu && syk && 
+貔bøl貅xo
+bi && hyu && 
 鵂xo鶹ʀo
 hyu && lyu && 
 雩xɔ;ɣɔ婁ʀɔ;ʀˤɔ
 hüo;üo && lüo;lu && 
 姁xɔɣ;xɔh;xɔ;gɔ媮lɔ;tʰˤɔ
 hüó;hüò;hüo;güo && jüo;thu && 
-便bɛn;bɛnh嬛gʷɛŋ;hʷɛn;xʷɛn
-biän;biä̀n && gväng;qvän;hvän && 
-地ɣlɛlh°䒸xˤøt
-dì && hvet && 
+地glˤɛlh;glˤal䒸xˤøt
+dì;dö && hvet && 
 葷xʷən粥ɣlok;klok
 hüën && jyuk;tsjyuk && 
 獯xʷən鬻ɣlok
@@ -4028,12 +4104,14 @@ hüën && jyuk &&
 lat && tsat;liät && 
 蹙stok𨀨stˤat
 tsyuk && tsat && 
-湆kʰʀəp沞skˤəp
+湆kʰʀəp沞stˤəp
 khyp && tsöp && 
 擸ʀˤap;ʀap;dʀˤap𢶍sgˤap;sxˤap
 lap;liäp;dcrap && dzap;sap && 
-戕stˤaŋ;sdaŋ;kˤal牁kˤal
-tsang;dzyang;kö && kö && 
+腌hɛp;hʀap;hɛm臢
+qyöp;qyäp;qyöm &&  && 
+戕stˤaŋ;sdaŋ牁kˤal
+tsang;dzyang && kö && 
 𦯑sdˤoɣ斗tˤɔɣ
 dzáu && tú && 
 瀄stʀøt汩kʷˤət;ɣʀøt
@@ -4050,22 +4128,22 @@ dzcrä́m && dzcräk &&
 dzcräk;dzak && ngräk && 
 𪀥dʀˤak𪁔
 dcräk &&  && 
-䕪ʀgˤak瀉saɣ;sakh
+䕪ʀgˤak瀉saɣ;sah
 dcräk && syá;syà && 
 檡ʀgˤak;xlak棘kək
 dcräk;sjiäk && kyk && 
 𩏪dʀˤak䪝hʀʷˤak;hʀʷak
 dcräk && qwäk;qüäk && 
-螖gʀʷˤət蠌ʀgˤak
+螖gʀʷˤɛt蠌ʀgˤak
 xwät && dcräk && 
 葃sdˤak;sdʀˤək;sdak菇kˤa
 dzak;dzcrek;dziäk && ko && 
 𩔳skʀˤɛk頗pʰˤalɣ;pʰˤal;pʰˤalh
 tscrek && phuö́;phuö;phuö̀ && 
-𦟜skʀˤɛk子skəɣ
-tscrek && tsý && 
 𡸦sdʀək嶷ŋə;ŋək
 dzcyk && ngy;ngyk && 
+稫pʰøk𥟔stʀək
+phyk && tscyk && 
 鰞hˤa鱡sdˤək
 qo && dzëk && 
 木mˤɔk𦽒sdˤək
@@ -4082,6 +4160,8 @@ tcreng && kwá &&
 tcreng && xweng && 
 猙sdɛŋɣ;stʀˤɛŋ獰nʀˤaŋ
 dziä́ng;tscreng && nräng && 
+ 䞴tʀˤo;tʀˤoh趟tʀˤaŋ;tʀˤaŋh
+ && tcrau;tcràu && tcräng;tcrä̀ng && 
 赤kʰlak𥡧stʀˤa
 tsjhiäk && tscra && 
 觰tʀˤa;tʀˤaɣ拏nʀˤa
@@ -4090,6 +4170,8 @@ tcra;tcrá && nra &&
 tsya;tscrá && ngrà && 
 痄stʀˤaɣ疨xʀˤa
 tscrá && hra && 
+痄stʀˤaɣ腮
+tscrá &&  && 
 哆tˤalɣ;tˤalh;tʀˤalh;tʰʀˤal;tʰalɣ;tʰaɣ;tʰəh㕦ɣʀʷˤalh
 tö́;tö̀;tcrà;tchra;tsjhiḯ;tsjhyá;tsjhỳ && xwà && 
 䐒tʀˤal;tʀˤalh䏧nʀˤalh
@@ -4118,10 +4200,10 @@ tsjyang && lyú &&
 tsjyang && gyo && 
 姑kˤa嫜
 ko &&  && 
-蟾tam;dam諸ta;tʷa
-tsjiäm;dzjiäm && tsjya;tsjyo && 
-蟾tam;dam蠩tʷa
-tsjiäm;dzjiäm && tsjyo && 
+蟾dam;tam諸ta;tʷa
+dzjiäm;tsjiäm && tsjya;tsjyo && 
+蟾dam;tam蠩tʷa
+dzjiäm;tsjiäm && tsjyo && 
 㜊tʀanɣ奵tˤɛŋɣ
 tcyä́n && tiéng && 
 𪘪sdʀˤanɣ𪗙ŋʀˤanɣ
@@ -4130,10 +4212,8 @@ dzcrán && ngrán &&
 mrá && dzcràn;dzcrán && 
 瀺sdʀˤəmɣ灂sdʀˤøk
 dzcrä́m && dzcrök && 
-鶻gʷˤət;gʀʷˤət;kʷˤət鵃tʀˤo;tø;tʀo;tˤøɣ
+鶻gʷˤət;gʀʷˤɛt;kʷˤət鵃tʀˤo;tø;tʀo;tˤøɣ
 xuot;xwät;kuot && tcrau;tsjiäu;tcyu;tiéu && 
-菬tøɣ;sdø子skəɣ
-tsjiä́u;dziäu && tsý && 
 笊stʀˤoɣ;stʀˤoh籬ʀɛl
 tscráu;tscràu && liï && 
 𢁬stʀˤoɣ頭dˤɔ
@@ -4142,6 +4222,8 @@ tscráu && du &&
 byäng && tsjiät && 
 謺tap讘nap
 tsjiäp && njiäp && 
+婢bɛɣ鮿tʀap魚ŋa
+biḯ && tcyäp && ngyo && 
 鷓takh鴣kˤa
 tsjyà && ko && 
 佂tɛŋ伀tɔŋ
@@ -4152,17 +4234,11 @@ tsjiäng && tsjyong &&
 tsjim && zim && 
 駗tʀən;tənɣ驙dˤan;tʀan
 tcyn;tsjín && dan;tcyän && 
-侲klən;klənh子skəɣ
-tsjin;tsjìn && tsý && 
-蒴sʀˤɔk𧃔dʀˤɔk
-scrök && dcrök && 
 龍ʀɔŋ𩑂dʀˤɔk
 lyong && dcrök && 
-䖦tʷɛt蟱
-tsjvät &&  && 
 𧖀tʀʷat蟊mo
 tcüät && myu && 
-蔠toŋ葵ɣøl
+蔠toŋ葵gøl
 tsjyung && gvi && 
 征tɛŋ彸tɔŋ
 tsjiäng && tsjyong && 
@@ -4174,7 +4250,7 @@ tcyu && tcyang;tcyàng &&
 tcyu &&  && 
 鱖kʷat;kʀʷɛth鯞toɣ
 küot;küèj && tsjyú && 
-縴kʰˤøn𥾣klɛl
+縴kʰˤøn𥾣klɛ
 khien && tsjiï && 
 㲔sɛn㲍klɛ
 siän && tsjiï && 
@@ -4190,14 +4266,16 @@ tcyï && tcüo &&
  && tcüo && 
 氐tʀøl;tˤøl池ɣlˤal;ʀgal
 tcyi;tiei && dö;dcyï && 
-䳅klɛɣ䳜ɣlʷa
+䳅klɛlɣ䳜ɣlʷa
 tsjiḯ && jyo && 
-䘢tʀaɣ𧛢tʀɛlɣ 褚黹
+䘢tʀaɣ𧛢tʀɛlɣ
 tcyó && tcyḯ && 
+祁klølɣ;gʀəl連ʀɛn
+tsjí;gi && liän && 
 茋tølɣ蒻nøk
 tsjí && njyak && 
 踶dʀɛɣ;dˤɛh跂kʰɛɣ;kʰɛh;gɛ
-dcyḯ;dièi && khvḯ;khiï̀;giï && 
+dcyḯ;dièi && khiḯ;khiï̀;giï && 
 遠ɣʷanɣ;ɣʷanh䓌təh
 üón;üòn && tsjỳ && 
 躑dʀɛk躅dʀɔk
@@ -4206,8 +4284,6 @@ dciäk && dcyok &&
 dciäk && dcyok;tsjyok && 
 𢕚tʀək滴tˤɛk
 tcyk && tiek && 
-譅sʀəp譶ʀgəp;glˤəp
-scyp && dcyp;döp && 
 藷tʷa;dʷah蔗takh
 tsjyo;dzjyò && tsjyà && 
 礛kʀˤam䃴tʷa
@@ -4216,17 +4292,17 @@ kram && tsjyo &&
 kyo && tsjyo && 
 侏tɔ儒nɔ
 tsjüo && njüo && 
-讋tap咮tɔ;tʀo;tʀɔh;tʀoh
-tsjiäp && tsjüo;tcyu;tcüò;tcyù && 
+讋tap咮tɔ;tʀo;tʀoh;tʀɔh
+tsjiäp && tsjüo;tcyu;tcyù;tcüò && 
 柱tʀɔɣ;dʀɔɣ夫ba;pa
 tcüó;dcüó && büo;püo && 
-天tʰˤøŋ嵀dʀɔɣ
+天xlˤøŋ嵀dʀɔɣ
 thien && dcüó && 
 馬mʀˤaɣ𧏿dʀok
 mrá && dcyuk && 
 馬mʀˤaɣ䮱dʀok
 mrá && dcyuk && 
-天tʰˤøŋ竺tˤok;tˤɔk;tʀok
+天xlˤøŋ竺tˤok;tˤɔk;tʀok
 thien && tok;tuk;tcyuk && 
 篇pʰɛn茿tʀok
 phiän && tcyuk && 
@@ -4244,8 +4320,6 @@ khöm;khyö̀m;khyöm;gym && tcüï &&
 tcüï̀ && nüï̀ && 
 蒺sdøt藜ʀˤøl
 dzit && liei && 
-𧎿sdøt蜊ʀøl
-dzit && li && 
 噈stok𠹋sdøt
 tsyuk && dzit && 
 楖støt;stək;stʀøt栗ʀøt
@@ -4284,8 +4358,8 @@ liéng;lieng && tsiäng &&
 siï && tsiäng && 
 汫sgˤɛŋɣ濙hʷˤɛŋɣ
 dziéng && qvéng && 
-眳mɛŋɣ;mˤɛŋɣ睜sdɛŋɣ
-miä́ng;miéng && dziä́ng && 
+ 眳mɛŋɣ;mˤɛŋɣ睜sdɛŋɣ
+ && miä́ng;miéng && dziä́ng && 
 確kʰʀˤøk鑿stˤak;sdˤokh;sdˤak;sdˤɔk
 khrök && tsak;dzáu;dzak;dzuk && 
 岝sdʀˤak;sdˤak㟧ŋˤak
@@ -4300,8 +4374,6 @@ púng;búng && tsúng &&
 tschrök;tscyu && ngu;ngüo && 
 艆ʀˤaŋ䑼stʀo
 lang && tscyu && 
-𨫒ʀˤɔh楱stʰˤɔh;sdˤɔh
-lù && tshù;dzù && 
 踧dˤøk;stok踖sdak;stak;stʰøk
 diek;tsyuk && dziäk;tsiäk;tshyak && 
 蝍stˤøt;støt;skək𧑙stok
@@ -4310,9 +4382,9 @@ tsiet;tsit;tsyk && tsyuk &&
 tsyuk && tsi && 
 歍hˤa噈stok
 qo && tsyuk && 
-歍hˤa𣤶skˤəp;stok;sdok
-qo && tsöp;tsyuk;dzyuk && 
-哫stɔk訾stɛɣ;stɛ
+歍hˤa𣤶stok;sdok;stˤəp
+qo && tsyuk;dzyuk;tsöp && 
+哫stɔk訾skɛɣ;skɛ
 tsyok && tsiḯ;tsiï && 
 椊sdʷˤət杌ŋʷˤət
 dzuot && nguot && 
@@ -4320,17 +4392,13 @@ dzuot && nguot &&
 dzuot && nguot && 
 蜿hʷan;hʷˤan;hʷanɣ蟤skʀʷan
 qüon;quan;qüón && tscüän && 
-嶊skʷˤəlɣ嶉skʷəlɣ;skʷəl;skʷəlɣ
-tsuö́i && tsví;tsvi;tsví && 
 檇skʷəlh;skʷəl;sgʷˤəl李ʀəɣ
 tsvì;tsvi;dzuöi && lý && 
-𥳣sdʷˤath䇻
-dzuàj &&  && 
 𡸨stɔ嵎ŋɔ
 tsüo && ngüo && 
 陬stˤɔ;stʀo;stɔ隅ŋɔ
 tsu;tscyu;tsüo && ngüo && 
-娵stɔ觜stɛ;stʷɛ;stʷɛɣ
+娵stɔ觜skɛ;skʷɛ;skʷɛɣ
 tsüo && tsiï;tsvï;tsvḯ && 
 蝍stˤøt;støt;skək蛆stʰʷa;stʷa
 tsiet;tsit;tsyk && tshyo;tsyo && 

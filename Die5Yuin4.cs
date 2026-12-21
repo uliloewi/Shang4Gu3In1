@@ -105,18 +105,24 @@ namespace Shang4Gu3In1
                         {
                             if (!lm.Contains(s))
                             {
+                                bool bei4süän3 = false;
                                 if (!Regex.IsMatch(s, "[a-zA-Z]"))
                                 {
-                                    NeedNotice(s, ws, ref lianmian, true);
+                                    NeedNotice(s, ws, ref lianmian, ref bei4süän3, sin1hang2);
+                                    if (bei4süän3)
+                                        sin1hang2++;
                                 }
                                 lm.Add(s);
                             }
                         }
                     }
                 }
-               
+                if (sin1hang2 >= 5)
+                {
+                    sin1hang2 = 0;
+                }
             }
-            File.WriteAllText(uen2jän4ja5 + DateTime.Now.ToString("yyMMddHHmm")+"雙聲疊韻連綿字.txt", lianmian);
+            File.WriteAllText(uen2jän4ja5 + DateTime.Now.ToString("yyMMddHHmm")+"每排五個雙聲疊韻連綿字.txt", lianmian);
         }
 
         static string GetTongJia(string line, string splitter, ref bool tong2üän2)
@@ -137,7 +143,7 @@ namespace Shang4Gu3In1
             return res;
         }
 
-        static void Chu4Li3I4Ti3(string zy, Worksheet ws, ref string luei4iong2, ref bool bei4süän, int i3iou3su3 = 6 )//處理異體字通假字
+        static void Chu4Li3I4Ti3(string zy, Worksheet ws, ref string luei4iong2, ref bool bei4süän3, int i3iou3su3 )//處理異體字通假字
         {
             if (zy[0].ToString() == zy[1].ToString()) return;
             bool res = false;
@@ -186,8 +192,8 @@ namespace Shang4Gu3In1
             if (!i3iou3  && AllListsShareCommonElement(cie5in1, true))
             {
                 var gong4tong2in1 = Gong4Tong2In1(in1zie5, true);
-                bei4süän = gong4tong2in1.Count > 0;
-                if (bei4süän)//只選中古上古都同音的互通字
+                bei4süän3 = gong4tong2in1.Count > 0;
+                if (bei4süän3)//只選中古上古都同音的互通字
                 {
                     string ciein = "";
                     for (int i = 0; i < listZy.Count; i++)
@@ -235,7 +241,7 @@ namespace Shang4Gu3In1
             */
         }
 
-        static void NeedNotice(string zy, Worksheet ws, ref string luei4iong2, bool chu4li3liwn2miwn2 = true)
+        static void NeedNotice(string zy, Worksheet ws, ref string luei4iong2, ref bool bei4süän3, int sin1hang2)
         {
             if ((zy.Length == 2 && zy[0] == zy[1]) || (zy.Length == 4 && zy[0] == zy[2] && zy[1] == zy[3]))
                 return;
@@ -278,6 +284,23 @@ namespace Shang4Gu3In1
                 }
             }
 
+            var die5üin4huä5Shuang1shen1=Shr4Die5Vin4II(in1zie5);
+            if (die5üin4huä5Shuang1shen1.Count > 0)
+            {
+                bei4süän3 = true;
+                Console.WriteLine(string.Join("", die5üin4huä5Shuang1shen1));
+                luei4iong2 += (sin1hang2 > 0 ? " ":"") + string.Join("", die5üin4huä5Shuang1shen1) + (sin1hang2 == 4 ? Environment.NewLine : "");
+            }
+            else {
+                die5üin4huä5Shuang1shen1 = Shr4Shuang1Shen1II(in1zie5);
+                if (die5üin4huä5Shuang1shen1.Count > 0)
+                {
+                    bei4süän3 = true;
+                    Console.WriteLine(string.Join("", die5üin4huä5Shuang1shen1));
+                    luei4iong2 += (sin1hang2 > 0 ? " " : "") + string.Join("", die5üin4huä5Shuang1shen1) + (sin1hang2 == 4 ? Environment.NewLine : "");
+                }
+            }
+            /*
             if (chu4li3liwn2miwn2 && (Shr4Die5Vin4(in1zie5) || Shr4Shuang1Shen1(in1zie5))) //只選叠韻連綿詞和雙聲連綿詞
                 //(!chu4li3liwn2miwn2 && (zy.Contains("+") || (!AllListsShareCommonElement(in1zie5, true) && AllListsShareCommonElement(cie5in1, true)))))//只選中古上古都不同音的互通字
             {
@@ -301,7 +324,7 @@ namespace Shang4Gu3In1
                 }
                 Console.WriteLine(ciein);
                 luei4iong2 += ciein + Environment.NewLine;
-            }
+            }*/
         }
 
         static Dictionary<string, List<string>> ZyDict(List<string> listZy)
@@ -398,6 +421,68 @@ namespace Shang4Gu3In1
             return false;
         }
 
+        static List<string> Shr4Die5Vin4II(Dictionary<string, List<string>> lists)//是叠韻
+        {
+            List<string> res = new List<string>();
+            Dictionary<string, List<string>> uei3zy4mu3 = Duang1String(lists, 3);
+            var gong4tong2üin4 = Iou3Gong4Tong2Vwn2Su4(uei3zy4mu3).ToList();
+            if (gong4tong2üin4.Count > 0)
+            {
+                foreach (var zy in lists.Keys)
+                {
+                    res.Add(zy);
+                    foreach (var g in gong4tong2üin4)
+                    {
+                        res.Add(lists[zy].FirstOrDefault(x => x.EndsWith(g)));
+                    }
+                }
+                return res;
+            }
+            else
+            {
+                uei3zy4mu3 = Duang1String(lists, 2);
+                gong4tong2üin4 = Iou3Gong4Tong2Vwn2Su4(uei3zy4mu3).ToList();
+                if (lu5vwn2in1.Any(v => gong4tong2üin4.Any(x => x.Contains(v))))
+                {
+                    if (gong4tong2üin4.Count > 0)
+                    {
+                        foreach (var zy in lists.Keys)
+                        {
+                            res.Add(zy);
+                            foreach (var g in gong4tong2üin4)
+                            {
+                                res.Add(lists[zy].FirstOrDefault(x => x.EndsWith(g)));
+                            }
+                        }
+                        return res;
+                    }
+                }
+                else
+                {
+                    uei3zy4mu3 = Duang1String(lists, 1);
+                    gong4tong2üin4 = Iou3Gong4Tong2Vwn2Su4(uei3zy4mu3).ToList();
+                    if (lu5vwn2in1.Any(v => gong4tong2üin4.Any(x => x.Contains(v))))
+                    {
+                        if (gong4tong2üin4.Count > 0)
+                        {
+                            foreach (var zy in lists.Keys)
+                            {
+                                res.Add(zy);
+                                foreach (var g in gong4tong2üin4)
+                                {
+                                    res.Add(lists[zy].FirstOrDefault(x => x.EndsWith(g)));
+                                }
+                            }
+                            return res;
+                        }
+
+                    }
+                }
+            }
+            return res;
+            
+        }
+
         static Dictionary<string, List<string>> Duang1String(Dictionary<string, List<string>> dic, int length, bool zhao3kw1tou2 = false)
         {
             Dictionary<string, List<string>> res = new Dictionary<string, List<string>>();
@@ -435,6 +520,46 @@ namespace Shang4Gu3In1
             return Iou3Gong4Tong2Vwn2Su4(Cv3Sheng1Mu3(lists)).Any();
         }
 
+        static List<string> Shr4Shuang1Shen1II(Dictionary<string, List<string>> lists)//是雙聲
+        {   if (lists.Keys.Contains("嵁"))
+            {
+            }
+            List<string> res = new List<string>();
+            var gong4tong2üin4 = Iou3Gong4Tong2Vwn2Su4(Cv3Sheng1Mu3(lists)).ToList();
+            if (gong4tong2üin4.Count > 0)
+            {
+                foreach (var zy in lists.Keys)
+                {
+                    res.Add(zy);
+                    string gq = "";
+                    foreach (var g in gong4tong2üin4)
+                    {
+                        if (g.Length == 1 || g.EndsWith("ʰ") || g.EndsWith("ʷ") || g.EndsWith("ʷ"))
+                        {
+                            gq = g + "ˤ";
+                            var in1 = lists[zy].FirstOrDefault(x => x.StartsWith(gq));
+                            if (in1!=null)
+                                res.Add(in1);
+                            else
+                            {
+                                in1 = lists[zy].FirstOrDefault(x => x.StartsWith(g));
+                                if (in1 != null)
+                                    res.Add(in1);
+                            }
+
+                        }
+                        else
+                        {
+                            var in1 = lists[zy].FirstOrDefault(x => x.StartsWith(g));
+                            if (in1 != null)
+                                res.Add(in1);
+                        }
+                    }
+                }
+            }
+            return res;
+        }
+
         static string GetOnset(string in1zie5, bool checkRK = false)//sgat->sg
         {
             List<string> vin4mu3lie5bao3 = new List<string>();//所有上古韻母
@@ -462,7 +587,13 @@ namespace Shang4Gu3In1
                 res[l.Key] = new List<string>();
                 foreach (var inzie in l.Value)
                 {
-                    res[l.Key].Add(GetOnset(inzie).Replace("ʷ", "").Replace("ˤ", ""));
+                    var shenmu = GetOnset(inzie);                 
+                    res[l.Key].Add(shenmu.Replace("ʷ", "").Replace("ˤ", ""));
+                    if (shenmu.Length>1 && shenmu.Replace("ˤ", "").EndsWith("ʀ"))
+                    {
+                        res[l.Key].Add(shenmu.Replace("ʷ", "").Replace("ˤ", "").Replace("ʀ", ""));
+                    }
+
                 }
             }
             return res;
